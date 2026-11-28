@@ -946,55 +946,24 @@ pages every month and gives them away. \emph{FineWeb-2} is a cleaned-up selectio
 Face (language and quality filters, duplicates removed) and published as ready-made training data. \emph{La
 Vanguardia}'s articles went down that pipe: their full text is in every Common Crawl capture we checked, from 2019
 until the opt-out of March 2026, and FineWeb-2 contains about 328,000 of the newspaper's pages, captured between 2013
-and 2024. That is about 270,000 different articles (in 2019--2021, more than 100 per day of publication) plus some
+and 2024. That is about 270,000 distinct articles (in 2019--2021, more than 100 per day of publication) plus some
 50,000 section fronts, blog posts and other pages. Many articles were also copied around the web: half have at least two
 copies in Common Crawl, about 2,700 have 43 or more, and the most-copied, a 2010 interview (\emph{``Nosotros, como el
-tiempo, también nos desdoblamos''}), has 1,279. Copies of La Vanguardia text on other sites are still La Vanguardia
+tiempo, también nos desdoblamos''}), has 1,279. Copies of \emph{La Vanguardia} text on other sites are still \emph{La Vanguardia}
 content for a model that learns from them. One open model, Apertus, publishes its training data, and that
 data includes FineWeb-2, so it was almost certainly trained on \emph{La Vanguardia} articles. BSC's Salamandra and ALIA are documented
-as trained on 20 Common Crawl captures, so they very likely were too. OpenAI (recent GPT models), Mistral (Large 3) and
+as having been trained on 20 Common Crawl captures, so they very likely were too. OpenAI (recent GPT models), Mistral (Large 3) and
 DeepSeek (V4) state in their EU AI Act filings that they trained on Common Crawl text. That makes it probable that \emph{La Vanguardia}
-articles were in their training data, though not certain, because their filters may have dropped them, and nobody names
+articles were in their training data, though not certain: their filters may have dropped them, and none of them names
 specific websites.
 
-Being in the training data is one thing; proving it to a court is another. We try three kinds of test, which
-prove different things.
-\begin{itemize}
-\item \emph{Collection-level tests}: does a model find the newspaper's articles, taken together, slightly more familiar
-than comparable articles it cannot have seen? The signal is too weak for any single article, so it is combined over
-thousands. It can show \emph{training}. Limits: it needs the model's internal word probabilities, which only open
-models reveal (not ChatGPT, Claude or Gemini, except by court order), and older articles look more familiar anyway,
-because the world has moved on, which must be corrected for. \emph{Result:} faint traces in Gemma-2 and Llama-3.1,
-explained by knowledge of the period's events; settling it needs same-period articles that were never online.
-\item \emph{Exclusive-knowledge tests}: does the model know particulars found only on the newspaper's pages, such as an
-article's web-address number, its byline or a detail no other outlet reported? This also points to training, and works
-on commercial models with ordinary questions. Limits: almost nothing is truly exclusive (other sites link to the
-articles and report the same facts), and many details can be guessed. \emph{Result:} at the level of unseen controls,
-except the article numbers, which Gemini knows by their pattern (below).
-\item \emph{Recitation tests}: can the model be made to repeat an article word for word? This shows \emph{memorization}:
-the model holds a copy, the stronger legal argument (the German \emph{GEMA} case). Limits: models memorize only text
-they saw many times, which is rare for news, and commercial products filter out answers that recite known text, so a
-failure shows what the product says, not what the model learned. \emph{Result:} no model repeated an article, even
-with the tricks of the NYT case and on the most-copied articles; the long matches in Gemini and Claude are famous
-quotations (Pope Francis, Benedict XVI) that many outlets reprint. One exception: on the most-copied
-article, a 2010 interview, Claude reproduces short fragments (up to 13 words) more than for comparable unseen
-interviews, but not on the next three most-copied ones, and Gemini does not: suspicious, not a pattern.
-\end{itemize}
+To look for evidence that models were trained on these articles, we ran three kinds of tests. The first, \emph{collection-level tests}, take the full set of articles and study how a model responds to them statistically (for example, perplexity: a measure of how poorly the model predicts each actual next word). Unfortunately, this is possible only when we know the model's internal word probabilities, which only open models reveal (not ChatGPT, Claude or Gemini, except by court order). Applying the test to open relatives of commercial models (for example, Gemma, Llama or gpt-oss) can increase suspicion about the corresponding commercial model and help with triage. We did so and found only faint traces, in Gemma-2 and Llama-3.1, and even these could be explained by the models' knowledge of the period's events (settling the question would require same-period articles that were never online). In any case, most of this training, if it took place, happened before the opt-out of 17 March 2026, when the EU text-and-data-mining exception most likely permitted it, so it was probably lawful.
 
-For Gemini we have no statement. Its smaller open sibling Gemma-2 shows a weak trace, explained by
-knowledge of the news events. Gemini itself shows one odd skill. Every article's web address carries a running
-number. Given a headline and date, Gemini guesses that number to within a few days' worth of articles, far better
-than any other model. But given a number, it cannot say which article it is. So it has seen many of the newspaper's
-web addresses, perhaps only as links on other sites, not necessarily the articles.
+Second, \emph{exclusive-knowledge tests} check whether a model knows particulars found only on the newspaper's own pages, such as an article's web-address number, its byline or a detail no other outlet reported. We found a trace only in Gemini, which knows the pattern of \emph{La Vanguardia}'s article numbering well, far better than any other model. Given a headline and a date, Gemini guesses that number to within a few days' worth of articles. However, this could be explained by Gemini having seen many external references to the articles rather than the articles themselves.
 
-We did not test every model: GPT, Mistral Large, DeepSeek and Grok are untested. The collection-level test could be run on the open relatives of the
-commercial models (Gemma, Llama, gpt-oss). That needs the publisher's archive and a few days of rented computing, and
-the best outcome is a high probability that a related model was trained on the archive: not memorization, and not
-direct proof about the commercial product. Finally, most of this training happened before
-the opt-out of 17 March 2026, when the EU text-and-data-mining exception probably allowed it, so it was probably
-lawful. The open questions are training after the opt-out on older copies, any copies obtained unlawfully,
-memorized content, and AI assistants that fetch and reuse articles when answering.
+Finally, \emph{recitation tests} check whether any model can repeat fragments of \emph{La Vanguardia} articles word for word. This would demonstrate \emph{memorization}, which has different legal implications from training alone (see the German \emph{GEMA} case). Such tests rarely succeed: models memorize only text they have seen many times (popular songs, well-known books, etc.), and modern models have filters to prevent this behavior. After many attempts, we found suspicious behavior in Claude, which can reproduce short fragments of the most-copied \emph{La Vanguardia} article (the 2010 interview with 1,279 copies). Gemini did not show this behavior; ChatGPT was not tested.
 
+We did not test every model: GPT, Mistral Large, DeepSeek and Grok remain untested. The questions that remain open are training after the opt-out on older copies, copies obtained unlawfully, memorized content, and AI assistants that fetch and reuse articles when answering.
 \textbf{Two warnings.} First, the opt-out is incomplete. The site's \texttt{robots.txt} blocks the training crawlers
 of OpenAI, Anthropic, Common Crawl and ByteDance, but not those of xAI or Meta, nor Google's AI-training token
 (\texttt{Google-Extended}), nor the agents that fetch pages for AI assistants at answer time; and there is no other
