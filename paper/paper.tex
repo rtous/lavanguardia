@@ -75,6 +75,14 @@ different act from training. It may also engage the press publishers' right.
 \begin{itemize}
 \item A model reproduces a text word for word only if it saw it \emph{many times} in training. Song lyrics are copied
 thousands of times on the web; a typical news article is not.
+\item \emph{Copies per article matter more than the newspaper's share of the training data.} The newspaper is a tiny
+share: about 328,000 pages, roughly 0.2--0.3 billion tokens (word pieces), 0.07\% of FineWeb-2's Spanish documents and
+about 0.002\% of a 15-trillion-token training set (Llama~3; Qwen2.5 used 18 trillion; OpenAI does not say). But every
+test looks at single articles, and what a model retains of an article grows with how often it saw it, and with model
+size \cite{carlini2023,kandpal2022}. Half the articles have only 1--2 copies, and text seen once or twice in such a
+large set leaves a faint trace even in a model known to have read it (Apertus, Section~\ref{sec:negatives});
+collection tests are faint for this reason \cite{duan2024}. The share matters mainly through the number of articles
+we can test, not through the strength of each one's trace.
 \item Knowing the \emph{facts} of an article proves nothing, because facts appear in many sources. Only the
 \emph{wording}, or details found nowhere else, can point to the source.
 \item Copies of the newspaper's text on other sites (reposts, scrapers, aggregators) still carry the newspaper's
@@ -94,7 +102,14 @@ the cleaner test of memorization.
 \item The most sensitive signals (the probabilities a model assigns to each word of a text we supply) are available
 directly only for \emph{open-weight} models. OpenAI's API gives probabilities only for the words its models generate,
 which can approximate them word by word (one query per word, Section~\ref{sec:whichmodels}); Claude and Gemini allow
-only ``black-box'' tests: asking questions and reading answers.
+only ``black-box'' tests: asking questions and reading answers. The approximation is much weaker than full
+probabilities: it scores 30 sampled words per article instead of every word, only the first piece of each word,
+and only when it is among the model's 20 likeliest continuations (about a quarter of words get a floor value); and
+repeated queries do not always return the same value.
+\item Commercial chat models are \emph{heavily tuned} after training on web text (instruction following, human
+feedback, and for small models often learning from a larger model's outputs). Tuning reshapes the model's word
+probabilities around its assistant style and tends to blur traces of specific training texts, so chat models give
+weaker collection-level signals than the underlying base models, which commercial providers do not release.
 \item A signal too weak for one article can become clear over thousands of articles (``dataset inference'').
 \item \emph{Copyright traps}, unique invented phrases planted in future articles, make later detection far more
 reliable, but only for content published after they are introduced.
@@ -949,9 +964,13 @@ from this model''); none is accepted by the endpoint that scores a supplied text
 (\texttt{src/m14\_openai\_nexttoken.py}, exploratory, 10 + 10 articles, 20 words each, top 20 alternatives,
 temperature 0): the true word is among the 20 for 76--81\% of words (others get a floor value), scores repeat
 almost exactly (194/200 identical top choices), and a word costs about US\$0.0006 on GPT-4.1 and US\$0.00005 on
-GPT-4o-mini, so 1,000 articles $\times$ 30 words cost about US\$4 on GPT-4o-mini. It is an approximation: the
-chat format and the cut at 20 alternatives distort absolute values, so only member-minus-control differences, after
-the same time calibration as for open models, count.
+GPT-4o-mini, so 1,000 articles $\times$ 30 words cost about US\$4 on GPT-4o-mini. It is an approximation, weaker than full probabilities in four ways: (i) it scores a sample of words (30 per
+article) instead of every word, so it has less information per article; (ii) only the first piece of each word, and
+only when it is among the 20 likeliest continuations (about a quarter of words get a floor value, which discards
+exactly the unlikely words that the most sensitive methods rely on); (iii) the model is queried through the chat
+format, after tuning, not as a base model continuing raw text; (iv) repeated queries vary slightly. Absolute values are
+therefore distorted, so only member-minus-control differences, after the same time calibration as for open models,
+count.
 \emph{Result on GPT-4o-mini} (cutoff October 2023; pre-registered, \texttt{docs/prereg/m14\_openai\_nexttoken.md};
 685 articles from 2020--2023 against 438 from September 2025--March 2026, 30 words each, 35,490 calls, US\$1.30):
 \textbf{no difference}. Calibrated AUC 0.49 ($p=0.76$), uncalibrated 0.49, lowest-20\% words 0.50; the true word
@@ -1046,7 +1065,10 @@ training data), which contains about 328,000 of the newspaper's pages, captured 
 and 2024. That is about 270,000 distinct articles (in 2019--2021, more than 100 per day of publication) plus some
 50,000 section fronts, blog posts and other pages. Many articles were also copied around the web: half have at least two
 copies in Common Crawl, about 2,700 have 43 or more, and the most-copied, a 2010 interview (\emph{``Nosotros, como el
-tiempo, también nos desdoblamos''}), has 1,279. Copies of \emph{La Vanguardia} text on other sites are still \emph{La Vanguardia}
+tiempo, también nos desdoblamos''}), has 1,279. In a modern training set (15 trillion tokens or more), the
+newspaper is tiny (roughly 0.002\%), but what matters for detection is how many times a model saw each article, not
+the newspaper's share: an article seen once or twice leaves only a faint trace, and one seen hundreds of times is the
+kind that gets memorized. Copies of \emph{La Vanguardia} text on other sites are still \emph{La Vanguardia}
 content for a model that learns from them. One open model, Apertus, publishes its training data, and that
 data includes FineWeb-2, so it was almost certainly trained on \emph{La Vanguardia} articles. BSC's Salamandra and ALIA are documented
 as having been trained on 20 Common Crawl captures, so they very likely were too. OpenAI, for GPT-5.2, GPT-5.5 and GPT-6 Astra (data collected from about 2018 to August 2025, to December 2025 and
@@ -1056,7 +1078,7 @@ their EU AI Act filings that they trained on Common Crawl text. No such filing c
 articles were in their training data, though not certain: their filters may have dropped them, and none of them names
 specific websites.
 
-To look for evidence that models were trained on these articles, we ran three kinds of tests. The first, \emph{collection-level tests}, take the full set of articles and study how a model responds to them statistically (for example, perplexity: a measure of how poorly the model predicts each actual next word). This needs the probabilities the model assigns to each word of a text we supply. Open models give them directly. Claude and Gemini give none, so for them the test needs a court order. OpenAI's API gives probabilities only for the words its models generate (GPT-4o, GPT-4.1, GPT-5.2, GPT-5.5; not GPT-5.4), but that is enough to score an article word by word: we send the article up to a word and read the probability of the true next word, one query per word. We ran it on GPT-4o-mini (about 1,100 articles, US\$1.30): older articles looked no more familiar than recent ones. The measure is coarse, so this bounds what the test can see rather than showing that the articles were not used. Applying the test to open relatives of commercial models (for example, Gemma, Llama or gpt-oss) can increase suspicion about the corresponding commercial model and help with triage. We did so and found only faint traces, in Gemma-2 and Llama-3.1, and even these could be explained by the models' knowledge of the period's events (settling the question would require same-period articles that were never online). In any case, most of this training, if it took place, happened before the opt-out of 17 March 2026, when the EU text-and-data-mining exception most likely permitted it, so it was probably lawful.
+To look for evidence that models were trained on these articles, we ran three kinds of tests. The first, \emph{collection-level tests}, take the full set of articles and study how a model responds to them statistically (for example, perplexity: a measure of how poorly the model predicts each actual next word). This needs the probabilities the model assigns to each word of a text we supply. Open models give them directly. Claude and Gemini give none, so for them the test needs a court order. OpenAI's API gives probabilities only for the words its models generate (GPT-4o, GPT-4.1, GPT-5.2, GPT-5.5; not GPT-5.4), but that is enough to score an article word by word: we send the article up to a word and read the probability of the true next word, one query per word. We ran it on GPT-4o-mini (about 1,100 articles, US\$1.30): older articles looked no more familiar than recent ones. This bounds what the test can see rather than showing that the articles were not used, for two reasons. The word-by-word method is much coarser than full probabilities (30 words per article, only when the true word is among the model's 20 likeliest, with some run-to-run variation). And chat products are heavily tuned to act as assistants, which blurs the traces of specific training texts; the untuned base models, the clean test, are not released. Applying the test to open relatives of commercial models (for example, Gemma, Llama or gpt-oss) can increase suspicion about the corresponding commercial model and help with triage. We did so and found only faint traces, in Gemma-2 and Llama-3.1, and even these could be explained by the models' knowledge of the period's events (settling the question would require same-period articles that were never online). In any case, most of this training, if it took place, happened before the opt-out of 17 March 2026, when the EU text-and-data-mining exception most likely permitted it, so it was probably lawful.
 
 Second, \emph{exclusive-knowledge tests} check whether a model knows particulars found only on the newspaper's own pages, such as an article's web-address number, its byline or a detail no other outlet reported. We found a trace in Gemini, which knows the pattern of \emph{La Vanguardia}'s article numbering well, far better than any other model. Given a headline and a date, Gemini guesses that number to within a few days' worth of articles. OpenAI's GPT-4.1 does so too, less precisely (about nine days). However, this could be explained by Gemini having seen many external references to the articles rather than the articles themselves.
 
@@ -1095,6 +1117,7 @@ coding agent (Claude Code).
 \bibitem{geminifinish} Google. Gemini API reference, \texttt{Candidate.FinishReason}: \texttt{RECITATION}, ``the candidate content was flagged for recitation reasons''. \url{https://ai.google.dev/api/python/google/generativeai/protos/Candidate/FinishReason}, read 2026-11-28.
 \bibitem{azurepm} Microsoft. Azure AI Content Safety: protected material detection (text). \url{https://learn.microsoft.com/azure/ai-services/content-safety/concepts/protected-material}, read 2026-11-28.
 \bibitem{openaijournalism} OpenAI. OpenAI and journalism, 8 January 2024. \url{https://openai.com/index/openai-and-journalism/}.
+\bibitem{kandpal2022} N.~Kandpal, E.~Wallace, C.~Raffel. Deduplicating training data mitigates privacy risks in language models. \emph{ICML}, 2022.
 \bibitem{duan2024} M.~Duan et al. Do membership inference attacks work on large language models? \emph{COLM}, 2024.
 \bibitem{das2024} D.~Das, J.~Zhang, F.~Tram\`er. Blind baselines beat membership inference attacks for foundation models. arXiv:2406.16201, 2024.
 \end{thebibliography}

@@ -140,7 +140,13 @@ Uncalibrated AUC 0.494 ($p=0.64$); lowest-6-words score 0.497 ($p=0.57$); covera
 vs 34.7\%. Placebos null (controls Sep--Nov vs Dec--Mar: AUC 0.48, $p=0.48$; members 2020 vs 2022: 0.48, $p=0.58$);
 section-matched Stouffer $z=-0.42$ ($p=0.66$). Repeats (1,800 pairs): median $|\Delta|$ 0.083, 12.9\% identical.
 \textbf{Null.} The absence of even the time effect that every open model shows before calibration suggests low
-sensitivity of the one-token, top-20, chat-format measure; it bounds this test on this model only. The Claude API does not offer them, and none of the Gemini models available to us did
+sensitivity of the one-token, top-20, chat-format measure; it bounds this test on this model only. Compared with full probabilities of a base model, the measure (i) samples 30 words per article, (ii) scores
+only each word's first token and censors the quarter of words outside the top 20 (the low-probability words that
+Min-K\%-type methods use), (iii) passes through the chat format of a heavily tuned model (instruction tuning, human
+feedback, probably distillation for the mini model), which tends to blur traces of specific pretraining texts, and
+(iv) is not exactly repeatable. \emph{Scale.} The newspaper is about 328,000 FineWeb-2 pages (roughly 0.2--0.3
+billion tokens; 0.07\% of Spanish FineWeb-2 documents; about 0.002\% of a 15-trillion-token set), but per-article
+detectability depends on the number of copies seen (median 2, p99 43, maximum 1,279) and on model size, not on that share. The Claude API does not offer them, and none of the Gemini models available to us did
 (Section~\ref{sec:setup}).
 \item A signal too weak to show for one article can become statistically clear when thousands of articles are
 combined.

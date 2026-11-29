@@ -831,3 +831,9 @@ calibration; exclude pilot articles; refusals/coverage per set), then run.
   remote head (`reset --soft`, working tree untouched), the >90 MB log is gitignored and the repo holds
   `calls.jsonl.gz` (gzip -n) + `calls.jsonl.sha256` (raw file hash; verified identical after gunzip). `autosave.sh`
   now does this automatically for any `*/calls.jsonl` > 90 MB. Raw log intact on disk and Drive.
+- Paper (technical premises, In short, closed-models paragraph) + report: (a) LV's share of training data (~328k
+  pages, ~0.2–0.3B tokens est., 0.07% of Spanish FineWeb-2 docs, ~0.002% of a 15T-token set) vs copies per article
+  (median 2, p99 43, max 1,279): copies per article + model size matter most, share only via number of testable
+  articles (cites Carlini 2023, Kandpal 2022 [new bibitem], Duan 2024); (b) heavy chat tuning blurs training-text
+  traces, base models not released; (c) four limitations of word-by-word vs full probabilities.
+  Token estimate is rough (pages × 600–900 tokens; FineWeb-2 hit lists hold only text heads).
