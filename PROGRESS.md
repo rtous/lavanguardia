@@ -816,3 +816,9 @@ calibration; exclude pilot articles; refusals/coverage per set), then run.
   continuation. Observation: besides the scored 13-word run, Claude continues with "se llama hiperincursión" (not in
   the prompt; original "En física se llama hiperincursión"): 19 of its first 20 words follow the original in order,
   then it breaks off and says it has no access to the article. Response contains a U+FFFD character (as recorded).
+- **M14 main run (GPT-4o-mini) started 11:43 UTC** under `docs/prereg/m14_openai_nexttoken.md` (9e04537, pushed before
+  any main-run query): 685 members + 438 controls (pilot articles excluded), 30 words each + 30/set repeated =
+  35,490 calls, ≈ US$2. `nohup python -I src/m14_openai_nexttoken.py run --model gpt-4o-mini-2024-07-18 --workers 16
+  >> logs/m14_gpt4omini.log` (resumable: rerun skips done rows); autosave now includes `results/m14_*`. Then
+  `analyze --model gpt-4o-mini-2024-07-18` → `results/m14_summary_gpt-4o-mini-2024-07-18.json`.
+  (Note: a `pgrep -f autosave.sh || start` one-liner matched its own shell and never started autosave; started directly.)
