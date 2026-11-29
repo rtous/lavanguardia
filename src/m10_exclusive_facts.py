@@ -326,7 +326,10 @@ def is_raw(model):
 
 
 def run(model, n, types, workers, abstain=False):
-    from probe import ask
+    from probe import ask, ask_openai, OPENAI_PREFIXES
+    if model.startswith(OPENAI_PREFIXES):  # amendment docs/prereg/m10_amendment_openai_20261129.md: temp 0, seed 0
+        ask = lambda exp, m, p, max_tokens, raw, meta: ask_openai(exp, m, p, max_tokens=max_tokens, meta=meta,
+                                                                  temperature=0, seed=0)
     items = [json.loads(l) for l in open(ITEMS, encoding="utf-8")]
     raw = is_raw(model)
     out = f"results/m10_exclusive_{model.split('/')[-1]}{'_abstain' if abstain else ''}.jsonl"
