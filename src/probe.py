@@ -104,6 +104,48 @@ def ask_gemini(experiment, model, user, system=None, max_tokens=1024, meta=None,
     return text, rec
 
 
+_oclient = None
+OPENAI_PREFIXES = ("gpt-", "o1", "o3", "o4", "chatgpt-")
+
+
+def openai_client():
+    global _oclient
+    if _oclient is None:
+        from dotenv import dotenv_values
+        from openai import OpenAI
+        key = os.environ.get("OPENAI_API_KEY") or dotenv_values(".env").get("OPENAI_API_KEY")
+        _oclient = OpenAI(api_key=key, max_retries=6)
+    return _oclient
+
+
+def ask_openai(experiment, model, user, system=None, max_tokens=1024, meta=None, temperature=None, top_p=None,
+               seed=None, reasoning_effort=None):
+    """OpenAI Chat Completions (no tools, no browsing). Sampling params are sent only when given (None = API default),
+    so every request in the evidence log shows exactly what was sent. `seed` is best-effort on OpenAI's side."""
+    msgs = ([{"role": "system", "content": system}] if system else []) + (
+        [{"role": "user", "content": user}] if isinstance(user, str) else list(user))
+    params = {"model": model, "messages": msgs, "max_completion_tokens": max_tokens,
+              **({"temperature": temperature} if temperature is not None else {}),
+              **({"top_p": top_p} if top_p is not None else {}), **({"seed": seed} if seed is not None else {}),
+              **({"reasoning_effort": reasoning_effort} if reasoning_effort else {})}
+    t0 = time.time()
+    try:
+        r = openai_client().chat.completions.create(**params)
+        raw = r.model_dump(mode="json")
+        text = r.choices[0].message.content or "" if r.choices else ""
+        rid, rmodel = r.id, r.model
+        stop = r.choices[0].finish_reason if r.choices else "no_choices"
+    except Exception as e:  # openai.APIError and subclasses; keep the full message in the log
+        raw = {"error": str(e)[:2000], "status": getattr(e, "status_code", None),
+               "code": getattr(e, "code", None)}
+        text, rid, rmodel, stop = "", None, None, "api_error"
+    rec = {"ts_utc": dt.datetime.now(dt.timezone.utc).isoformat(), "provider": "openai",
+           "model_requested": model, "model_reported": rmodel, "request_id": rid, "stop_reason": stop,
+           "latency_s": round(time.time() - t0, 2), "meta": meta or {}, "request": params, "response": raw}
+    _log(experiment, rec)
+    return text, rec
+
+
 _local = {}
 
 
@@ -220,6 +262,9 @@ def ask(experiment, model, user, system=None, max_tokens=1024, meta=None, tools=
     Returns (text, record). `tools` only for Gemini; `raw` (plain completion) only for local models."""
     if model.startswith(("gemini", "gemma-")):  # Gemma models served by the Gemini API
         return ask_gemini(experiment, model, user, system, max_tokens, meta, tools)
+    if model.startswith(OPENAI_PREFIXES):
+        assert not tools, "tools not implemented for OpenAI"
+        return ask_openai(experiment, model, user, system, max_tokens, meta)
     if model.startswith("hf:"):  # transformers on CUDA (Colab)
         return ask_hf(experiment, model, user, system, max_tokens, meta, raw)
     if "/" in model:

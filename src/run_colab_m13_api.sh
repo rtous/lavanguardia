@@ -10,7 +10,9 @@ cd "$(dirname "$0")/.."
 case "${1:-}" in
   claude) M=claude-opus-4-5-20251101 ;;
   gemini) M=gemini-3.1-flash-lite ;;
-  *) echo "usage: $0 claude|gemini" >&2; exit 1 ;;
+  gpt54) M=gpt-5.4-2026-03-05 ;;   # amendment 2 (docs/prereg/m13_amendment2_openai_20261129.md); OPENAI_API_KEY in .env
+  gpt41) M=gpt-4.1-2025-04-14 ;;
+  *) echo "usage: $0 claude|gemini|gpt54|gpt41" >&2; exit 1 ;;
 esac
 echo "=== $(date -u +%FT%TZ) M13 $M"
 python -I src/m13_most_copied.py run --model "$M"

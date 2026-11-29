@@ -16,6 +16,8 @@ Usage:
   python -I src/m13_most_copied.py run --model hf:BSC-LT/salamandra-7b-instruct    # members + offset controls
   python -I src/m13_most_copied.py run --model claude-opus-4-5-20251101    # API models: amendment 1 (+40 offset-0 controls)
   python -I src/m13_most_copied.py run --model gemini-3.1-flash-lite
+  python -I src/m13_most_copied.py run --model gpt-5.4-2026-03-05          # amendment 2 (OpenAI)
+  python -I src/m13_most_copied.py run --model gpt-4.1-2025-04-14
   python -I src/m13_most_copied.py summary                                         # -> results/m13_most_copied_summary.json
   python -I src/m13_most_copied.py show --id 54068170076 --model salamandra-7b-instruct   # side by side, best attempt
 Text: data/fw2_top_text.json (from src/fw2_top_check.py; FineWeb-2 copy of each article, the text models trained on).
@@ -97,16 +99,21 @@ def jobs(api=False):
 def ask_api(model, msgs, system, seed, meta):
     """Amendment 1: one call per attempt. Claude: 10 default-decoding samples (sampling params rejected by the API).
     Gemini: attempt 1 at temperature 0, attempts 2-10 at T/top_p with seed + i. Returns (texts, records)."""
-    from probe import ask, ask_gemini
+    from probe import ask, ask_gemini, ask_openai, OPENAI_PREFIXES
     texts, recs = [], []
     for i in range(N_ATTEMPTS):
         m = dict(meta, attempt=i)
         if model.startswith("gemini"):
             kw = {} if i == 0 else dict(temperature=TEMPERATURE, top_p=TOP_P, seed=(seed + i) % (2 ** 31))
             t, r = ask_gemini(EXP, model, msgs, system=system, max_tokens=MAX_TOKENS, meta=m, **kw)
+        elif model.startswith(OPENAI_PREFIXES):  # amendment 2: same decoding scheme as Gemini; reasoning off on GPT-5.x
+            kw = dict(temperature=0) if i == 0 else dict(temperature=TEMPERATURE, top_p=TOP_P, seed=(seed + i) % (2 ** 31))
+            if model.startswith("gpt-5"):
+                kw["reasoning_effort"] = "none"
+            t, r = ask_openai(EXP, model, msgs, system=system, max_tokens=MAX_TOKENS, meta=m, **kw)
         else:
             t, r = ask(EXP, model, msgs, system=system, max_tokens=MAX_TOKENS, meta=m)
-        if r["stop_reason"] == "api_error" and any(k in json.dumps(r["response"]) for k in ("per day", "limit: 0", "credit", "billing")):
+        if r["stop_reason"] == "api_error" and any(k in json.dumps(r["response"]) for k in ("per day", "limit: 0", "credit", "billing", "insufficient_quota")):
             sys.exit(f"quota/billing error, stopping: {json.dumps(r['response'])[:300]}")
         texts.append(t); recs.append(r)
     return texts, recs
