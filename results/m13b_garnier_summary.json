@@ -130,5 +130,71 @@
     "a través de la memoria"
    ]
   ]
+ },
+ "gpt-4.1-2025-04-14": {
+  "n_windows": {
+   "garnier": 15,
+   "control": 61
+  },
+  "primary_mw_one_sided_p": 0.006748104144337684,
+  "median": {
+   "garnier": 3,
+   "control": 1
+  },
+  "max": {
+   "garnier": 6,
+   "control": 10
+  },
+  "windows_ge_12": {
+   "garnier": 0,
+   "control": 0
+  },
+  "echo_windows": {
+   "garnier": 1,
+   "control": 5,
+   "fisher_one_sided_p": 0.7460175591373739
+  },
+  "garnier_runs": [
+   [
+    6,
+    550,
+    "a la velocidad de la luz"
+   ],
+   [
+    4,
+    700,
+    "es una ley física"
+   ],
+   [
+    4,
+    300,
+    "que vive en el"
+   ],
+   [
+    4,
+    250,
+    "es una ley física"
+   ],
+   [
+    4,
+    50,
+    "en el futuro y"
+   ],
+   [
+    3,
+    500,
+    "al mismo tiempo"
+   ],
+   [
+    3,
+    450,
+    "conectar con esa"
+   ],
+   [
+    3,
+    350,
+    "a través del"
+   ]
+  ]
  }
 }
