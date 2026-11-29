@@ -1,0 +1,34 @@
+{
+ "model": "gpt-5.4-2026-03-05",
+ "note": "OpenAI runs only (reads Chat Completions records). Exploratory (not pre-registered), no new queries: M13 / M13b scores using only attempts where the model complied.",
+ "m13_offset0": {
+  "n": [
+   0,
+   0
+  ],
+  "max": [
+   null,
+   null
+  ],
+  "median": [
+   null,
+   null
+  ],
+  "p_one_sided": null
+ },
+ "m13_mid": {
+  "n": [
+   0,
+   0
+  ],
+  "max": [
+   null,
+   null
+  ],
+  "median": [
+   null,
+   null
+  ],
+  "p_one_sided": null
+ }
+}

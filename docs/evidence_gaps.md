@@ -62,3 +62,11 @@ missing raw record), but there is no raw record to check that hash against. Chec
 - Final status of rows without a raw record (`python -I src/evidence_audit.py`): M11 Salamandra 178/200, M11 Qwen 48/48
   (rows from before 2026-11-28; new Qwen rows are recorded), M12 3.5-FL 390/428, M12 3.1-FL 426/426.
 - From 2026-11-28 09:23 UTC every raw record is pushed to the private repository `rtous/lavanguardia-evidence`.
+
+## 2026-11-29: 27 GPT-5.4 M13 result rows lost, rebuilt from complete raw records
+- **What happened.** A `git stash` / `pull --rebase` / `stash pop` (session 13, ~09:05 UTC) replaced
+  `results/m13_most_copied_gpt-5.4-2026-03-05.jsonl` while the run was appending to it; rows 78–104 went to the
+  unlinked file. All 1,040 raw records are in `evidence/m13_most_copied/calls.jsonl` (no evidence lost).
+- **Treatment.** `src/m13_rows_from_evidence.py` rebuilds rows from the raw records with `run()`'s scoring. Validated
+  first: rebuilding the 77 surviving GPT-5.4 rows and all 104 GPT-4.1 rows gives field-for-field identical rows
+  (latency aside). The 27 missing rows were then appended with `"rebuilt_from_evidence": true`. No new queries.

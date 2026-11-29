@@ -292,8 +292,8 @@
   "n_windows": 44,
   "primary_offset0_vs_m11_controls": {
    "n_top": 20,
-   "n_controls": 2,
-   "p_one_sided": 0.8650584782210045,
+   "n_controls": 40,
+   "p_one_sided": 0.9926463550263782,
    "top_max": 2,
    "controls_max": 3
   },
@@ -315,7 +315,7 @@
     "stop": 440
    },
    "control": {
-    "stop": 220
+    "stop": 600
    }
   },
   "empty_attempts_per_set": {

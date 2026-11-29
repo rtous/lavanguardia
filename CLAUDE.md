@@ -56,6 +56,9 @@ Two distinct things can be shown, and we keep them apart in every report:
 - Presence in a public dataset is not a same-period in/out split: articles FineWeb-2 did NOT keep look *more* familiar to
   every model, even a 2018 model that saw neither (selection by filters/dedup; copies survive elsewhere). Same-period
   "out" groups must be never-online articles (publisher's archive).
+- Never run `git stash`/`checkout`/`pull --rebase` while a job is appending to a tracked results file: git replaces
+  the file and later rows go to the unlinked copy (lost 27 GPT-5.4 M13 rows, rebuilt from evidence). Commit only paths
+  of finished jobs and pull without touching the working tree (`git pull --rebase --autostash` is also unsafe).
 - Never make shell queues wait on `pgrep -f <script name>`: waiter shells match their own pattern and deadlock. Use one sequential script.
 
 ## Working conventions
