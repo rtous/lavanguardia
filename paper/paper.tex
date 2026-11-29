@@ -1007,17 +1007,25 @@ conectados con el PSOE en vistas a un difícil ciclo''; the true next word is ``
 word's score is 95.0 + 0.06 = 95.1\%: the model found this word very predictable, as it would for any fluent text.
 Only the \emph{average} difference between hundreds of older and newer articles carries information.
 
-\paragraph{A possible extension: the logit-bias trick (not tested).} The weakest point above is that a word outside
+\paragraph{A possible extension: the logit-bias trick (tested: direct form closed, slow form open).} The weakest point above is that a word outside
 the top 20 gets only a floor value. OpenAI's API has a documented parameter, \texttt{logit\_bias}, that adds a fixed
 amount $b$ to the model's internal score for chosen tokens before probabilities are computed (it is meant to make a
 word more or less likely, for example to ban it). If we add a large bias to the true word, it enters the top 20; if
 the returned probability $p'$ is the biased one, the original probability follows exactly from
 $p = p' / \big(e^{b}(1-p') + p'\big)$. One query per word would then give the true word's probability even when it
-is unlikely, which removes the floor values and brings the method much closer to full probabilities, at the same cost.
+is unlikely, which would remove the floor values and bring the method much closer to full probabilities, at the same cost.
 Researchers used this kind of combination of \texttt{logit\_bias} and returned probabilities in 2024 to recover
 far more of commercial models' probabilities than the APIs intended \cite{carlini2024,finlayson2024}, and providers
-changed their APIs after disclosure. Whether it still works on OpenAI's current API is unknown to us; it can be
-checked with a neutral sentence for under a cent. Even if it works, it does not remove the other limits (chat
+changed their APIs after disclosure. \emph{Check} (29 November 2026, neutral sentence ``El mar estaba en calma aquella'', GPT-4o-mini and GPT-4.1,
+pushes of 2, 5 and 10; \texttt{src/logit\_bias\_check.py}, \texttt{results/logit\_bias\_check.json}, 26 calls logged):
+the returned probabilities \emph{ignore} the push (a token at 0.11\% is still reported at about 0.10\% when pushed by
+10; the other tokens' values do not move), and pushed tokens outside the top 20 do not appear. So the direct form of
+the trick is closed. The push does change what the model \emph{writes}: pushed by 5, ``ma'' (0.11\%) was not chosen,
+pushed by 10 it was, as predicted by its gap of 6.1 to the top token ``t'' (52\%). A slower form therefore remains:
+find by bisection the smallest push that makes the true word the model's choice; that push equals the word's
+log-probability gap to the top token, which gives its probability. It needs about 10--15 queries per word, but only
+for the quarter of words outside the top 20, so it would multiply the cost by about 3--4 (about US\$5 for the
+GPT-4o-mini run, about US\$60 for a GPT-4.1 run of the same size); run-to-run variation adds some error. Even so, it does not remove the other limits (chat
 tuning, no base model, small run-to-run variation), and its use should be agreed with counsel, because a court may
 see it differently from a plain query.
 

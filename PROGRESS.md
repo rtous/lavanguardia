@@ -842,3 +842,9 @@ calibration; exclude pilot articles; refusals/coverage per set), then run.
   (formula p = p'/(e^b(1−p')+p'); Carlini et al. 2024, Finlayson et al. 2024 [new bibitems]; not tested; check costs
   < 1 cent; agree with counsel). Corrected in chat: 30 words scored of ~137 eligible in tokens 40–329 (article median
   700 words / 960 tokens); scoring all words ≈ US$40 on 4o-mini, ≈ US$500 on 4.1.
+- **Logit-bias check** (`src/logit_bias_check.py`, 26 neutral calls, `evidence/logit_bias_check/`,
+  `results/logit_bias_check.json`): on GPT-4o-mini and GPT-4.1 the returned logprobs ignore `logit_bias` (pushed
+  token's value and others unchanged) and pushed tokens outside the top 20 do not appear → direct trick closed. But
+  the bias changes the generated token (4o-mini "ma", gap 6.1 to top "t": b=5 no flip, b=10 flip) → bisection on the
+  smallest flipping bias recovers the logprob gap (~10–15 calls/word, only for the ~24% floor words: cost ×3–4,
+  ≈ US$5 for the 4o-mini design, ≈ US$60 for GPT-4.1). Paper paragraph updated (was "not tested").
