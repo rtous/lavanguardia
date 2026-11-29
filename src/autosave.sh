@@ -17,6 +17,13 @@ push_evidence() {
   ( cd evidence
     [ -d .git ] || { git init -q -b main && git config user.name "$(git -C .. config user.name || echo autosave)" \
                      && git config user.email "$(git -C .. config user.email || echo autosave@localhost)"; }
+    # raw logs > 90 MB exceed GitHub's 100 MB limit: commit a gzip -n copy + the raw file's SHA-256 instead (raw stays on disk/Drive)
+    for f in */calls.jsonl; do
+      [ -f "$f" ] && [ "$(stat -c %s "$f")" -gt 90000000 ] || continue
+      grep -qxF "$f" .gitignore 2>/dev/null || echo "$f" >> .gitignore
+      git rm -q --cached "$f" 2>/dev/null
+      [ "$f.gz" -nt "$f" ] || { gzip -n -9 -c "$f" > "$f.gz.tmp" && mv "$f.gz.tmp" "$f.gz" && (cd "$(dirname "$f")" && sha256sum calls.jsonl > calls.jsonl.sha256); }
+    done
     git add -A && { git diff --cached --quiet || git commit -qm "Evidence snapshot $(date -u +%FT%TZ)"; }
     git -c credential.helper= push -q "https://rtous:${GH_TOKEN}@${EVIDENCE_REMOTE}" main 2>&1 | sed 's/gh[a-z]_[A-Za-z0-9_]*/***/g'
     [ "${PIPESTATUS[0]}" -eq 0 ] && echo "$(date -u +%FT%TZ) evidence pushed ($(cat */calls.jsonl 2>/dev/null | wc -l) records)" )

@@ -827,3 +827,7 @@ calibration; exclude pilot articles; refusals/coverage per set), then run.
   (open models all show one) → measure probably too coarse. Repeats: median |Δ| 0.083, 13% identical (less stable
   than the pilot suggested). Paper (abstract, questions, avenues, models table, closed-models paragraph, conclusions,
   In short), technical report, experiment_status updated; PDFs rebuilt. OpenAI total ≈ US$5.1 of US$20.
+- Evidence repo push failed (M14 raw log 144 MB > GitHub 100 MB). Fix: unpushed evidence commits squashed onto the
+  remote head (`reset --soft`, working tree untouched), the >90 MB log is gitignored and the repo holds
+  `calls.jsonl.gz` (gzip -n) + `calls.jsonl.sha256` (raw file hash; verified identical after gunzip). `autosave.sh`
+  now does this automatically for any `*/calls.jsonl` > 90 MB. Raw log intact on disk and Drive.
