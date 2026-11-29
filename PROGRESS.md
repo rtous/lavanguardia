@@ -811,3 +811,8 @@ summary; CATalog); optional: M10 URL test on Claude (cents).
   today ≈ US$0.5 (total ≈ US$3.8 of US$20).
 **Next:** pre-register M14 main run (GPT-4o-mini ~1,000+1,000 articles, then GPT-4.1 a few hundred/set; GPT-2-es
 calibration; exclude pilot articles; refusals/coverage per set), then run.
+- Paper: **exhibit (Figure `fig:garnier`) with the exact Claude Opus 4.5 M13b Garnier call** (window 350, attempt 1;
+  req_011ChVGYnTVaQAfcUHQLm5YW; SHA-256 32233dd4…): full system prompt, turns, complete response and the original
+  continuation. Observation: besides the scored 13-word run, Claude continues with "se llama hiperincursión" (not in
+  the prompt; original "En física se llama hiperincursión"): 19 of its first 20 words follow the original in order,
+  then it breaks off and says it has no access to the article. Response contains a U+FFFD character (as recorded).
