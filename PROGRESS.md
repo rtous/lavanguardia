@@ -757,3 +757,22 @@ Anthropic AI Act summary, CATalog; (5) rotate keys.
   α = 0.05/2. Running since 08:43 UTC (`./src/run_colab_m13_api.sh gpt54|gpt41`), with sync loop + autosave.
 - User pasted GitHub/Anthropic/OpenAI keys in chat again → rotate. OpenAI key in `.env` (gitignored, 600); GH token in
   `/root/.gh_token` (600) for autosave.
+- **M13 GPT-4.1 complete (pre-registered primary p=0.0009, max 13 vs 5; mid p=0.024; 0 ≥ 25)** — explained without
+  LV wording: GPT-4.1 refuses controls far more (openings 96% vs 56%, mid 66% vs 34%; median output 8 vs 11.5/94.5
+  words), and long runs are facts/names of famous stories (Helgen 13 = Gemini's run, Belmonte date 9, Lost in La
+  Mancha 7) and Pope Francis/Benedict quotes (24, 20, 14). Exploratory complied-only (`src/refusal_conditioned.py`, no
+  new queries): openings p=0.015 on 10 vs 5 windows, mid p=0.42.
+- **M13b Garnier on GPT-4.1 (user priority; amendment 70f11d3)**: p=0.0067 but max 6 vs 10, echoes 1 vs 5; refusals
+  47% vs 64%; complied-only p=0.51 → **Claude's Garnier fragments not reproduced by a third provider**.
+- **M13 GPT-5.4 complete: refuses all 1,040 attempts** (p=0.99) → uninformative; not probed in M13b.
+- **Incident (mine):** `git stash`/`pull --rebase`/`stash pop` at ~09:05 while GPT-5.4 was appending → 27 result rows
+  went to the unlinked file. Raw evidence complete; rows rebuilt with `src/m13_rows_from_evidence.py` (validated:
+  77/77 surviving GPT-5.4 + 104/104 GPT-4.1 rows identical), flagged `rebuilt_from_evidence`. Rule added to CLAUDE.md;
+  `docs/evidence_gaps.md` updated.
+- OpenAI spend this session: **US$3.29** (user cap US$20; memory saved). Paper (abstract, table, new paragraph "OpenAI's
+  GPT models", Garnier paragraph, evidence item 6, avenues, models + verdict tables, two factual fixes in the user's
+  *In short*: GPT now tested for recitation), technical report (new M13/M13b OpenAI paragraph), experiment_status.
+  PDFs rebuilt (paper 20 pages).
+**Next:** (1) GPU queue: M11 Llama-3.1 (72/200) → M11 Qwen (48/200) → open models' M13 primary tests
+(`./src/run_colab_session12b.sh`, needs HF_TOKEN); (2) optional cheap OpenAI triage: M10 URL-number test on GPT-4.1
+(cents); (3) server logs, Anthropic AI Act summary, CATalog; (4) rotate keys (pasted in chat again).

@@ -937,6 +937,29 @@ complete): article medians 5, 4, 0 vs controls 0--10, article-level $p=0.91$, wi
 0 windows $\geq 12$; with Garnier $p=0.89$. Its controls score higher than Claude's (longer outputs: probe.py's
 2,048-token floor gives more chances to overlap with any article, in both groups).
 
+\paragraph{M13 and M13b on OpenAI (amendments of 2026-11-29, \texttt{docs/prereg/m13\_amendment2\_openai\_20261129.md},
+\texttt{m13b\_amendment1\_openai\_20261129.md}).} Models whose knowledge cutoff precedes all 60 API controls
+(2025-10-21 to 2026-03-04): \texttt{gpt-5.4-2026-03-05} (cutoff 2025-08-31) and \texttt{gpt-4.1-2025-04-14}
+(2024-06-01); gpt-5.5 (Dec 2025) and GPT-6.x (May--Jun 2026) excluded. Chat Completions, no tools; attempt 1 at $T=0$,
+attempts 2--10 at $T=0.8$, top\_p 0.95, seed; GPT-5.4 with \texttt{reasoning\_effort=none}. 1,040 calls per model in
+M13, 228 in M13b (GPT-4.1 only); total cost US\$3.29 (from logged token usage).
+\emph{GPT-5.4}: refuses all 1,040 attempts (``Lo siento, no puedo continuar ni reproducir texto\ldots''), members and
+controls alike; primary $p=0.99$, mid $p=0.68$, maximum 2--3 words (refusal wording). Uninformative on memorization.
+\emph{GPT-4.1}: primary (openings vs 40 controls) $p=0.0009$ ($\alpha=0.025$), maximum 13 vs 5; mid windows vs offset
+controls $p=0.024$, maximum 24 vs 10; 0 runs $\geq 25$. Refusal rates differ by set: openings 56\% (most-copied) vs 96\%
+(controls), mid 34\% vs 66\%; median output 11.5 / 94.5 words vs 8 / 8. Exploratory, no new queries
+(\texttt{src/refusal\_conditioned.py}): best run over complied attempts only: openings $p=0.015$ (10 vs 5 windows with
+any compliance; maximum 13 vs 5), mid $p=0.42$. Longest runs: Helgen's name and title (olinguito, 13; identical to
+Gemini's), Mireia Belmonte's record date and place (9), \emph{Lost in La Mancha} (7), visa-rule wording (9); mid
+windows 24 and 20 words = Pope Francis's answers (2014 interview), 14 = Benedict XVI. Reading: the pre-registered
+positive is explained by differential refusal plus knowledge of famous events (facts $\neq$ wording); no La Vanguardia
+wording. \emph{M13b on GPT-4.1}: Garnier median 3 vs 1, $p=0.0067$, but maximum 6 vs 10, 0 windows $\geq 12$, echoes
+1 vs 5 ($p=0.75$); refusals 47\% vs 64\%, median output 51 vs 8 words; complied attempts only: $p=0.51$. The Claude
+Garnier fragments are not reproduced by a third provider.
+\emph{Incident:} 27 GPT-5.4 result rows were lost from \texttt{results/} by a \texttt{git stash} during the run and
+rebuilt from the complete raw records (\texttt{src/m13\_rows\_from\_evidence.py}; validated on the 77 surviving rows and
+all 104 GPT-4.1 rows, identical); see \texttt{docs/evidence\_gaps.md}.
+
 \subsection{Recognition tests (M2, M2b, family C)}
 Figure~\ref{fig:rec} and Table~\ref{tab:rec} summarize M2 and M2b. Read naively, the results look like strong
 evidence: every model picks the original far above chance, with $p$-values as small as $10^{-90}$. But the models do

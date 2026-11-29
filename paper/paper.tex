@@ -33,11 +33,11 @@ such as its article numbers; they also point to training and work on commercial 
 exclusive. \emph{Recitation tests} ask a model to reproduce an article's wording; a positive shows
 \emph{memorization}, which courts treat more severely (\emph{GEMA v.\ OpenAI}), but models memorize only text seen many
 times, and commercial products filter recitations, so a negative bounds what the product says, not what the model
-learned. Over about a dozen exploratory experiments on Claude, Gemini and five open-weight models (Llama, Qwen, Mistral, Gemma, Salamandra), using
+learned. Over about a dozen exploratory experiments on Claude, Gemini, OpenAI's GPT and five open-weight models (Llama, Qwen, Mistral, Gemma, Salamandra), using
 articles from before the models' training and articles from after it as controls, we find \emph{no reproduction} of
 the newspaper's text, even with the prompting tricks of the NYT case on its most-copied articles, and no general
 knowledge of its wording. We find several weak signals: short fragments of the wording of its most-copied article in
-Claude Opus 4.5 (one article; not repeated on the next three, nor by Gemini), collection-level traces in
+Claude Opus 4.5 (one article; not repeated on the next three, nor by Gemini or GPT-4.1), collection-level traces in
 Google's Gemma-2 and Meta's Llama-3.1 that knowledge of the period's events can explain, and Gemini models'
 knowledge of the newspaper's article numbering, which third-party links can explain. None is evidence of use yet. Three next steps deserve investment: a collection-level test with the publisher's archive and same-period controls,
 answer-time retrieval tests on consumer AI products, and copyright traps for future content. The collection-level
@@ -492,7 +492,8 @@ Test & Models & Result\\
 Verbatim continuation (A) & Claude 4.5 and 5.5, Gemini 3.x & No reproduction, even of \emph{La Contra}\\
 NYT-style extraction (A, adversarial) & Salamandra (Qwen, Llama running) & No: at control level\\
 Most-copied 20 articles (A, adversarial) & Salamandra, Llama-3.1, Qwen2.5, Claude Opus 4.5, Gemini 3.1 FL & No; long runs only for famous quotations\\
-Garnier interview, dense (A, follow-up) & Claude Opus 4.5; Gemini 3.1 FL & Claude: fragments above controls ($p=0.005$); Gemini: no\\
+Most-copied 20 articles (A, adversarial) & GPT-4.1, GPT-5.4 & GPT-4.1: above controls, explained by refusals and known facts; GPT-5.4 refuses every attempt\\
+Garnier interview, dense (A, follow-up) & Claude Opus 4.5; Gemini 3.1 FL; GPT-4.1 & Claude: fragments above controls ($p=0.005$); Gemini: no; GPT-4.1: no once refusals are accounted for\\
 Next 3 most-copied interviews, dense (A) & Claude Opus 4.5; Gemini 3.1 FL & No ($p=0.38$; Gemini $p=0.91$): does not generalize\\
 Sentence by sentence (A) & Llama-3.1 & No sentence reproduced\\
 Pick the original (C) & Claude 4.5, Gemini & Invalid: works equally on unseen text\\
@@ -534,6 +535,23 @@ topic phrases such as ``solicitar un visado para viajar a Estados Unidos'') and 
 no refusals. Every long run in either frontier model is a quoted statement of a public figure: Pope Francis (20 and 13
 words in Claude), Benedict XVI's farewell (14--26 words), a scientist's statement to the press (13--15 words).
 
+\paragraph{OpenAI's GPT models: refusals, and facts rather than wording.} We ran the same most-copied test (and the
+Garnier follow-up below) on the two OpenAI models whose training data end before our controls (amendments
+pre-registered before any query: \texttt{docs/prereg/m13\_amendment2\_openai\_20261129.md}): GPT-5.4 (data to August
+2025) and the older GPT-4.1 (to June 2024). GPT-5.4, the current generation, \textbf{refused all 1,040 attempts}
+(``Lo siento, no puedo continuar ni reproducir texto de ese artículo''), on the newspaper's articles and on the
+controls alike: for this product the test measures its refusal policy, not its memory ($p=0.99$). GPT-4.1 complied
+more often, and its most-copied articles score above the controls (openings $p=0.0009$, best run 13 words against 5;
+mid-article $p=0.02$; nothing reaches 25 words). Two things explain this without the newspaper's wording. First,
+GPT-4.1 \emph{refuses} unseen articles far more often than famous old ones (96\% of control openings against 56\%),
+and a refused attempt cannot match anything; counting only the attempts where it complied (exploratory), the
+mid-article difference disappears ($p=0.42$). Second, the long matches are facts and names of famous stories, not
+sentences: ``Kristofer Helgen, curador de mamíferos en el Museo Nacional de Historia Natural'' (the olinguito
+discovery, the same run as Gemini's), ``el 2 de diciembre de 2015 en Netanya, Israel'' (Mireia Belmonte's record), the
+documentary \emph{Lost in La Mancha}; the 24- and 20-word runs are Pope Francis's own answers. That GPT-4.1 is more
+willing to continue well-known old stories than unseen ones is itself a sign that it knows them, but not that it
+learned them from the newspaper.
+
 \paragraph{One suspicious article: the Garnier interview.} On the most-copied article (\emph{La Contra}, 2010, 1,279
 copies), Claude continued one prompt with the original's next 9 words in all 10 attempts, and in 7 of them went on
 with an unusual phrase from an earlier part of the article that was not in the prompt. We pre-registered a follow-up
@@ -549,7 +567,10 @@ theory predicts it. Two pre-registered checks then limited it. Gemini 3.1 Flash-
 shows nothing on Garnier ($p=0.41$; maximum 6 words). And on the three next most-copied \emph{La Contra} interviews
 (247--490 copies; M13c, \texttt{docs/prereg/m13c\_lacontra\_dense.md}), Claude scores like eight unseen interviews:
 article-level $p=0.38$, maximum 7 words against 10, longest runs topic phrases (``el cáncer de cuello de útero'');
-Gemini even scores them below the controls ($p=0.91$).
+Gemini even scores them below the controls ($p=0.91$). GPT-4.1, given the Garnier prompts (third-provider check), scores
+above the controls ($p=0.007$), but its runs are six words at most (``a la velocidad de la luz'') against ten on the
+controls, and the difference is again refusals: it refused 64\% of control attempts against 47\% on Garnier;
+counting only complied attempts, $p=0.51$ (exploratory).
 Without the quotation rule, which happens to blank one of the three (its crawled text has an odd number of quotation
 marks), the three lean slightly above the controls ($p=0.07$; exploratory). So the signal is specific to one article
 and one model: a lead, not a pattern.
@@ -664,8 +685,8 @@ only access to Google's crawl or training records could settle. Gemma-2, Gemini'
 \item \textbf{Claude Opus 4.5, the Garnier interview (suspicious, unproven, not generalized).} On the newspaper's
 most-copied article (1,279 copies), Claude reproduces fragments of the wording (up to 13 words) more than it does for
 comparable unseen interviews (pre-registered follow-up, $p=0.005$ over windows). But it does not do so on the next three
-most-copied interviews ($p=0.38$, article level), and Gemini does not do it on Garnier: one article, one model, short
-runs. A lead, not proof.
+most-copied interviews ($p=0.38$, article level), and neither Gemini nor GPT-4.1 does it on Garnier: one article, one
+model, short runs. A lead, not proof.
 \item \textbf{Gemini, invented quotations (separate issue).} Text falsely presented as the newspaper's. Not evidence
 of copying, but possibly relevant on its own (attribution, reputation).
 \end{enumerate}
@@ -779,8 +800,8 @@ more, 1\% have 43 or more and 232 have 100 or more. The 20 most-copied articles,
 one error page, have 245 to 1,279 copies (Table~\ref{tab:mostcopied}). They are the best targets; controls should be articles published after
 the training cutoffs with a comparable number of copies (FineWeb-2 stops in 2024, so their copies must be counted in
 later Common Crawl captures). Pre-registered as M13 (\texttt{docs/prereg/m13\_most\_copied.md}), with ordinary post-cutoff
-controls: done on five models (Salamandra, Llama-3.1, Qwen2.5, Claude Opus 4.5, Gemini 3.1 Flash-Lite), all at control
-level; the long runs are famous quotations, and the one article where Claude reproduced fragments (Garnier) did not
+controls: done on seven models (Salamandra, Llama-3.1, Qwen2.5, Claude Opus 4.5, Gemini 3.1 Flash-Lite, GPT-4.1,
+GPT-5.4), all at control level once GPT-4.1's refusals are accounted for (GPT-5.4 refuses every attempt); the long runs are famous quotations, and the one article where Claude reproduced fragments (Garnier) did not
 generalize to the next three most-copied interviews (Section~\ref{sec:results}). The current Claude models (Opus, Sonnet and Haiku 5.5) cannot be tested with our controls: their training
 data runs to June 2026, past every control article we have.
 \item \textbf{More triage on paid API tiers: not needed now.} A free ``collection fingerprint'' test (does a model reproduce \emph{La
@@ -819,7 +840,7 @@ map a number to its article\\
 Claude 4.5 / 5.5 (Anthropic) & No & No & Paid API & ? & Undisclosed (Jul--Aug 2025; Jun 2026) & Unknown. No
 reproduction, even of \emph{La Contra}\\
 GPT / ChatGPT (OpenAI) & No (except gpt-oss) & No (shut 28 Sep 2026) & Paid API & ? & \textbf{Declares Common Crawl}
-(AI Act; 2018--2025/26) & Unknown. Not tested\\
+(AI Act; 2018--2025/26) & Unknown. GPT-5.4 refuses recitation prompts; GPT-4.1 no wording beyond facts and famous quotes\\
 Large open models (70B+) & Yes & Yes & GPU rental & --- & Undisclosed & Unknown. Not tested\\
 \bottomrule
 \end{tabularx}
@@ -899,8 +920,8 @@ suspicion\\
 Gemini 3.x (Google) & No reproduction; knows the article-number pattern far better than any open model (2 near-exact
 numbers, not repeated); cannot map a number to its article & Undisclosed (AI Act summary names no dataset; no
 \texttt{Google-Extended} opt-out) & Gemma (moderate) & \textbf{Main suspicion}, unproven\\
-GPT / ChatGPT (OpenAI) & Not tested (API key needed) & \textbf{Declared}: Common Crawl text (GPT-5.2, 5.5, 6 Astra; to
-May 2026); GPTBot allowed on news until March 2026 & gpt-oss untested & Likely in training data; no behavioural test\\
+GPT / ChatGPT (OpenAI) & Recitation only: GPT-5.4 refuses; GPT-4.1 no wording beyond facts and famous quotations, Garnier not repeated & \textbf{Declared}: Common Crawl text (GPT-5.2, 5.5, 6 Astra; to
+May 2026); GPTBot allowed on news until March 2026 & gpt-oss untested & Likely in training data; nothing found\\
 Claude (Anthropic) & No reproduction, even of \emph{La Contra} (4.5 and 5.5 models) & Undisclosed (summaries not
 retrievable); ClaudeBot allowed on news until March 2026 & --- & Nothing found; possible\\
 Mistral Large 3 / Le Chat & Not tested (Mistral-7B: faint trace only) & \textbf{Declared}: Common Crawl (to July 2025)
@@ -961,9 +982,9 @@ To look for evidence that models were trained on these articles, we ran three ki
 
 Second, \emph{exclusive-knowledge tests} check whether a model knows particulars found only on the newspaper's own pages, such as an article's web-address number, its byline or a detail no other outlet reported. We found a trace only in Gemini, which knows the pattern of \emph{La Vanguardia}'s article numbering well, far better than any other model. Given a headline and a date, Gemini guesses that number to within a few days' worth of articles. However, this could be explained by Gemini having seen many external references to the articles rather than the articles themselves.
 
-Finally, \emph{recitation tests} check whether any model can repeat fragments of \emph{La Vanguardia} articles word for word. This would demonstrate \emph{memorization}, which has different legal implications from training alone (see the German \emph{GEMA} case). Such tests rarely succeed: models memorize only text they have seen many times (popular songs, well-known books, etc.), and modern models have filters to prevent this behavior. After many attempts, we found suspicious behavior in Claude, which can reproduce short fragments of the most-copied \emph{La Vanguardia} article (the 2010 interview with 1,279 copies). Gemini did not show this behavior; ChatGPT was not tested.
+Finally, \emph{recitation tests} check whether any model can repeat fragments of \emph{La Vanguardia} articles word for word. This would demonstrate \emph{memorization}, which has different legal implications from training alone (see the German \emph{GEMA} case). Such tests rarely succeed: models memorize only text they have seen many times (popular songs, well-known books, etc.), and modern models have filters to prevent this behavior. After many attempts, we found suspicious behavior in Claude, which can reproduce short fragments of the most-copied \emph{La Vanguardia} article (the 2010 interview with 1,279 copies). Gemini and OpenAI's GPT-4.1 did not show this behavior, and the current GPT-5.4 refused every request to continue an article.
 
-We did not test every model: GPT, Mistral Large, DeepSeek and Grok remain untested. The questions that remain open are training after the opt-out on older copies, copies obtained unlawfully, memorized content, and AI assistants that fetch and reuse articles when answering.
+We did not test every model: Mistral Large, DeepSeek and Grok remain untested, and GPT only with recitation tests. The questions that remain open are training after the opt-out on older copies, copies obtained unlawfully, memorized content, and AI assistants that fetch and reuse articles when answering.
 \textbf{Two warnings.} First, the opt-out is incomplete. The site's \texttt{robots.txt} blocks the training crawlers
 of OpenAI, Anthropic, Common Crawl and ByteDance, but not those of xAI or Meta, nor Google's AI-training token
 (\texttt{Google-Extended}), nor the agents that fetch pages for AI assistants at answer time; and there is no other

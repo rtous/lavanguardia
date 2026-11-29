@@ -1,4 +1,4 @@
-# Experiment status (updated 2026-11-26, 22:30 UTC: end of the Colab session, ALL JOBS STOPPED)
+# Experiment status (updated 2026-11-29, session 13: OpenAI M13/M13b done)
 
 Exploratory phase: the aim is to find viable avenues, not to finish every experiment. For each experiment: what was
 done, why it is incomplete (if it is), what that implies, and whether finishing it is worth it.
@@ -58,6 +58,7 @@ Legend for "worth finishing": **Yes** (cheap and informative), **Only if** (cond
 | **M13b dense probe of the Garnier interview** (follow-up of an M13 observation; pre-registered `docs/prereg/m13b_garnier_dense.md`, eb21011) | **Claude Opus 4.5 complete**; Gemini 3.1 FL running | Gemini | **Claude: Garnier > 4 La Contra controls**, median 4 vs 2, max 13 vs 10, p=0.0046 (p=0.0012 dropping runs found in the prompt); 13-word run "permite anticipar el presente a través de la memoria del futuro. En física". Suspicious, not proof: one article, non-independent windows, short runs Gemini (complete): **null**, p=0.41 | Done (M13c below) |
 | **M13c dense probe of the next most-copied La Contra interviews** (Gérvas 490, wi-fi 373, L'Ecuyer 247 copies; pre-registered `docs/prereg/m13c_lacontra_dense.md`, 822a8d3) | **Complete** on Claude Opus 4.5 and Gemini 3.1 FL | — | **Claude: null**, article-level p=0.38 (3 vs 8), window p=0.53, max 7 vs 10, 0 runs ≥12; with Garnier p=0.19 (not confirmatory). Quote-flag artifact on L'Ecuyer (odd number of " in crawled text); ignoring the flag: p=0.069 (exploratory). **Gemini: null**, p=0.91 (members below controls). → Garnier signal does not generalize | — |
 | URL number in IDs, not days (`src/m10_id_error.py`, exploratory) | Done | — | Gemini = ideal date-only guesser over ~1,500 dated URLs (median 1,325 vs 1,281 IDs); open models 65–900 days. 2 near-exact hits (±3 IDs; p≈0.04, not prereg.). **Suspicious, unproven** | Follow-ups: linked vs never-linked articles, Gemma vs Llama/Qwen same size, GPT/Claude, other outlet, post-opt-out IDs |
+| **M13 / M13b on OpenAI** (amendments `m13_amendment2_openai_20261129.md`, `m13b_amendment1_openai_20261129.md`) | **Complete**: GPT-5.4 (cutoff Aug 2025) M13; GPT-4.1 (Jun 2024) M13 + M13b. US$3.29 total | — | **GPT-5.4 refuses all 1,040 attempts** (p=0.99): uninformative. **GPT-4.1**: pre-registered M13 primary p=0.0009 and M13b p=0.0067, but explained by refusing controls far more (openings 96% vs 56%) + facts of famous stories (Helgen, Belmonte, Pope quotes); complied-only (exploratory, `src/refusal_conditioned.py`): M13 mid p=0.42, M13b p=0.51. Garnier not reproduced. 27 GPT-5.4 rows rebuilt from evidence (stash incident) | **No** more OpenAI extraction. Lesson: report refusal rates per set and complied-only scores for every API extraction test |
 | La Contra question → answer recall | Gemini 3.5 Flash-Lite (202+76), Gemma-2 base | Other local models cancelled (weaker in all earlier tests) | No signal (7% vs 7%; hits guessable) | **No** |
 | Collection fingerprint (La Contra format, LV house style in generated text) | Designed, not implemented | Session stopped | Cheap (≈30 generations per model per prompt); needs other outlets as controls | **Yes** as a free triage test, if triage continues |
 
@@ -66,7 +67,7 @@ Legend for "worth finishing": **Yes** (cheap and informative), **Only if** (cond
 | Item | Needs | Worth it? |
 |---|---|---|
 | ~~Positive control~~ **Done** (see below) | — | — |
-| OpenAI models | API key; only black-box tests apply | **Only if** triage continues: the URL test costs cents |
+| OpenAI models | Recitation tests done (M13/M13b, session 13). Untested: URL-number test (M10, cents) | **Only if** triage continues: the URL test costs cents |
 | Copyright traps | Publisher decision; protects only future content | **Yes** (no direct cost; start now) |
 
 ## Deadlines (see paper, "Which models can be tested at collection level, and until when")
