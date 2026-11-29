@@ -25,7 +25,7 @@ while true; do
   [ -r /root/.gh_token ] && GH_TOKEN=$(tr -d ' \n' < /root/.gh_token)  # re-read each loop: the token can be added later
   for f in results/m11_nyt_style_*.jsonl results/m11_*summary*.json results/m12_url_reverse_*.jsonl results/m12_url_reverse_summary.json \
            results/rerun_custody/*.jsonl results/rerun_custody/*.json \
-           results/rerun_custody2/*.jsonl results/rerun_custody2/*.json results/m13_most_copied_*.jsonl results/m13_*summary*.json; do
+           results/rerun_custody2/*.jsonl results/rerun_custody2/*.json results/m13_most_copied_*.jsonl results/m13_*summary*.json results/m14_*.jsonl results/m14_*.json; do
     [ -e "$f" ] && git add "$f"  # one by one: a pattern matching nothing would make git add skip all
   done
   if ! git diff --cached --quiet; then

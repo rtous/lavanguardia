@@ -12,8 +12,11 @@ Pilot questions: (1) coverage: how often the true word is in the top 20; (2) rep
 
   python -I src/m14_openai_nexttoken.py pilot --model gpt-4o-mini-2024-07-18 [--n 10 --k 20 --repeat 5]
   python -I src/m14_openai_nexttoken.py summary          -> results/m14_pilot_summary.json
+  Main run (docs/prereg/m14_openai_nexttoken.md):
+  python -I src/m14_openai_nexttoken.py run --model gpt-4o-mini-2024-07-18 --workers 16
+  python -I src/m14_openai_nexttoken.py analyze --model gpt-4o-mini-2024-07-18   -> results/m14_summary_<model>.json
 """
-import argparse, glob, json, math, os, random, re, statistics, sys
+import argparse, glob, hashlib, json, math, os, random, re, statistics, sys
 import concurrent.futures as cf
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -129,6 +132,130 @@ def rescore(rows):
                                                      e.decode(e.encode(r["true_word"])[:1])}
 
 
+# ---------------------------------------------------------------- main run (docs/prereg/m14_openai_nexttoken.md)
+MAIN_K, MAIN_MAX_POS, PILOT_N, PILOT_SEED, N_REPEAT = 30, 330, 10, 14, 30
+
+
+def main_articles():
+    out = []
+    for path, st in (("data/cc/members.jsonl", "member"), ("data/cc/controls.jsonl", "control")):
+        rows = load(path, 10**9, PILOT_SEED)
+        out += [dict(a, set=st) for a in rows[PILOT_N:]]  # the first PILOT_N after the pilot's shuffle were the pilot
+    return out
+
+
+def main_positions(a, e):
+    toks = e.encode(a["text"])
+    cand = [i for i in range(MIN_POS, min(MAIN_MAX_POS, len(toks))) if re.fullmatch(r" [^\W\d_]{3,}", e.decode([toks[i]]))]
+    rnd = random.Random(int(hashlib.sha256(a["id"].encode()).hexdigest()[:12], 16))
+    rnd.shuffle(cand)
+    return toks, sorted(cand[:MAIN_K])
+
+
+def run_main(model, workers):
+    e = enc()
+    arts = main_articles()
+    out = f"results/m14_{model}.jsonl"
+    done = set()
+    if os.path.exists(out):
+        done = {(r["article_id"], r["pos"], r["repeat"]) for r in map(json.loads, open(out)) if not r.get("api_error")}
+    rep_ids = set()
+    for st in ("member", "control"):  # repeatability subset: first N_REPEAT articles of each set
+        rep_ids |= {a["id"] for a in [x for x in arts if x["set"] == st][:N_REPEAT]}
+    jobs = []
+    for a in arts:
+        toks, pos = main_positions(a, e)
+        jobs += [(a, i, toks, 0) for i in pos if (a["id"], i, 0) not in done]
+    for a in arts:  # repeats last, so the primary data come first
+        if a["id"] in rep_ids:
+            toks, pos = main_positions(a, e)
+            jobs += [(a, i, toks, 1) for i in pos if (a["id"], i, 1) not in done]
+    print(f"{model}: {len(arts)} articles, {len(jobs)} calls to run", flush=True)
+    errors = 0
+    with open(out, "a", encoding="utf-8") as f, cf.ThreadPoolExecutor(workers) as ex:
+        for c, r in enumerate(ex.map(lambda x: one(model, *x[:3], e, x[3]), jobs)):
+            f.write(json.dumps(r, ensure_ascii=False) + "\n")
+            f.flush()
+            errors = errors + 1 if r.get("api_error") else 0
+            if errors >= 50:
+                print("50 consecutive API errors: stopping (quota/billing?)", flush=True)
+                os._exit(2)
+            if c % 1000 == 999:
+                print(f"  {c + 1}/{len(jobs)}", flush=True)
+    print("done", flush=True)
+
+
+def analyze(model):
+    import numpy as np
+    from scipy.stats import mannwhitneyu
+    rows = [r for r in map(json.loads, open(f"results/m14_{model}.jsonl")) if not r.get("api_error")]
+    rescore(rows)
+    ref = {(r["id"], r["set"]): -r["loss"] for r in map(json.loads, open("results/m5_gpt2es.jsonl"))}
+    meta = {(a["id"], a["set"]): a for a in main_articles()}
+    by = {}
+    for r in rows:
+        if r["repeat"] == 0:
+            by.setdefault((r["article_id"], r["set"]), []).append(r)
+    arts = []
+    for k, v in by.items():
+        if k not in ref or len(v) < MAIN_K:
+            continue
+        lps = sorted(x["logprob"] for x in v)
+        arts.append({"id": k[0], "set": k[1], "S": statistics.mean(lps), "mink": statistics.mean(lps[:6]), "R": ref[k],
+                     "pub_date": meta[k]["pub_date"], "section": meta[k]["section"],
+                     "cov": statistics.mean(x["in_top20"] for x in v), "top1": statistics.mean(x["top1_ok"] for x in v)})
+
+    def resid(score, sub):
+        c = [a for a in sub if a["set"] == "control"] if any(a["set"] == "control" for a in sub) else sub
+        b, a0 = np.polyfit([a["R"] for a in c], [a[score] for a in c], 1)
+        return {a["id"] + a["set"]: a[score] - (a0 + b * a["R"]) for a in sub}
+
+    def test(x, y, alt="greater"):
+        if not x or not y:
+            return None
+        t = mannwhitneyu(x, y, alternative=alt)
+        return {"n": [len(x), len(y)], "auc": round(float(t.statistic) / (len(x) * len(y)), 4), "p": float("%.3g" % t.pvalue)}
+
+    M = [a for a in arts if a["set"] == "member"]; C = [a for a in arts if a["set"] == "control"]
+    res = {"model": model, "articles": {"member": len(M), "control": len(C)}}
+    rs = resid("S", arts)
+    res["primary_calibrated_S"] = test([rs[a["id"] + "member"] for a in M], [rs[a["id"] + "control"] for a in C])
+    res["uncalibrated_S"] = test([a["S"] for a in M], [a["S"] for a in C])
+    rk = resid("mink", arts)
+    res["min20_calibrated"] = test([rk[a["id"] + "member"] for a in M], [rk[a["id"] + "control"] for a in C])
+    res["coverage"] = {st: round(statistics.mean(a["cov"] for a in g), 4) for st, g in (("member", M), ("control", C))}
+    res["top1"] = {st: round(statistics.mean(a["top1"] for a in g), 4) for st, g in (("member", M), ("control", C))}
+    # placebos: residuals from the same control-fitted line
+    early = [rs[a["id"] + "control"] for a in C if a["pub_date"] <= "20251130"]
+    late = [rs[a["id"] + "control"] for a in C if a["pub_date"] > "20251130"]
+    res["placebo_controls_SepNov2025_vs_Dec2025Mar2026"] = test(early, late, "two-sided")
+    m20 = [rs[a["id"] + "member"] for a in M if a["pub_date"].startswith("2020")]
+    m22 = [rs[a["id"] + "member"] for a in M if a["pub_date"].startswith("2022")]
+    res["placebo_members_2020_vs_2022"] = test(m20, m22, "two-sided")
+    # section-matched (stratified): per section with >= 10 in both sets, Mann-Whitney; combined with Stouffer weights
+    from scipy.stats import norm
+    zs, ws, secs = [], [], {}
+    for sec in sorted({a["section"] for a in arts}):
+        x = [rs[a["id"] + "member"] for a in M if a["section"] == sec]; y = [rs[a["id"] + "control"] for a in C if a["section"] == sec]
+        if len(x) >= 10 and len(y) >= 10:
+            t = test(x, y); secs[sec] = t
+            zs.append(norm.isf(t["p"])); ws.append((len(x) * len(y) / (len(x) + len(y))) ** 0.5)
+    if zs:
+        z = sum(w * q for w, q in zip(ws, zs)) / sum(w * w for w in ws) ** 0.5
+        res["section_matched"] = {"sections": secs, "stouffer_z": round(z, 3), "p": float("%.3g" % norm.sf(z))}
+    pair = {}
+    for r in rows:
+        pair.setdefault((r["article_id"], r["pos"]), {})[r["repeat"]] = r["logprob"]
+    d = [abs(v[0] - v[1]) for v in pair.values() if 0 in v and 1 in v]
+    res["repeatability"] = {"pairs": len(d), "median_abs_diff": round(statistics.median(d), 4) if d else None,
+                            "share_identical": round(sum(x == 0 for x in d) / len(d), 4) if d else None}
+    pin, pout = next((v for k_, v in PRICE.items() if model.startswith(k_)), (0, 0))
+    res["calls"] = len(rows)
+    res["cost_usd"] = round(sum(r["prompt_tokens"] or 0 for r in rows) * pin / 1e6 + sum(r["completion_tokens"] or 0 for r in rows) * pout / 1e6, 3)
+    print(json.dumps(res, indent=1))
+    json.dump(res, open(f"results/m14_summary_{model}.json", "w"), indent=1)
+
+
 PRICE = {"gpt-4o-mini": (0.15, 0.6), "gpt-4.1": (2.0, 8.0), "gpt-4o": (2.5, 10.0)}  # US$ per 1M in/out
 
 
@@ -169,7 +296,7 @@ def summary():
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("cmd", choices=["pilot", "summary"])
+    ap.add_argument("cmd", choices=["pilot", "summary", "run", "analyze"])
     ap.add_argument("--model")
     ap.add_argument("--n", type=int, default=10)
     ap.add_argument("--k", type=int, default=20)
@@ -177,4 +304,5 @@ if __name__ == "__main__":
     ap.add_argument("--seed", type=int, default=14)
     ap.add_argument("--workers", type=int, default=8)
     a = ap.parse_args()
-    pilot(a.model, a.n, a.k, a.repeat, a.seed, a.workers) if a.cmd == "pilot" else summary()
+    {"pilot": lambda: pilot(a.model, a.n, a.k, a.repeat, a.seed, a.workers), "summary": summary,
+     "run": lambda: run_main(a.model, a.workers), "analyze": lambda: analyze(a.model)}[a.cmd]()
