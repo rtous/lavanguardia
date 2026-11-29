@@ -837,3 +837,8 @@ calibration; exclude pilot articles; refusals/coverage per set), then run.
   articles (cites Carlini 2023, Kandpal 2022 [new bibitem], Duan 2024); (b) heavy chat tuning blurs training-text
   traces, base models not released; (c) four limitations of word-by-word vs full probabilities.
   Token estimate is rough (pages × 600–900 tokens; FineWeb-2 hit lists hold only text heads).
+- Paper (Section "Which models can be tested"): step-by-step explanation of the word-by-word method with a real pilot
+  example ("difícil ciclo" → "elect" 95.0% + " electoral" 0.06%; tokenization verified), and the **logit-bias trick**
+  (formula p = p'/(e^b(1−p')+p'); Carlini et al. 2024, Finlayson et al. 2024 [new bibitems]; not tested; check costs
+  < 1 cent; agree with counsel). Corrected in chat: 30 words scored of ~137 eligible in tokens 40–329 (article median
+  700 words / 960 tokens); scoring all words ≈ US$40 on 4o-mini, ≈ US$500 on 4.1.

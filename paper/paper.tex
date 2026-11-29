@@ -981,6 +981,46 @@ this test on this model, not training. Repeated calls differ slightly (median 0.
 gpt-3.5-turbo-instruct) were shut down on 28 September 2026 (now ``deprecated'' on the API), so that window has closed.
 \item \emph{Anthropic} returns no probabilities. \emph{Google} did not enable them on any Gemini model available to us.
 \end{itemize}
+\paragraph{How the word-by-word method works.} A language model writes text one \emph{token} at a time (a token is a
+word or a piece of a word: ``electoral'' may be one token or ``elect'' + ``oral''). Before writing each token, it
+assigns a probability to every possible next token. Texts a model saw in training tend to get slightly higher
+probabilities for their actual next words. The full-probability method reads these probabilities for every token of
+an article in one pass. OpenAI's API does not allow that, but for the \emph{first} token a chat model writes in its
+reply it returns the 20 most likely tokens with their probabilities (the API's maximum). The method uses this:
+\begin{enumerate}
+\item \emph{Choose words to score.} Per article, 30 words drawn at random (fixed seed) from the words of 3 or more
+letters in tokens 40--329, roughly the first third (median article: 700 words, 960 tokens, 137 eligible words).
+The range matches the part already scored by the 2018 Spanish reference model used for the time calibration.
+\item \emph{Ask for the next token.} For each chosen word, one query: an instruction (``you are an autocompletion
+engine for newspaper texts; continue exactly where the text stops''), then the headline and up to 300 tokens of the
+article ending just before the word. The model may write only one token; temperature 0.
+\item \emph{Read the probability of the true word.} The reply's first token usually has no leading space, so a word
+can appear whole (`` electoral'') or as its first piece (``elect''); we add the probabilities of both. If neither is
+among the 20 returned, the word gets a floor value (the 20th probability, halved).
+\item \emph{Score the article} as the average over its 30 words (in log-probability), \emph{remove the time effect}
+by subtracting what the 2018 reference model predicts for that article, and compare articles published before the
+model's cutoff with articles published after it.
+\end{enumerate}
+\emph{Real example} (pilot, GPT-4o-mini; \emph{La Vanguardia}, 11 July 2021). The query ends ``\dots vuelven a quedar
+conectados con el PSOE en vistas a un difícil ciclo''; the true next word is ``electoral''. The API returned
+``elect'' 95.0\%, ``pol'' 4.2\%, ``ele'' 0.3\%, ``de'' 0.2\%, ``que'' 0.1\%, `` electoral'' 0.06\%, \dots\ The
+word's score is 95.0 + 0.06 = 95.1\%: the model found this word very predictable, as it would for any fluent text.
+Only the \emph{average} difference between hundreds of older and newer articles carries information.
+
+\paragraph{A possible extension: the logit-bias trick (not tested).} The weakest point above is that a word outside
+the top 20 gets only a floor value. OpenAI's API has a documented parameter, \texttt{logit\_bias}, that adds a fixed
+amount $b$ to the model's internal score for chosen tokens before probabilities are computed (it is meant to make a
+word more or less likely, for example to ban it). If we add a large bias to the true word, it enters the top 20; if
+the returned probability $p'$ is the biased one, the original probability follows exactly from
+$p = p' / \big(e^{b}(1-p') + p'\big)$. One query per word would then give the true word's probability even when it
+is unlikely, which removes the floor values and brings the method much closer to full probabilities, at the same cost.
+Researchers used this kind of combination of \texttt{logit\_bias} and returned probabilities in 2024 to recover
+far more of commercial models' probabilities than the APIs intended \cite{carlini2024,finlayson2024}, and providers
+changed their APIs after disclosure. Whether it still works on OpenAI's current API is unknown to us; it can be
+checked with a neutral sentence for under a cent. Even if it works, it does not remove the other limits (chat
+tuning, no base model, small run-to-run variation), and its use should be agreed with counsel, because a court may
+see it differently from a plain query.
+
 For Claude, Gemini and GPT-5.4 the collection test is possible only through \textbf{court-ordered access} by an expert, as with
 the output logs ordered disclosed in the NYT case. Black-box tests (extraction, knowledge probes) remain possible
 while a model version is online.
@@ -1118,6 +1158,8 @@ coding agent (Claude Code).
 \bibitem{azurepm} Microsoft. Azure AI Content Safety: protected material detection (text). \url{https://learn.microsoft.com/azure/ai-services/content-safety/concepts/protected-material}, read 2026-11-28.
 \bibitem{openaijournalism} OpenAI. OpenAI and journalism, 8 January 2024. \url{https://openai.com/index/openai-and-journalism/}.
 \bibitem{kandpal2022} N.~Kandpal, E.~Wallace, C.~Raffel. Deduplicating training data mitigates privacy risks in language models. \emph{ICML}, 2022.
+\bibitem{carlini2024} N.~Carlini et al. Stealing part of a production language model. \emph{ICML}, 2024.
+\bibitem{finlayson2024} M.~Finlayson, X.~Ren, S.~Swayamdipta. Logits of API-protected LLMs leak proprietary information. \emph{COLM}, 2024.
 \bibitem{duan2024} M.~Duan et al. Do membership inference attacks work on large language models? \emph{COLM}, 2024.
 \bibitem{das2024} D.~Das, J.~Zhang, F.~Tram\`er. Blind baselines beat membership inference attacks for foundation models. arXiv:2406.16201, 2024.
 \end{thebibliography}
