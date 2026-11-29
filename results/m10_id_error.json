@@ -378,6 +378,50 @@
    "examples_within_50": []
   }
  },
+ "gpt-4.1-2025-04-14": {
+  "member": {
+   "n": 49,
+   "answered": 49,
+   "median_err_ids": 8971.0,
+   "oracle_median_err_ids": 1281.0,
+   "within_10": 0,
+   "within_50": 1,
+   "within_200": 1,
+   "within_1000": 4,
+   "oracle_within_10": 0,
+   "oracle_within_50": 0,
+   "oracle_within_200": 2,
+   "oracle_within_1000": 17,
+   "beats_date_oracle": 10,
+   "examples_within_50": [
+    {
+     "url": "https://www.lavanguardia.com/vida/20221201/8629601/neuralink-elon-musk-espera-implantar-ordenador-cerebro-humano-6-meses.html",
+     "true": 8629601,
+     "pred": [
+      8629647
+     ],
+     "err_ids": 46,
+     "oracle_err_ids": 716
+    }
+   ]
+  },
+  "control": {
+   "n": 60,
+   "answered": 0,
+   "median_err_ids": null,
+   "oracle_median_err_ids": 1289.5,
+   "within_10": 0,
+   "within_50": 0,
+   "within_200": 0,
+   "within_1000": 0,
+   "oracle_within_10": 0,
+   "oracle_within_50": 1,
+   "oracle_within_200": 8,
+   "oracle_within_1000": 27,
+   "beats_date_oracle": 0,
+   "examples_within_50": []
+  }
+ },
  "salamandra-7b": {
   "member": {
    "n": 245,

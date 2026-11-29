@@ -776,3 +776,20 @@ Anthropic AI Act summary, CATalog; (5) rotate keys.
 **Next:** (1) GPU queue: M11 Llama-3.1 (72/200) → M11 Qwen (48/200) → open models' M13 primary tests
 (`./src/run_colab_session12b.sh`, needs HF_TOKEN); (2) optional cheap OpenAI triage: M10 URL-number test on GPT-4.1
 (cents); (3) server logs, Anthropic AI Act summary, CATalog; (4) rotate keys (pasted in chat again).
+
+## 2026-11-29 — Session 14: M10 URL-number test on GPT-4.1 (fresh Colab runtime, T4)
+- Fresh runtime restored from GitHub (0b5e798) + `colab_sync.sh restore` (data/ evidence/ logs/). Keys: OpenAI in
+  `.env` (600), GH token in `/root/.gh_token` (600). User pasted all keys in chat again → **rotate**.
+- **M10 amendment** (`docs/prereg/m10_amendment_openai_20261129.md`, 5ee9d0a, pushed before any M10 OpenAI query):
+  `gpt-4.1-2025-04-14`, the same 120 url_id items as Gemini 3.1/3.5 Flash-Lite (checked), temperature 0, seed 0.
+  `m10_exclusive_facts.py` routes OpenAI models through `ask_openai(temperature=0, seed=0)`.
+- **Result**: GPT-4.1 knows LV's article counter, less precisely than Gemini: median 9 days, 21/49 members within
+  7 days vs 0/59 controls (p=3.2e-9); in IDs median error 8,971 vs date-only oracle 1,281 (Gemini 1,325–1,638); beats
+  the oracle on 10/49 (Gemini 23–26); one within 46 IDs (Neuralink, 2022-12-01). 0 exact. 120/120 OK, < US$0.10.
+  → The counter skill is not Google-specific (weakens "Google's own crawl" as a needed explanation).
+- Paper: GPT-4.1 M10 result (abstract, questions, table C, finding C, evidence item, avenues, verdict table, In short);
+  **possible licensing agreements** of LV with AI providers (presumably Google) as an explanation of opt-out gaps
+  (opt-out chronology, verdict table, In short warning; tech report opt-out section); *In short* opening tightened
+  (user: less pedagogical on Common Crawl). Technical report: M10 table row + paragraph. PDFs rebuilt.
+**Next:** as session 13 (GPU queue M11 Llama/Qwen → open models' M13 primaries; server logs; Anthropic AI Act
+summary; CATalog); optional: M10 URL test on Claude (cents).

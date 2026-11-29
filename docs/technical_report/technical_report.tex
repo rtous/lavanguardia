@@ -425,7 +425,9 @@ A 2022 article page captured in 2023 carried no TDM-reservation meta tag or head
 \texttt{robots: index, follow}. Before March 2026 there was therefore no machine-readable reservation covering news
 articles (Section~\ref{sec:lawful}). The current file (checked 25~Nov.~2026) still names no answer-time agent
 (\texttt{OAI-SearchBot}, \texttt{ChatGPT-User}, \texttt{PerplexityBot}) and no \texttt{Google-Extended} rule, so
-retrieval by AI assistants at answer time is not opted out.
+retrieval by AI assistants at answer time is not opted out. The newspaper may have licensing or content agreements
+with some AI providers (presumably Google, possibly others), which would explain some of these gaps and would make use
+by those providers licensed; we have no information on them, and the publisher must confirm them before any claim.
 
 \subsection{Presence in public training datasets}\label{sec:presence}
 Model developers rarely train on raw Common Crawl. They use filtered, deduplicated derivatives. To check that
@@ -719,6 +721,7 @@ Gemma-2-9B (base, page) & 0/60 -- 0/60 & 0/60 -- 0/60 & 0/60 -- 0/38 & 11/60 -- 
 Llama-3.1-8B (base, page) & 0/60 -- 0/60 & 0/60 -- 0/60 & 0/60 -- 0/38 & 5/60 -- 2/30 & 0/49 -- 1/60\\
 Llama-3.1-8B-Instruct (question) & 0/60 -- 0/60 & 0/60 -- 0/60 & 0/60 -- 0/38 & 2/60 -- 5/30 & 0/17 -- 0/0\\
 Qwen2.5-7B-Instruct (question) & 0/60 -- 0/60 & 0/60 -- 0/60 & 0/60 -- 0/38 & 3/60 -- 4/30 & 0/49 -- 0/56\\
+GPT-4.1 (question; URL only) & 0/60 -- 0/60 & -- & -- & -- & \textbf{21/49 -- 0/59}\\
 \bottomrule
 \end{tabular}}
 \caption{M10 screening: correct answers, members -- controls. The last column counts predicted article numbers whose
@@ -733,6 +736,14 @@ the true number is 8746377 and Gemini answered 8746375. For 2021--2023 members t
 (16 of 49 within one day, 30 within a week). For articles published after its training it fails completely, with
 round numbers far from the real range (Figure~\ref{fig:m10}). Gemma-2 has a rough idea (right number of digits,
 median distance 162 days); the other open models do not.
+OpenAI's \texttt{gpt-4.1-2025-04-14} (cutoff 2024-06-01) was run on the same 120 URL items under a pre-registered
+amendment (\texttt{docs/prereg/m10\_amendment\_openai\_20261129.md}; temperature 0, seed 0; \texttt{evidence/m10\_exclusive/}):
+median distance 9 days (8 of 49 within one day, 21 within a week, 40 within a month) against none of 59 controls
+($p=3\times10^{-9}$; one control answered ``no lo sé''). In article numbers its median error is 8,971, against 1,281 for
+the ideal date-only guesser and 1,325--1,638 for Gemini; it beats that guesser on 10 of 49 members (Gemini 23--26) and
+comes within 46 numbers once (an article of 1 December 2022). GPT-4.1 has therefore absorbed the counter too, less
+precisely than Gemini, so the skill is not specific to Google's data; the same reading applies (URL exposure, not
+article memorization).
 
 \begin{figure}[h]\centering
 \includegraphics[width=\linewidth]{figures/fig_m10_urlid.pdf}
