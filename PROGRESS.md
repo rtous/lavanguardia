@@ -822,3 +822,8 @@ calibration; exclude pilot articles; refusals/coverage per set), then run.
   >> logs/m14_gpt4omini.log` (resumable: rerun skips done rows); autosave now includes `results/m14_*`. Then
   `analyze --model gpt-4o-mini-2024-07-18` → `results/m14_summary_gpt-4o-mini-2024-07-18.json`.
   (Note: a `pgrep -f autosave.sh || start` one-liner matched its own shell and never started autosave; started directly.)
+- **M14 GPT-4o-mini complete (null)**: 35,490 calls, 0 errors, US$1.30. Calibrated AUC 0.488 (p=0.76), uncalibrated
+  0.494, min-20% 0.497; coverage 76.6/75.8%; placebos null; section-matched z=−0.42. No time effect even uncalibrated
+  (open models all show one) → measure probably too coarse. Repeats: median |Δ| 0.083, 13% identical (less stable
+  than the pilot suggested). Paper (abstract, questions, avenues, models table, closed-models paragraph, conclusions,
+  In short), technical report, experiment_status updated; PDFs rebuilt. OpenAI total ≈ US$5.1 of US$20.

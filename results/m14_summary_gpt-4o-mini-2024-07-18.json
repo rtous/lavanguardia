@@ -1,0 +1,124 @@
+{
+ "model": "gpt-4o-mini-2024-07-18",
+ "articles": {
+  "member": 685,
+  "control": 438
+ },
+ "primary_calibrated_S": {
+  "n": [
+   685,
+   438
+  ],
+  "auc": 0.4878,
+  "p": 0.756
+ },
+ "uncalibrated_S": {
+  "n": [
+   685,
+   438
+  ],
+  "auc": 0.4937,
+  "p": 0.64
+ },
+ "min20_calibrated": {
+  "n": [
+   685,
+   438
+  ],
+  "auc": 0.4968,
+  "p": 0.572
+ },
+ "coverage": {
+  "member": 0.7657,
+  "control": 0.7583
+ },
+ "top1": {
+  "member": 0.3472,
+  "control": 0.3473
+ },
+ "placebo_controls_SepNov2025_vs_Dec2025Mar2026": {
+  "n": [
+   200,
+   238
+  ],
+  "auc": 0.4803,
+  "p": 0.478
+ },
+ "placebo_members_2020_vs_2022": {
+  "n": [
+   220,
+   204
+  ],
+  "auc": 0.4843,
+  "p": 0.577
+ },
+ "section_matched": {
+  "sections": {
+   "cultura": {
+    "n": [
+     98,
+     51
+    ],
+    "auc": 0.5144,
+    "p": 0.387
+   },
+   "deportes": {
+    "n": [
+     51,
+     48
+    ],
+    "auc": 0.5723,
+    "p": 0.108
+   },
+   "economia": {
+    "n": [
+     104,
+     69
+    ],
+    "auc": 0.4567,
+    "p": 0.833
+   },
+   "internacional": {
+    "n": [
+     104,
+     55
+    ],
+    "auc": 0.5171,
+    "p": 0.362
+   },
+   "opinion": {
+    "n": [
+     88,
+     76
+    ],
+    "auc": 0.477,
+    "p": 0.695
+   },
+   "politica": {
+    "n": [
+     134,
+     68
+    ],
+    "auc": 0.4816,
+    "p": 0.666
+   },
+   "vida": {
+    "n": [
+     100,
+     69
+    ],
+    "auc": 0.4691,
+    "p": 0.753
+   }
+  },
+  "stouffer_z": -0.42,
+  "p": 0.663
+ },
+ "repeatability": {
+  "pairs": 1800,
+  "median_abs_diff": 0.0828,
+  "share_identical": 0.1294
+ },
+ "calls": 35490,
+ "cost_usd": 1.303
+}

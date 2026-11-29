@@ -43,7 +43,7 @@ knowledge of the newspaper's article numbering (shared, less precisely, by OpenA
 answer-time retrieval tests on consumer AI products, and copyright traps for future content. The collection-level
 test, the most promising route to a sound statistical statement, needs probabilities for a supplied text. Claude and Gemini do not expose them, so for them it needs court-ordered
 expert access; OpenAI's GPT-4o, GPT-4.1, GPT-5.2 and GPT-5.5 expose them only word by word, an approximation our
-pilot shows is feasible and cheap. The full experimental
+pilot shows is feasible and cheap; a pre-registered run on GPT-4o-mini (685 vs 438 articles) found nothing. The full experimental
 record is in an accompanying technical report.
 \end{abstract}
 
@@ -144,7 +144,7 @@ Probable but undocumented: the others (Section~\ref{sec:presence}, Tables~\ref{t
 \emph{Evidence:} statistical traces in the model itself, measured against articles it could not have seen
 (collection-level tests), and comparisons of versions with different training cutoffs, which also date the
 training. These need word probabilities, so they work directly on open-weight models, word by word on some OpenAI
-models (pilot done), and on Claude or Gemini only through court-ordered access (Section~\ref{sec:whichmodels}).
+models (GPT-4o-mini: null), and on Claude or Gemini only through court-ordered access (Section~\ref{sec:whichmodels}).
 \emph{So far:} not established for any model. The open models show faint traces, as large as those of Apertus,
 which is known to have been trained on the articles, but knowledge of the period's events explains them. Llama-3.1
 versus Llama-3 gives a consistent hint, not confirmed. Training after the opt-out has not been tested: it would show
@@ -839,10 +839,11 @@ neutral tests. On three open models it takes about 14 hours on a free GPU; on Ge
 four days of free quota. Done on Salamandra: no difference from controls. Qwen and Llama running.
 \item \textbf{More black-box extraction on frontier APIs: not worth it now.} Every neutral attempt was negative. Spend on it
 (about \$100 per model at a scale where a 1--2\% hit rate would show) only if another signal flags a specific model.
-\item \textbf{Word-by-word collection test on OpenAI models: cheap, worth doing.} The pilot works (Section~\ref{sec:whichmodels});
-a pre-registered run on about 1,000 + 1,000 articles costs about US\$4 on GPT-4o-mini and a few hundred per set
-about US\$10 on GPT-4.1. It is the only collection-level test of a commercial model open to us, with the same time
-confound as on open models until the archive provides same-period controls.
+\item \textbf{Word-by-word collection test on OpenAI models: done on GPT-4o-mini (null); larger models only if
+cheap.} The pre-registered run (Section~\ref{sec:whichmodels}) found no difference, and the method did not even pick
+up the time effect that every open model shows, so it is probably too blunt at this size. GPT-4.1 (a few hundred
+articles per set, about US\$10) is the next step if any; with the publisher's archive (same-period controls) the
+test would become worth more.
 \item \textbf{Settle the article-number question: cheap, worth doing.} Compare Gemini's precision on articles that
 other sites link to with articles nobody links to; run Google's open Gemma models against Llama and Qwen of the same
 size (is it Google's data or model size?); ask Claude (cents; GPT-4.1 done: median 9 days, between Gemini and the
@@ -896,7 +897,7 @@ Unknown. No reproduction; knows the article-number pattern far better than open 
 map a number to its article\\
 Claude 4.5 / 5.5 (Anthropic) & No & No & Paid API & ? & Undisclosed (Jul--Aug 2025; Jun 2026) & Unknown. No
 reproduction, even of \emph{La Contra}\\
-GPT / ChatGPT (OpenAI) & No (except gpt-oss) & Word by word only (GPT-4o, 4.1, 5.2, 5.5; pilot done) & Paid API & ? & \textbf{Declares Common Crawl}
+GPT / ChatGPT (OpenAI) & No (except gpt-oss) & Word by word only (GPT-4o, 4.1, 5.2, 5.5; GPT-4o-mini: null) & Paid API & ? & \textbf{Declares Common Crawl}
 for GPT-5.2 (2018--Aug 2025), 5.5 (2018--Dec 2025), 6 Astra (2013--May 2026) (AI Act) & Unknown. GPT-5.4 refuses recitation prompts; GPT-4.1 no wording beyond facts and famous quotes\\
 Large open models (70B+) & Yes & Yes & GPU rental & --- & Undisclosed & Unknown. Not tested\\
 \bottomrule
@@ -950,7 +951,14 @@ temperature 0): the true word is among the 20 for 76--81\% of words (others get 
 almost exactly (194/200 identical top choices), and a word costs about US\$0.0006 on GPT-4.1 and US\$0.00005 on
 GPT-4o-mini, so 1,000 articles $\times$ 30 words cost about US\$4 on GPT-4o-mini. It is an approximation: the
 chat format and the cut at 20 alternatives distort absolute values, so only member-minus-control differences, after
-the same time calibration as for open models, count. The last models that scored supplied text (davinci-002, babbage-002,
+the same time calibration as for open models, count.
+\emph{Result on GPT-4o-mini} (cutoff October 2023; pre-registered, \texttt{docs/prereg/m14\_openai\_nexttoken.md};
+685 articles from 2020--2023 against 438 from September 2025--March 2026, 30 words each, 35,490 calls, US\$1.30):
+\textbf{no difference}. Calibrated AUC 0.49 ($p=0.76$), uncalibrated 0.49, lowest-20\% words 0.50; the true word
+was among the 20 alternatives for 77\% vs 76\% of words, and top choice for 35\% in both sets; both placebos and the
+section-matched test null. Unlike every open model, it shows no time effect even before calibration, which suggests
+the word-by-word measure (one token, top 20, chat format) is too coarse to pick up faint familiarity: the null bounds
+this test on this model, not training. Repeated calls differ slightly (median 0.08 in log-probability; 13\% identical). The last models that scored supplied text (davinci-002, babbage-002,
 gpt-3.5-turbo-instruct) were shut down on 28 September 2026 (now ``deprecated'' on the API), so that window has closed.
 \item \emph{Anthropic} returns no probabilities. \emph{Google} did not enable them on any Gemini model available to us.
 \end{itemize}
@@ -1027,7 +1035,7 @@ controls, answer-time retrieval tests on consumer assistants, and copyright trap
 \item \textbf{The collection-level test does not reach Claude or Gemini directly.} Without court-ordered
 access, it can establish training only for open-weight models (including the open relatives of commercial ones,
 which is circumstantial evidence about the products) and, word by word and approximately, for OpenAI's GPT-4o, 4.1,
-5.2 and 5.5 (pilot done; full run pending). For the commercial models themselves, the routes open to us are
+5.2 and 5.5 (run on GPT-4o-mini: null). For the commercial models themselves, the routes open to us are
 black-box tests while a version is online (so far negative), retrieval tests, and, for the future, copyright traps.
 \end{itemize}
 
@@ -1048,7 +1056,7 @@ their EU AI Act filings that they trained on Common Crawl text. No such filing c
 articles were in their training data, though not certain: their filters may have dropped them, and none of them names
 specific websites.
 
-To look for evidence that models were trained on these articles, we ran three kinds of tests. The first, \emph{collection-level tests}, take the full set of articles and study how a model responds to them statistically (for example, perplexity: a measure of how poorly the model predicts each actual next word). This needs the probabilities the model assigns to each word of a text we supply. Open models give them directly. Claude and Gemini give none, so for them the test needs a court order. OpenAI's API gives probabilities only for the words its models generate (GPT-4o, GPT-4.1, GPT-5.2, GPT-5.5; not GPT-5.4), but that is enough to score an article word by word: we send the article up to a word and read the probability of the true next word, one query per word. A pilot shows this is feasible and cheap (about US\$4 for 1,000 articles on GPT-4o-mini), though approximate. Applying the test to open relatives of commercial models (for example, Gemma, Llama or gpt-oss) can increase suspicion about the corresponding commercial model and help with triage. We did so and found only faint traces, in Gemma-2 and Llama-3.1, and even these could be explained by the models' knowledge of the period's events (settling the question would require same-period articles that were never online). In any case, most of this training, if it took place, happened before the opt-out of 17 March 2026, when the EU text-and-data-mining exception most likely permitted it, so it was probably lawful.
+To look for evidence that models were trained on these articles, we ran three kinds of tests. The first, \emph{collection-level tests}, take the full set of articles and study how a model responds to them statistically (for example, perplexity: a measure of how poorly the model predicts each actual next word). This needs the probabilities the model assigns to each word of a text we supply. Open models give them directly. Claude and Gemini give none, so for them the test needs a court order. OpenAI's API gives probabilities only for the words its models generate (GPT-4o, GPT-4.1, GPT-5.2, GPT-5.5; not GPT-5.4), but that is enough to score an article word by word: we send the article up to a word and read the probability of the true next word, one query per word. We ran it on GPT-4o-mini (about 1,100 articles, US\$1.30): older articles looked no more familiar than recent ones. The measure is coarse, so this bounds what the test can see rather than showing that the articles were not used. Applying the test to open relatives of commercial models (for example, Gemma, Llama or gpt-oss) can increase suspicion about the corresponding commercial model and help with triage. We did so and found only faint traces, in Gemma-2 and Llama-3.1, and even these could be explained by the models' knowledge of the period's events (settling the question would require same-period articles that were never online). In any case, most of this training, if it took place, happened before the opt-out of 17 March 2026, when the EU text-and-data-mining exception most likely permitted it, so it was probably lawful.
 
 Second, \emph{exclusive-knowledge tests} check whether a model knows particulars found only on the newspaper's own pages, such as an article's web-address number, its byline or a detail no other outlet reported. We found a trace in Gemini, which knows the pattern of \emph{La Vanguardia}'s article numbering well, far better than any other model. Given a headline and a date, Gemini guesses that number to within a few days' worth of articles. OpenAI's GPT-4.1 does so too, less precisely (about nine days). However, this could be explained by Gemini having seen many external references to the articles rather than the articles themselves.
 

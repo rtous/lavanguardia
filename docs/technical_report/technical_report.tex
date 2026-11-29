@@ -132,7 +132,15 @@ tokens are the word with a leading space and the first token of the word without
 token usually has no space): coverage in the top 20 was 76.5\% / 76.5\% (GPT-4o-mini) and 80\% / 82.5\% (GPT-4.1);
 repeated calls gave the same top choice in 194/200 pairs (median log-prob difference 0.02 and 0.00); cost US\$0.03 and
 US\$0.38 for 600 calls each. Members and controls did not differ (uncalibrated $p=0.52$ and $0.45$; 10 articles per
-set, not a test). Pilot articles are excluded from any main run. The Claude API does not offer them, and none of the Gemini models available to us did
+set, not a test). Pilot articles are excluded from any main run. \emph{Main run on GPT-4o-mini} (pre-registered, \texttt{docs/prereg/m14\_openai\_nexttoken.md}, commit
+9e04537; 685 members 2020-01--2023-02, 438 controls 2025-09--2026-03; 30 word positions per article among tokens
+40--329; 35,490 calls, 0 errors, US\$1.30; \texttt{results/m14\_summary\_gpt-4o-mini-2024-07-18.json}). Primary
+(mean word log-probability, residual after a line on GPT-2-es $-$loss fitted on controls): AUC 0.488, $p=0.76$.
+Uncalibrated AUC 0.494 ($p=0.64$); lowest-6-words score 0.497 ($p=0.57$); coverage 76.6\% vs 75.8\%; top-1 34.7\%
+vs 34.7\%. Placebos null (controls Sep--Nov vs Dec--Mar: AUC 0.48, $p=0.48$; members 2020 vs 2022: 0.48, $p=0.58$);
+section-matched Stouffer $z=-0.42$ ($p=0.66$). Repeats (1,800 pairs): median $|\Delta|$ 0.083, 12.9\% identical.
+\textbf{Null.} The absence of even the time effect that every open model shows before calibration suggests low
+sensitivity of the one-token, top-20, chat-format measure; it bounds this test on this model only. The Claude API does not offer them, and none of the Gemini models available to us did
 (Section~\ref{sec:setup}).
 \item A signal too weak to show for one article can become statistically clear when thousands of articles are
 combined.
