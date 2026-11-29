@@ -119,7 +119,7 @@ def openai_client():
 
 
 def ask_openai(experiment, model, user, system=None, max_tokens=1024, meta=None, temperature=None, top_p=None,
-               seed=None, reasoning_effort=None):
+               seed=None, reasoning_effort=None, extra=None):
     """OpenAI Chat Completions (no tools, no browsing). Sampling params are sent only when given (None = API default),
     so every request in the evidence log shows exactly what was sent. `seed` is best-effort on OpenAI's side."""
     msgs = ([{"role": "system", "content": system}] if system else []) + (
@@ -127,7 +127,7 @@ def ask_openai(experiment, model, user, system=None, max_tokens=1024, meta=None,
     params = {"model": model, "messages": msgs, "max_completion_tokens": max_tokens,
               **({"temperature": temperature} if temperature is not None else {}),
               **({"top_p": top_p} if top_p is not None else {}), **({"seed": seed} if seed is not None else {}),
-              **({"reasoning_effort": reasoning_effort} if reasoning_effort else {})}
+              **({"reasoning_effort": reasoning_effort} if reasoning_effort else {}), **(extra or {})}
     t0 = time.time()
     try:
         r = openai_client().chat.completions.create(**params)

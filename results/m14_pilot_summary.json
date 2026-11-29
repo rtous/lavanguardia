@@ -1,0 +1,60 @@
+{
+ "gpt-4.1-2025-04-14": {
+  "calls": 600,
+  "cost_usd": 0.3787,
+  "coverage_in_top20": {
+   "member": 0.8,
+   "control": 0.825
+  },
+  "top1_correct": {
+   "member": 0.38,
+   "control": 0.43
+  },
+  "article_mean_logprob": {
+   "member": {
+    "n": 10,
+    "median": -3.191
+   },
+   "control": {
+    "n": 10,
+    "median": -3.348
+   }
+  },
+  "member_gt_control_mannwhitney_p (uncalibrated, exploratory)": 0.4549,
+  "repeatability": {
+   "pairs": 200,
+   "same_top1": 194,
+   "median_abs_diff_logprob": 0.0,
+   "max_abs_diff_logprob": 1.0714
+  }
+ },
+ "gpt-4o-mini-2024-07-18": {
+  "calls": 600,
+  "cost_usd": 0.0284,
+  "coverage_in_top20": {
+   "member": 0.765,
+   "control": 0.765
+  },
+  "top1_correct": {
+   "member": 0.375,
+   "control": 0.37
+  },
+  "article_mean_logprob": {
+   "member": {
+    "n": 10,
+    "median": -3.84
+   },
+   "control": {
+    "n": 10,
+    "median": -4.009
+   }
+  },
+  "member_gt_control_mannwhitney_p (uncalibrated, exploratory)": 0.5151,
+  "repeatability": {
+   "pairs": 200,
+   "same_top1": 194,
+   "median_abs_diff_logprob": 0.0241,
+   "max_abs_diff_logprob": 1.7706
+  }
+ }
+}

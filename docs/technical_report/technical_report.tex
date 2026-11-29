@@ -124,7 +124,15 @@ probabilities only for the words the model generates, not for a text supplied by
 \texttt{evidence/openai\_logprob\_check/}): GPT-4o, GPT-4o-mini, GPT-4.1, GPT-5.2 and GPT-5.5 return them (top 5
 alternatives) on Chat Completions; GPT-5.4 refuses (``You are not allowed to request logprobs from this model''); none
 is accepted by the \texttt{completions} endpoint with \texttt{echo}, which scored supplied text; and davinci-002,
-babbage-002 and gpt-3.5-turbo-instruct, the last models that did, now answer ``deprecated'' (shut 28 September 2026). The Claude API does not offer them, and none of the Gemini models available to us did
+babbage-002 and gpt-3.5-turbo-instruct, the last models that did, now answer ``deprecated'' (shut 28 September 2026). Supplied text can still be scored \emph{word by word}: send the article up to a word and read the
+log-probability of the true next word among the top 20 alternatives of the first generated token (one call per word;
+\texttt{src/m14\_openai\_nexttoken.py}). Exploratory pilot (10 members + 10 post-cutoff controls from
+\texttt{data/cc}, 20 word positions each, 5 articles per set scored twice; temperature 0, seed 0; the accepted first
+tokens are the word with a leading space and the first token of the word without one, because the reply's first
+token usually has no space): coverage in the top 20 was 76.5\% / 76.5\% (GPT-4o-mini) and 80\% / 82.5\% (GPT-4.1);
+repeated calls gave the same top choice in 194/200 pairs (median log-prob difference 0.02 and 0.00); cost US\$0.03 and
+US\$0.38 for 600 calls each. Members and controls did not differ (uncalibrated $p=0.52$ and $0.45$; 10 articles per
+set, not a test). Pilot articles are excluded from any main run. The Claude API does not offer them, and none of the Gemini models available to us did
 (Section~\ref{sec:setup}).
 \item A signal too weak to show for one article can become statistically clear when thousands of articles are
 combined.
@@ -1448,7 +1456,7 @@ Flash-Lite (quota), Qwen2.5 and Llama-3.1, then Claude Opus 4.5 (pre-registered)
 logs (which crawlers fetched the articles, and when); retrieve Anthropic's AI Act training-content summary; scan BSC's CATalog; the
 cheap article-number screening (M10) on all reachable models, to choose where to spend on extraction tests; M9 and
 role-play tests on commercial APIs with a paid key; tests on larger open-weight models; complete the truncated runs; measure duplication to select test passages; evaluate models from
-further open-weight models that expose token probabilities (OpenAI's API no longer scores supplied text); run dataset inference on the
+further open-weight models that expose token probabilities, and OpenAI models word by word (pilot done); run dataset inference on the
 licensed archive with same-period controls (crawled vs never-crawled articles) and on several open-weight models; extend the retrieval test to web-enabled consumer assistants; and agree with the
 publisher on a copyright-trap protocol.
 

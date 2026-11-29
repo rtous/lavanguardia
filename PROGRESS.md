@@ -800,3 +800,14 @@ summary; CATalog); optional: M10 URL test on Claude (cents).
   table, "Closed commercial models") and report now say exactly this. Paper also states which OpenAI models declare
   Common Crawl and the collection periods (GPT-5.2 ~2018–Aug 2025, 5.5 ~2018–Dec 2025, 6 Astra Mar 2013–May 2026),
   and that no filing covers the tested GPT-4.1 / GPT-5.4. Fixed broken quotes in the models-table caption.
+- **M14 pilot: word-by-word probabilities on OpenAI** (`src/m14_openai_nexttoken.py`, exploratory; `ask_openai` got an
+  `extra` param for `logprobs`/`top_logprobs`). Article up to word i → 1 generated token, top-20 logprobs; score =
+  P(first token = word with space, or first token of word without space) (first version matched whole words only and
+  missed split words "seg|uridad"; re-scored from evidence, no new calls), floor if absent. 10+10 articles × 20 words,
+  5/set repeated: coverage 76.5/76.5% (4o-mini), 80/82.5% (4.1); same top-1 194/200; cost $0.03 / $0.38. Member vs
+  control uncalibrated p=0.52/0.45 (not a test). → Collection-level test on GPT-4o/4.1/5.2/5.5 is feasible.
+  Paper revised (abstract, premises, questions, avenues + new avenue, models table, "Closed commercial models" now
+  explains the two ways: direct vs word by word, conclusions, In short); technical report updated. OpenAI spend
+  today ≈ US$0.5 (total ≈ US$3.8 of US$20).
+**Next:** pre-register M14 main run (GPT-4o-mini ~1,000+1,000 articles, then GPT-4.1 a few hundred/set; GPT-2-es
+calibration; exclude pilot articles; refusals/coverage per set), then run.
