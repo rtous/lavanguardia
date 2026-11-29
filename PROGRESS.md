@@ -793,3 +793,10 @@ Anthropic AI Act summary, CATalog; (5) rotate keys.
   (user: less pedagogical on Common Crawl). Technical report: M10 table row + paragraph. PDFs rebuilt.
 **Next:** as session 13 (GPU queue M11 Llama/Qwen → open models' M13 primaries; server logs; Anthropic AI Act
 summary; CATalog); optional: M10 URL test on Claude (cents).
+- **OpenAI probabilities checked** (`src/openai_logprob_check.py`, neutral prompt, `evidence/openai_logprob_check/`,
+  `results/openai_logprob_check.json`): Chat Completions logprobs for generated tokens on GPT-4o, 4o-mini, 4.1, 5.2,
+  5.5 (`gpt-5.5-2026-04-23`); GPT-5.4 refuses (403); no chat model accepted on `completions`+`echo` (supplied text);
+  davinci-002 / babbage-002 / gpt-3.5-turbo-instruct → "deprecated". Paper (abstract, premises, In short, models
+  table, "Closed commercial models") and report now say exactly this. Paper also states which OpenAI models declare
+  Common Crawl and the collection periods (GPT-5.2 ~2018–Aug 2025, 5.5 ~2018–Dec 2025, 6 Astra Mar 2013–May 2026),
+  and that no filing covers the tested GPT-4.1 / GPT-5.4. Fixed broken quotes in the models-table caption.

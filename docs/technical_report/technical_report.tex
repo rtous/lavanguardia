@@ -118,9 +118,13 @@ articles is due to time, not to training, and must be subtracted.
 \item Most commercial models do not reveal the probabilities they assign to words, which are the most sensitive
 signal. With them we can only use ``black-box'' tests (asking questions and reading answers). Full access exists only
 for \emph{open-weight} models, whose parameters are published and can be run locally: for example Meta's Llama,
-Alibaba's Qwen, Mistral's open models, DeepSeek and Google's Gemma. Among hosted APIs, OpenAI has offered word
-probabilities for some non-reasoning models (e.g.\ GPT-4o, GPT-4.1), but only for the words the model generates, not
-for a text supplied by the user. The Claude API does not offer them, and none of the Gemini models available to us did
+Alibaba's Qwen, Mistral's open models, DeepSeek and Google's Gemma. Among hosted APIs, OpenAI returns word
+probabilities only for the words the model generates, not for a text supplied by the user. Checked on 29 November
+2026 (\texttt{src/openai\_logprob\_check.py}, \texttt{results/openai\_logprob\_check.json}, logged in
+\texttt{evidence/openai\_logprob\_check/}): GPT-4o, GPT-4o-mini, GPT-4.1, GPT-5.2 and GPT-5.5 return them (top 5
+alternatives) on Chat Completions; GPT-5.4 refuses (``You are not allowed to request logprobs from this model''); none
+is accepted by the \texttt{completions} endpoint with \texttt{echo}, which scored supplied text; and davinci-002,
+babbage-002 and gpt-3.5-turbo-instruct, the last models that did, now answer ``deprecated'' (shut 28 September 2026). The Claude API does not offer them, and none of the Gemini models available to us did
 (Section~\ref{sec:setup}).
 \item A signal too weak to show for one article can become statistically clear when thousands of articles are
 combined.
@@ -1444,7 +1448,7 @@ Flash-Lite (quota), Qwen2.5 and Llama-3.1, then Claude Opus 4.5 (pre-registered)
 logs (which crawlers fetched the articles, and when); retrieve Anthropic's AI Act training-content summary; scan BSC's CATalog; the
 cheap article-number screening (M10) on all reachable models, to choose where to spend on extraction tests; M9 and
 role-play tests on commercial APIs with a paid key; tests on larger open-weight models; complete the truncated runs; measure duplication to select test passages; evaluate models from
-other providers that expose token probabilities (OpenAI, further open-weight models); run dataset inference on the
+further open-weight models that expose token probabilities (OpenAI's API no longer scores supplied text); run dataset inference on the
 licensed archive with same-period controls (crawled vs never-crawled articles) and on several open-weight models; extend the retrieval test to web-enabled consumer assistants; and agree with the
 publisher on a copyright-trap protocol.
 
