@@ -741,3 +741,19 @@ Anthropic AI Act summary, CATalog; (5) rotate keys.
   control level.** Remaining: Gemini M13c (secondary), Llama/Qwen M11 (for the open models' M13 primary tests).
 - **M13c Gemini complete (null)**: article-level p=0.91, members below controls (max 6 vs 11). All API work of the session
   is done. Remaining: GPU Llama M11 (~18:00 UTC) → Qwen M11 (~21:30), then the open models' M13 primary tests.
+
+## 2026-11-29 — Session 13: OpenAI models (fresh Colab runtime, T4)
+- Fresh runtime: GitHub at 41e857b (user's manual rewrite of the paper's *In short*: three-test paragraphs in plain
+  prose; **GitHub is the current paper**, the Drive mirror's paper.tex is older). `colab_sync.sh restore` OK; full
+  FineWeb-2 hit lists copied from the Drive mirror's `results/` (310,502 + 17,947 lines; the `hits_*.gz` backups named
+  in the handoff are no longer in `lavanguardia_work/data/`). Drive quota back to 4.4/15 GB.
+- State found: M11 Llama-3.1 72/200, Qwen 48/200 (GPU queue died ~14:42 UTC on 28 Nov); nothing running.
+- **OpenAI client** in `src/probe.py` (`ask_openai`, Chat Completions, every call logged with request/raw response/
+  SHA-256). 5 parameter checks (neutral prompt) in `evidence/openai_paramcheck/`: gpt-5.4 and gpt-4.1 accept
+  temperature/top_p/seed; gpt-5.4 reasoning_effort default `none`.
+- **M13 amendment 2** (`docs/prereg/m13_amendment2_openai_20261129.md`, b646ef5, pushed before any M13 OpenAI query):
+  `gpt-5.4-2026-03-05` (cutoff 2025-08-31) and `gpt-4.1-2025-04-14` (cutoff 2024-06-01); M13 API controls are
+  2025-10-21…2026-03-04. Excluded: gpt-5.5 (cutoff Dec 2025), GPT-6.x (May–Jun 2026). Decoding as Gemini in amendment 1.
+  α = 0.05/2. Running since 08:43 UTC (`./src/run_colab_m13_api.sh gpt54|gpt41`), with sync loop + autosave.
+- User pasted GitHub/Anthropic/OpenAI keys in chat again → rotate. OpenAI key in `.env` (gitignored, 600); GH token in
+  `/root/.gh_token` (600) for autosave.
