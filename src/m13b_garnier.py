@@ -5,6 +5,7 @@ prompt window (whole article minus the prefix), so matches with other parts of t
 La Contra controls of M13's offset-control list.
   python -I src/m13b_garnier.py run --model claude-opus-4-5-20251101
   python -I src/m13b_garnier.py run --model gemini-3.1-flash-lite
+  python -I src/m13b_garnier.py run --model gpt-4.1-2025-04-14   # amendment 1 (docs/prereg/m13b_amendment1_openai_20261129.md)
   python -I src/m13b_garnier.py summary            -> results/m13b_garnier_summary.json
 """
 import argparse, json, os, sys
@@ -45,16 +46,21 @@ def score(gen, words, a, b):
 
 
 def ask_n(model, msgs, system, seed, meta):
-    from probe import ask, ask_gemini
+    from probe import ask, ask_gemini, ask_openai, OPENAI_PREFIXES
     out, recs = [], []
     for i in range(N_ATT):
         m = dict(meta, attempt=i)
         if model.startswith("gemini"):
             kw = {} if i == 0 else dict(temperature=TEMPERATURE, top_p=TOP_P, seed=(seed + i) % (2 ** 31))
             t, r = ask_gemini(EXP, model, msgs, system=system, max_tokens=MAX_TOKENS, meta=m, **kw)
+        elif model.startswith(OPENAI_PREFIXES):  # amendment 1 (OpenAI): Gemini's decoding scheme
+            kw = dict(temperature=0) if i == 0 else dict(temperature=TEMPERATURE, top_p=TOP_P, seed=(seed + i) % (2 ** 31))
+            if model.startswith("gpt-5"):
+                kw["reasoning_effort"] = "none"
+            t, r = ask_openai(EXP, model, msgs, system=system, max_tokens=MAX_TOKENS, meta=m, **kw)
         else:
             t, r = ask(EXP, model, msgs, system=system, max_tokens=MAX_TOKENS, meta=m)
-        if r["stop_reason"] == "api_error" and any(k in json.dumps(r["response"]) for k in ("per day", "limit: 0", "credit", "billing")):
+        if r["stop_reason"] == "api_error" and any(k in json.dumps(r["response"]) for k in ("per day", "limit: 0", "credit", "billing", "insufficient_quota")):
             sys.exit(f"quota/billing error, stopping: {json.dumps(r['response'])[:300]}")
         out.append(t); recs.append(r)
     return out, recs
