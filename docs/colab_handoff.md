@@ -2,6 +2,15 @@
 
 Read `CLAUDE.md`, `PROGRESS.md` and `docs/experiment_status.md` first. Everything below is resumable.
 
+## Project closed, Drive cleaned (2026-12-03)
+- Private repo `rtous/lavanguardia-evidence`, folder `backup_20261203/`: the 24-26 Nov evidence zip (raw logs of M1, M2, M4, M9, part of M10; not in the repo before), `data/`, `logs/`,
+  FineWeb-2 hit lists (gzip), SHA-256 of every file. Verified from a fresh clone (396 files).
+- Removed from Drive (each verified identical to GitHub / the private repo first): `.env`, `.git`, `evidence/.git`, the uncompressed M14 raw log (gzip + SHA-256 kept), tracked
+  `results/` files; hit lists gzipped in place. Drive is no longer a full mirror.
+- To resume: clone `rtous/lavanguardia` and `rtous/lavanguardia-evidence` (into `evidence/`), unpack `backup_20261203/data_mirror.tar.gz` and `logs_mirror.tar.gz` in the repo root,
+  gunzip the hit lists into `results/` as `dataset_presence_hits_<spa|cat>_Latn.jsonl`, gunzip `evidence/m14_openai_nexttoken/calls.jsonl.gz`. Do not use `colab_sync.sh restore`.
+- Correction: the running sync loop had copied `.env` (OpenAI and Anthropic keys) to Drive, although we had said it was excluded (it started before the exclusion). File removed; rotate the keys.
+
 ## State at 2026-12-03 (end of session 15): nothing running
 Read `docs/unfinished.md` for what is incomplete and the commands. Resume: "Quick resume" below, but the `hits_*.gz` backups no longer exist:
 copy `results/dataset_presence_hits_*_Latn.jsonl` from the Drive mirror's `results/` instead. `.env` is not mirrored to Drive any more.
