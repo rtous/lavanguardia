@@ -904,3 +904,4 @@ calibration; exclude pilot articles; refusals/coverage per set), then run.
 - To resume: clone `rtous/lavanguardia` and `rtous/lavanguardia-evidence` (into `evidence/`), unpack `backup_20261203/data_mirror.tar.gz` and `logs_mirror.tar.gz` in the repo root,
   gunzip the hit lists into `results/` as `dataset_presence_hits_<spa|cat>_Latn.jsonl`, gunzip `evidence/m14_openai_nexttoken/calls.jsonl.gz`. Do not use `colab_sync.sh restore`.
 - Correction: the running sync loop had copied `.env` (OpenAI and Anthropic keys) to Drive, although we had said it was excluded (it started before the exclusion). File removed; rotate the keys.
+- *In short* replaced by the user's own rewrite (pasted), plus the later results (Claude M10, M14 GPT-4.1, layout) and spelling fixes. GitHub is the current paper.
