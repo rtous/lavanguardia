@@ -1,0 +1,1805 @@
+{
+"sha256": "19e0e8b78dffb9473fe299cedf6966e18664ab55f23b1e91287c5bd4e9934a63",
+"items": [
+{
+"pair": 0,
+"set": "linked",
+"id": "7550240",
+"date": "20210623",
+"section": "politica",
+"slug": "aragones-situa-referendum-pactado-centro-tablero",
+"n_wiki": 9
+},
+{
+"pair": 0,
+"set": "unlinked",
+"id": "7528008",
+"date": "20210614",
+"section": "politica",
+"slug": "casado-deja-claro-indultos-son-responsabilidad-unica-sanchez",
+"n_wiki": 0
+},
+{
+"pair": 1,
+"set": "linked",
+"id": "7473579",
+"date": "20210522",
+"section": "politica",
+"slug": "aragones-asume-presidencia-fin-ocho-meses-interinidad",
+"n_wiki": 8
+},
+{
+"pair": 1,
+"set": "unlinked",
+"id": "7485471",
+"date": "20210527",
+"section": "politica",
+"slug": "congreso-rechaza-peticion-referendum-independentistas",
+"n_wiki": 0
+},
+{
+"pair": 2,
+"set": "linked",
+"id": "6147711",
+"date": "20210112",
+"section": "television",
+"slug": "desafio-fecha-estreno-antena-3",
+"n_wiki": 7
+},
+{
+"pair": 2,
+"set": "unlinked",
+"id": "6181589",
+"date": "20210113",
+"section": "television",
+"slug": "masterchef-junior-8-semifinal-expulsados-finalistas-javier-mejores-momentos",
+"n_wiki": 0
+},
+{
+"pair": 3,
+"set": "linked",
+"id": "8303813",
+"date": "20220530",
+"section": "television",
+"slug": "asi-reinas-rescate-spin-of-drag-race-espana.amp",
+"n_wiki": 7
+},
+{
+"pair": 3,
+"set": "unlinked",
+"id": "8269304",
+"date": "20220516",
+"section": "television",
+"slug": "supervivientes-2022-conexion-honduras-kiko-matamoros-marta-lopez-expulsado-ruben-ruptura-alejandro-tania",
+"n_wiki": 0
+},
+{
+"pair": 4,
+"set": "linked",
+"id": "7731770",
+"date": "20210919",
+"section": "vida",
+"slug": "volcan-la-palma-erupcion-evacuar-terremotos-seismos",
+"n_wiki": 6
+},
+{
+"pair": 4,
+"set": "unlinked",
+"id": "7753568",
+"date": "20210928",
+"section": "vida",
+"slug": "directores-diarios-catalanes-futuro-prensa",
+"n_wiki": 0
+},
+{
+"pair": 5,
+"set": "linked",
+"id": "7759404",
+"date": "20211001",
+"section": "ciencia",
+"slug": "angela-nieto-gana-premio-internacional-l-oreal-unesco",
+"n_wiki": 6
+},
+{
+"pair": 5,
+"set": "unlinked",
+"id": "7794157",
+"date": "20211016",
+"section": "ciencia",
+"slug": "nasa-lanza-mision-lucy-estudiar-asteroides-troyanos-streaming",
+"n_wiki": 0
+},
+{
+"pair": 6,
+"set": "linked",
+"id": "8618102",
+"date": "20221123",
+"section": "encatala",
+"slug": "pablo-iglesias-llanca-canal-red-amb-suport-jaume-roures",
+"n_wiki": 6
+},
+{
+"pair": 6,
+"set": "unlinked",
+"id": "8619577",
+"date": "20221124",
+"section": "encatala",
+"slug": "kiiv-i-odessa-queden-sense-llum-i-aigua-per-onada-missils-russos",
+"n_wiki": 0
+},
+{
+"pair": 7,
+"set": "linked",
+"id": "6247777",
+"date": "20210215",
+"section": "politica",
+"slug": "aragones-acerca-presidencia-elecciones-parlament-catalunya-cataluna-14-f",
+"n_wiki": 6
+},
+{
+"pair": 7,
+"set": "unlinked",
+"id": "6218799",
+"date": "20210203",
+"section": "politica",
+"slug": "abren-investigacion-congresista-peruano-fumar-marihuana",
+"n_wiki": 0
+},
+{
+"pair": 8,
+"set": "linked",
+"id": "6375421",
+"date": "20210315",
+"section": "politica",
+"slug": "pablo-iglesias-deja-gobierno-disputar-presidencia-madrid-isabel-diaz-ayuso",
+"n_wiki": 6
+},
+{
+"pair": 8,
+"set": "unlinked",
+"id": "6603157",
+"date": "20210321",
+"section": "politica",
+"slug": "ciudadanos-bajas-desbandada-desaparicion-futuro-arrimadas",
+"n_wiki": 0
+},
+{
+"pair": 9,
+"set": "linked",
+"id": "8134618",
+"date": "20220318",
+"section": "cultura",
+"slug": "muere-tenor-bernabe-marti-viudo-montserrat-caballe",
+"n_wiki": 6
+},
+{
+"pair": 9,
+"set": "unlinked",
+"id": "8092218",
+"date": "20220301",
+"section": "cultura",
+"slug": "carta-icono-teatro-ruso-lev-dodin-putin-te-suplico-pares",
+"n_wiki": 0
+},
+{
+"pair": 10,
+"set": "linked",
+"id": "7436991",
+"date": "20210507",
+"section": "cultura",
+"slug": "corten-giallo-lgbt-marc-ferrer-la-prohibida-samantha-hudson",
+"n_wiki": 6
+},
+{
+"pair": 10,
+"set": "unlinked",
+"id": "7414289",
+"date": "20210503",
+"section": "cultura",
+"slug": "fusilamientos-3-mayo-violencia-da-paso-arte",
+"n_wiki": 0
+},
+{
+"pair": 11,
+"set": "linked",
+"id": "8264098",
+"date": "20220513",
+"section": "cultura",
+"slug": "muere-teresa-berganza-mezzosoprano-cantante-opera",
+"n_wiki": 6
+},
+{
+"pair": 11,
+"set": "unlinked",
+"id": "8265440",
+"date": "20220514",
+"section": "cultura",
+"slug": "barcelona-secreta-barcino-calle-paradis-monte-taber-colonia-romana",
+"n_wiki": 0
+},
+{
+"pair": 12,
+"set": "linked",
+"id": "7971888",
+"date": "20220106",
+"section": "cultura",
+"slug": "ines-martin-rodrigo-gana-premio-nadal",
+"n_wiki": 5
+},
+{
+"pair": 12,
+"set": "unlinked",
+"id": "8017786",
+"date": "20220128",
+"section": "cultura",
+"slug": "obra-botticelli-cristo-varon-dolores-vendida-subasta",
+"n_wiki": 0
+},
+{
+"pair": 13,
+"set": "linked",
+"id": "8190191",
+"date": "20220411",
+"section": "vida",
+"slug": "estudiante-oviedo-gana-segunda-vez-olimpiada-informatica-femenina",
+"n_wiki": 5
+},
+{
+"pair": 13,
+"set": "unlinked",
+"id": "8222037",
+"date": "20220426",
+"section": "vida",
+"slug": "regeneracion-playas-costa-espigones-green-deal",
+"n_wiki": 0
+},
+{
+"pair": 14,
+"set": "linked",
+"id": "7471905",
+"date": "20210521",
+"section": "politica",
+"slug": "pere-aragones-investido-132-presidente-generalitat",
+"n_wiki": 5
+},
+{
+"pair": 14,
+"set": "unlinked",
+"id": "7458310",
+"date": "20210516",
+"section": "politica",
+"slug": "anc-avisa-partidos-hay-elecciones-estaremos-mas-vuestro-lado",
+"n_wiki": 0
+},
+{
+"pair": 15,
+"set": "linked",
+"id": "8653886",
+"date": "20221221",
+"section": "cultura",
+"slug": "jose-luis-de-vicente-nuevo-director-museu-disseny-barcelona",
+"n_wiki": 5
+},
+{
+"pair": 15,
+"set": "unlinked",
+"id": "8631341",
+"date": "20221202",
+"section": "cultura",
+"slug": "10-planes-imperdibles-fin-semana",
+"n_wiki": 0
+},
+{
+"pair": 16,
+"set": "linked",
+"id": "8301111",
+"date": "20220529",
+"section": "cultura",
+"slug": "biblioteca-garcia-marquez-pedazo-macondo-barcelona",
+"n_wiki": 5
+},
+{
+"pair": 16,
+"set": "unlinked",
+"id": "8278401",
+"date": "20220519",
+"section": "cultura",
+"slug": "serebrennikov-boicot-cultura-rusa-me-resulta-insoportable-tchaikovsky-s-wife",
+"n_wiki": 0
+},
+{
+"pair": 17,
+"set": "linked",
+"id": "6255714",
+"date": "20210218",
+"section": "natural",
+"slug": "varapalo-ue-generalitat-delta-llobregat",
+"n_wiki": 5
+},
+{
+"pair": 17,
+"set": "unlinked",
+"id": "6242792",
+"date": "20210213",
+"section": "natural",
+"slug": "impala-consigue-escapar-fauces-cocodrilo-acabar-siendo-devorado-leopardo",
+"n_wiki": 0
+},
+{
+"pair": 18,
+"set": "linked",
+"id": "8014918",
+"date": "20220127",
+"section": "television",
+"slug": "chanel-ganadora-primera-semifinal-benidorm-fest-eurovision",
+"n_wiki": 5
+},
+{
+"pair": 18,
+"set": "unlinked",
+"id": "8009053",
+"date": "20220124",
+"section": "television",
+"slug": "programa-ar-tilda-mentirosos-salvame-defiende-marta-riesco.amp",
+"n_wiki": 0
+},
+{
+"pair": 19,
+"set": "linked",
+"id": "8231835",
+"date": "20220429",
+"section": "cultura",
+"slug": "la-sociedad-de-la-nieve-ambicioso-rodaje-j-a-bayona-milagro-andes-netflix",
+"n_wiki": 5
+},
+{
+"pair": 19,
+"set": "unlinked",
+"id": "8234678",
+"date": "20220430",
+"section": "cultura",
+"slug": "alcarras-triunfa-dia-estreno-mas-10-000-espectadores",
+"n_wiki": 0
+},
+{
+"pair": 20,
+"set": "linked",
+"id": "8220925",
+"date": "20220425",
+"section": "television",
+"slug": "drag-race-espana-sharonne-brindan-impecable-homenaje-veronica-forque-mmn.amp",
+"n_wiki": 5
+},
+{
+"pair": 20,
+"set": "unlinked",
+"id": "8204376",
+"date": "20220418",
+"section": "television",
+"slug": "emotivo-discurso-drag-race-espana-conmocionado-javier-calvo.amp",
+"n_wiki": 0
+},
+{
+"pair": 21,
+"set": "linked",
+"id": "6255838",
+"date": "20210219",
+"section": "cultura",
+"slug": "samantha-hudson-lanza-dulce-bautizada-homenaje-origenes-musicales",
+"n_wiki": 4
+},
+{
+"pair": 21,
+"set": "unlinked",
+"id": "6260452",
+"date": "20210226",
+"section": "cultura",
+"slug": "desamor-contemporaneo-lesson-love-violence-george-benjamin-liceu-opera",
+"n_wiki": 0
+},
+{
+"pair": 22,
+"set": "linked",
+"id": "6197254",
+"date": "20210126",
+"section": "cultura",
+"slug": "isla-artificial-creo-ingeniero-italiano-anos-sesenta",
+"n_wiki": 4
+},
+{
+"pair": 22,
+"set": "unlinked",
+"id": "6206024",
+"date": "20210128",
+"section": "cultura",
+"slug": "botticelli-subasta-joven-medallon-80-millones",
+"n_wiki": 0
+},
+{
+"pair": 23,
+"set": "linked",
+"id": "7824530",
+"date": "20211028",
+"section": "television",
+"slug": "maria-pelae-el-hormiguero-cantante-concursante-tu-cara-me-suena",
+"n_wiki": 4
+},
+{
+"pair": 23,
+"set": "unlinked",
+"id": "7804601",
+"date": "20211020",
+"section": "television",
+"slug": "verdad-quiere-cambiar-historia-cintas-psicoanalista-franco",
+"n_wiki": 0
+},
+{
+"pair": 24,
+"set": "linked",
+"id": "7663924",
+"date": "20210816",
+"section": "cultura",
+"slug": "cine-afgano-lanza-desesperado-sos-inminente-llegada-taliban",
+"n_wiki": 4
+},
+{
+"pair": 24,
+"set": "unlinked",
+"id": "7684709",
+"date": "20210831",
+"section": "cultura",
+"slug": "libreria-mas-antigua-mundo-lisboa-bertrand",
+"n_wiki": 0
+},
+{
+"pair": 25,
+"set": "linked",
+"id": "8391157",
+"date": "20220707",
+"section": "magazine",
+"slug": "orgullo-madrid-2022-arantxa-castilla-la-mancha-entrevista",
+"n_wiki": 4
+},
+{
+"pair": 25,
+"set": "unlinked",
+"id": "8429936",
+"date": "20220727",
+"section": "magazine",
+"slug": "nueva-imagen-marca-desigual-otono-brl",
+"n_wiki": 0
+},
+{
+"pair": 26,
+"set": "linked",
+"id": "7462121",
+"date": "20210518",
+"section": "vida",
+"slug": "espana-moviliza-ejercito-ceuta-entrada-5-000-marroquies",
+"n_wiki": 4
+},
+{
+"pair": 26,
+"set": "unlinked",
+"id": "7477281",
+"date": "20210524",
+"section": "vida",
+"slug": "delegacion-gobierno-prohibe-mitin-vox-ceuta-santiago-abascal-video-seo-ext",
+"n_wiki": 0
+},
+{
+"pair": 27,
+"set": "linked",
+"id": "7476819",
+"date": "20210524",
+"section": "cultura",
+"slug": "maria-duenas-violinista-premio-menuhin-violin",
+"n_wiki": 4
+},
+{
+"pair": 27,
+"set": "unlinked",
+"id": "7432172",
+"date": "20210506",
+"section": "cultura",
+"slug": "semana-arquitectura-barcelona-fiesta-imaginar-nuevas-formas-vivir",
+"n_wiki": 0
+},
+{
+"pair": 28,
+"set": "linked",
+"id": "7733478",
+"date": "20210920",
+"section": "politica",
+"slug": "volcan-la-palma-reyes-maroto-turismo",
+"n_wiki": 4
+},
+{
+"pair": 28,
+"set": "unlinked",
+"id": "7749206",
+"date": "20210927",
+"section": "politica",
+"slug": "aragones-estara-inauguracion-salon-automovil-rey",
+"n_wiki": 0
+},
+{
+"pair": 29,
+"set": "linked",
+"id": "6245668",
+"date": "20210213",
+"section": "politica",
+"slug": "fallece-covid-exministro-defensa-alberto-oliart",
+"n_wiki": 3
+},
+{
+"pair": 29,
+"set": "unlinked",
+"id": "6258332",
+"date": "20210223",
+"section": "politica",
+"slug": "albiol-denuncia-pintada-amenaza-muerte-mira-coche",
+"n_wiki": 0
+},
+{
+"pair": 30,
+"set": "linked",
+"id": "7768592",
+"date": "20211005",
+"section": "politica",
+"slug": "conversacion-exministro-asuncion-implica-corcuera-envio-cartas-bomba-hb.amp",
+"n_wiki": 3
+},
+{
+"pair": 30,
+"set": "unlinked",
+"id": "7782749",
+"date": "20211011",
+"section": "politica",
+"slug": "pp-ganaria-elecciones-necesitaria-vox-mayoria-absoluta",
+"n_wiki": 0
+},
+{
+"pair": 31,
+"set": "linked",
+"id": "7465306",
+"date": "20210519",
+"section": "politica",
+"slug": "marruecos-cierra-accesos-fronterizos-e-interrumpe-exodo-migratorio",
+"n_wiki": 3
+},
+{
+"pair": 31,
+"set": "unlinked",
+"id": "7488362",
+"date": "20210528",
+"section": "politica",
+"slug": "casado-anuncia-recogida-firmas-indultos-presionar-sanchez",
+"n_wiki": 0
+},
+{
+"pair": 32,
+"set": "linked",
+"id": "6249744",
+"date": "20210216",
+"section": "cultura",
+"slug": "nuria-bendicho-debuta-drama-rural-extremo",
+"n_wiki": 3
+},
+{
+"pair": 32,
+"set": "unlinked",
+"id": "6257002",
+"date": "20210221",
+"section": "cultura",
+"slug": "jurgen-muller-fura-baus-actor-fallece",
+"n_wiki": 0
+},
+{
+"pair": 33,
+"set": "linked",
+"id": "8634397",
+"date": "20221206",
+"section": "economia",
+"slug": "credit-andorra-reconocido-banco-ano-andorra-grupo-financial-times-brl",
+"n_wiki": 3
+},
+{
+"pair": 33,
+"set": "unlinked",
+"id": "8659079",
+"date": "20221226",
+"section": "economia",
+"slug": "preocupado-falta-respuesta-psoe-medidas-vivienda",
+"n_wiki": 0
+},
+{
+"pair": 34,
+"set": "linked",
+"id": "8073129",
+"date": "20220221",
+"section": "politica",
+"slug": "feijoo-moreno-ayuso-manueco-alian-pedir-dimision-casado",
+"n_wiki": 3
+},
+{
+"pair": 34,
+"set": "unlinked",
+"id": "8071521",
+"date": "20220221",
+"section": "politica",
+"slug": "crisis-pp-ayuso-casado-garcia-egea-ultimas-noticias-hoy-en-directo",
+"n_wiki": 0
+},
+{
+"pair": 35,
+"set": "linked",
+"id": "7703555",
+"date": "20210906",
+"section": "cultura",
+"slug": "novia-obispo-novelas-tintes-satanicos-eroticos",
+"n_wiki": 3
+},
+{
+"pair": 35,
+"set": "unlinked",
+"id": "7740410",
+"date": "20210923",
+"section": "cultura",
+"slug": "giorgio-morandi-umberto-eco-tony-cragg-fundacion-mapfre-la-pedrera",
+"n_wiki": 0
+},
+{
+"pair": 36,
+"set": "linked",
+"id": "8627223",
+"date": "20221129",
+"section": "television",
+"slug": "machismo-pablo-motos-victima-culpable.amp",
+"n_wiki": 3
+},
+{
+"pair": 36,
+"set": "unlinked",
+"id": "8623888",
+"date": "20221127",
+"section": "television",
+"slug": "jorge-perez-alba-carrillo-besandose.amp",
+"n_wiki": 0
+},
+{
+"pair": 37,
+"set": "linked",
+"id": "6966344",
+"date": "20210419",
+"section": "gente",
+"slug": "norma-ruiz-da-luz-primera-hija-alma",
+"n_wiki": 3
+},
+{
+"pair": 37,
+"set": "unlinked",
+"id": "7414146",
+"date": "20210428",
+"section": "gente",
+"slug": "cristiano-ronaldo-compra-piso-mas-caro-lisboa-7-millones-euros-mmn",
+"n_wiki": 0
+},
+{
+"pair": 38,
+"set": "linked",
+"id": "8090341",
+"date": "20220301",
+"section": "internacional",
+"slug": "agencia-noticias-rusa-publica-error-editorial-victoria",
+"n_wiki": 3
+},
+{
+"pair": 38,
+"set": "unlinked",
+"id": "8092094",
+"date": "20220301",
+"section": "internacional",
+"slug": "lukashenko-bielorrusia-s-400-putin-rusia-para-reforzar-frontera-con-ue",
+"n_wiki": 0
+},
+{
+"pair": 39,
+"set": "linked",
+"id": "8372419",
+"date": "20220628",
+"section": "politica",
+"slug": "sanchez-sella-primera-declaracion-conjunta-ee-uu-veinte-anos-biden-celebra-espana-aliado-indispensable",
+"n_wiki": 3
+},
+{
+"pair": 39,
+"set": "unlinked",
+"id": "8372672",
+"date": "20220628",
+"section": "politica",
+"slug": "reyes-reciben-lideres-otan-cena-gala-palacio-real-streaming",
+"n_wiki": 0
+},
+{
+"pair": 40,
+"set": "linked",
+"id": "8379534",
+"date": "20220701",
+"section": "politica",
+"slug": "sumar-asi-es-logo-proyecto-politico-yolanda-diaz-lema",
+"n_wiki": 3
+},
+{
+"pair": 40,
+"set": "unlinked",
+"id": "8402150",
+"date": "20220712",
+"section": "politica",
+"slug": "medidas-anunciadas-sanchez-discurso-debate-nacion",
+"n_wiki": 0
+},
+{
+"pair": 41,
+"set": "linked",
+"id": "8318924",
+"date": "20220606",
+"section": "cultura",
+"slug": "julieta-cantante-joven-urban-indie-primavera-pro",
+"n_wiki": 3
+},
+{
+"pair": 41,
+"set": "unlinked",
+"id": "8369308",
+"date": "20220627",
+"section": "cultura",
+"slug": "francesc-bellart-novela-poblenou-macondo",
+"n_wiki": 0
+},
+{
+"pair": 42,
+"set": "linked",
+"id": "6188671",
+"date": "20210121",
+"section": "libros",
+"slug": "colombiana-pilar-quintana-premio-afaguara-novela-crisis-familiar",
+"n_wiki": 3
+},
+{
+"pair": 42,
+"set": "unlinked",
+"id": "6199626",
+"date": "20210126",
+"section": "libros",
+"slug": "reina-roja-libro-mas-leido-espana-segundo-ano-consecutivo",
+"n_wiki": 0
+},
+{
+"pair": 43,
+"set": "linked",
+"id": "6250262",
+"date": "20210216",
+"section": "series",
+"slug": "alba-serie-atresplayer-adaptacion-fatmagul",
+"n_wiki": 3
+},
+{
+"pair": 43,
+"set": "unlinked",
+"id": "6251032",
+"date": "20210218",
+"section": "series",
+"slug": "hierro-jueza-monte-candela-pena-dario-grandinetti",
+"n_wiki": 0
+},
+{
+"pair": 44,
+"set": "linked",
+"id": "6258354",
+"date": "20210223",
+"section": "politica",
+"slug": "scc-incorpora-exconsellera-socialista-caterina-mieras-junta-directiva",
+"n_wiki": 3
+},
+{
+"pair": 44,
+"set": "unlinked",
+"id": "6258606",
+"date": "20210223",
+"section": "politica",
+"slug": "protestas-barcelona-pablo-hasel-artos-manifestacion-mossos",
+"n_wiki": 0
+},
+{
+"pair": 45,
+"set": "linked",
+"id": "6176249",
+"date": "20210109",
+"section": "vida",
+"slug": "nieve-hunde-parte-cubierta-centro-cultural-aranjuez",
+"n_wiki": 3
+},
+{
+"pair": 45,
+"set": "unlinked",
+"id": "6199404",
+"date": "20210126",
+"section": "vida",
+"slug": "llegado-momento-activismo-marcas-brl",
+"n_wiki": 0
+},
+{
+"pair": 46,
+"set": "linked",
+"id": "8461944",
+"date": "20220811",
+"section": "television",
+"slug": "famous-ganardor-ot-2018-operacion-triunfo-rey-leon",
+"n_wiki": 3
+},
+{
+"pair": 46,
+"set": "unlinked",
+"id": "8455967",
+"date": "20220808",
+"section": "television",
+"slug": "amaya-da-salto-platos-luchar-ruido-discotecas-gracias-espejo-publico",
+"n_wiki": 0
+},
+{
+"pair": 47,
+"set": "linked",
+"id": "6855689",
+"date": "20210416",
+"section": "cultura",
+"slug": "beso-brezhnev-lideres-esquivaron-reto",
+"n_wiki": 3
+},
+{
+"pair": 47,
+"set": "unlinked",
+"id": "6646154",
+"date": "20210412",
+"section": "cultura",
+"slug": "complejo-episcopal-mezquita-catedral-cordoba-historia",
+"n_wiki": 0
+},
+{
+"pair": 48,
+"set": "linked",
+"id": "6263044",
+"date": "20210303",
+"section": "television",
+"slug": "filtrado-primer-juez-invitado-parte-escenario-drag-race-espana",
+"n_wiki": 3
+},
+{
+"pair": 48,
+"set": "unlinked",
+"id": "6265980",
+"date": "20210308",
+"section": "television",
+"slug": "camilo-cantante-el-hormiguero-asociacion-cancer-mama-metastasico",
+"n_wiki": 0
+},
+{
+"pair": 49,
+"set": "linked",
+"id": "7719157",
+"date": "20210914",
+"section": "television",
+"slug": "la-alternativa-nueva-television-marcial-cuquerellas.amp",
+"n_wiki": 3
+},
+{
+"pair": 49,
+"set": "unlinked",
+"id": "7715208",
+"date": "20210912",
+"section": "television",
+"slug": "carmen-borrego-explota-sabado-deluxe-bigote-arrocet-desgraciado-me-das-asco",
+"n_wiki": 0
+},
+{
+"pair": 50,
+"set": "linked",
+"id": "8093020",
+"date": "20220302",
+"section": "television",
+"slug": "paz-padilla-despedida-mediaset-salvame",
+"n_wiki": 3
+},
+{
+"pair": 50,
+"set": "unlinked",
+"id": "8165652",
+"date": "20220331",
+"section": "television",
+"slug": "aymar-navarro-reaparece-resistencia-grave-accidente-david-broncano",
+"n_wiki": 0
+},
+{
+"pair": 51,
+"set": "linked",
+"id": "7924444",
+"date": "20211213",
+"section": "tecnologia",
+"slug": "inteligencia-artificial-imitar-creatividad-artista",
+"n_wiki": 3
+},
+{
+"pair": 51,
+"set": "unlinked",
+"id": "7937597",
+"date": "20211217",
+"section": "tecnologia",
+"slug": "google-descubre-mayores-amenazas-software-espia-iphone",
+"n_wiki": 0
+},
+{
+"pair": 52,
+"set": "linked",
+"id": "8002089",
+"date": "20220121",
+"section": "television",
+"slug": "salvame-duda-vacunacion-paz-padilla-contagiado-covid-dos-mmn",
+"n_wiki": 3
+},
+{
+"pair": 52,
+"set": "unlinked",
+"id": "8000574",
+"date": "20220120",
+"section": "television",
+"slug": "terelu-campos-futuro-viva-vida-salvame",
+"n_wiki": 0
+},
+{
+"pair": 53,
+"set": "linked",
+"id": "7707725",
+"date": "20210908",
+"section": "gente",
+"slug": "muere-jordi-rebellon-conocido-papel-doctor-vilches-hospital-central-mmn",
+"n_wiki": 3
+},
+{
+"pair": 53,
+"set": "unlinked",
+"id": "7712417",
+"date": "20210910",
+"section": "gente",
+"slug": "lydia-bosch-reconoce-haber-vivido-pesadilla-culpa-coronavirus-mmn",
+"n_wiki": 0
+},
+{
+"pair": 54,
+"set": "linked",
+"id": "7842350",
+"date": "20211105",
+"section": "internacional",
+"slug": "fawzia-koofi-quieren-lado-bueno-historia",
+"n_wiki": 3
+},
+{
+"pair": 54,
+"set": "unlinked",
+"id": "7877663",
+"date": "20211121",
+"section": "internacional",
+"slug": "protestas-masivas-disturbios-rotterdam-austria-negacionistas-europa-restricciones-vacunacion-obligatoria",
+"n_wiki": 0
+},
+{
+"pair": 55,
+"set": "linked",
+"id": "7477750",
+"date": "20210524",
+"section": "politica",
+"slug": "tania-verge-nueva-consellera-feminismes-i-igualtat",
+"n_wiki": 3
+},
+{
+"pair": 55,
+"set": "unlinked",
+"id": "7429723",
+"date": "20210505",
+"section": "politica",
+"slug": "pablo-iglesias-dimite-politica-unidas-podemos-resultados-elecciones-comunidad-madrid-video-seo-lv",
+"n_wiki": 0
+},
+{
+"pair": 56,
+"set": "linked",
+"id": "6353466",
+"date": "20210311",
+"section": "gente",
+"slug": "luis-medina-sera-nuevo-marques-villalba-cesion-hermano",
+"n_wiki": 3
+},
+{
+"pair": 56,
+"set": "unlinked",
+"id": "6608763",
+"date": "20210326",
+"section": "gente",
+"slug": "alberto-monaco-harry-markle-entrevista-oprah-winfrey",
+"n_wiki": 0
+},
+{
+"pair": 57,
+"set": "linked",
+"id": "7749324",
+"date": "20210927",
+"section": "vida",
+"slug": "volcan-la-palma-desciende-actividad-tapon-recarga",
+"n_wiki": 3
+},
+{
+"pair": 57,
+"set": "unlinked",
+"id": "7734358",
+"date": "20210920",
+"section": "vida",
+"slug": "polonia-confirma-tres-inmigrantes-muertos-frontera-bielorrusia",
+"n_wiki": 0
+},
+{
+"pair": 58,
+"set": "linked",
+"id": "6612069",
+"date": "20210327",
+"section": "politica",
+"slug": "consejo-europa-considera-jordi-cuixart-sufre-represalias-e-intimidacion",
+"n_wiki": 3
+},
+{
+"pair": 58,
+"set": "unlinked",
+"id": "6604722",
+"date": "20210324",
+"section": "politica",
+"slug": "espana-alia-holanda-ue-menos-unanime",
+"n_wiki": 0
+},
+{
+"pair": 59,
+"set": "linked",
+"id": "7813794",
+"date": "20211025",
+"section": "internacional",
+"slug": "ejercito-sudan-primer-ministro-golpe-estado",
+"n_wiki": 3
+},
+{
+"pair": 59,
+"set": "unlinked",
+"id": "7785207",
+"date": "20211012",
+"section": "internacional",
+"slug": "ucrania-ue-zelenski-charles-michel-ursula-von-der-leyen-gas-rusia-nord-stream-2",
+"n_wiki": 0
+},
+{
+"pair": 60,
+"set": "linked",
+"id": "7975630",
+"date": "20220109",
+"section": "politica",
+"slug": "candidato-vox-castilla-leon-borra-tuits-homofobos-racistas-machistas-cuenta",
+"n_wiki": 3
+},
+{
+"pair": 60,
+"set": "unlinked",
+"id": "7984652",
+"date": "20220113",
+"section": "politica",
+"slug": "anc-denuncia-indica-objetivo-prioritario-govern-sea-independencia",
+"n_wiki": 0
+},
+{
+"pair": 61,
+"set": "linked",
+"id": "7503453",
+"date": "20210603",
+"section": "cultura",
+"slug": "teresa-cabre-nueva-presidenta-institut-d-estudis-catalans",
+"n_wiki": 3
+},
+{
+"pair": 61,
+"set": "unlinked",
+"id": "7515544",
+"date": "20210609",
+"section": "cultura",
+"slug": "show-bruce-springsteen-marca-reapertura-poscovid-broadway",
+"n_wiki": 0
+},
+{
+"pair": 62,
+"set": "linked",
+"id": "7730903",
+"date": "20210919",
+"section": "vida",
+"slug": "volcan-palma-entra-stand-by-teneguia-canarias",
+"n_wiki": 3
+},
+{
+"pair": 62,
+"set": "unlinked",
+"id": "7726753",
+"date": "20210917",
+"section": "vida",
+"slug": "mejores-productos-superar-cuesta-septiembre-descuentos-club-vanguardia",
+"n_wiki": 0
+},
+{
+"pair": 63,
+"set": "linked",
+"id": "8663785",
+"date": "20221231",
+"section": "cultura",
+"slug": "revolucion-street-art-barcelona-grafiti-arte-urbano",
+"n_wiki": 3
+},
+{
+"pair": 63,
+"set": "unlinked",
+"id": "8641027",
+"date": "20221212",
+"section": "cultura",
+"slug": "globos-de-oro-anuncia-nominados-recuperar-prestigio",
+"n_wiki": 0
+},
+{
+"pair": 64,
+"set": "linked",
+"id": "7779563",
+"date": "20211009",
+"section": "cultura",
+"slug": "alex-iglesia-rodaje-venecia-le-robabamos-iluminacion-tom-cruise",
+"n_wiki": 3
+},
+{
+"pair": 64,
+"set": "unlinked",
+"id": "7821575",
+"date": "20211028",
+"section": "cultura",
+"slug": "todos-hemos-sentido-familiarizados-claustrofobia-vez",
+"n_wiki": 0
+},
+{
+"pair": 65,
+"set": "linked",
+"id": "7852982",
+"date": "20211110",
+"section": "cultura",
+"slug": "premio-cervantes-2021-cristina-peri-rossi-galardon",
+"n_wiki": 3
+},
+{
+"pair": 65,
+"set": "unlinked",
+"id": "7842251",
+"date": "20211107",
+"section": "cultura",
+"slug": "libros-texto-historia-son-galimatias-aupa",
+"n_wiki": 0
+},
+{
+"pair": 66,
+"set": "linked",
+"id": "6196734",
+"date": "20210125",
+"section": "politica",
+"slug": "jxcat-doble-apuesta-gestion-independencia-lema-campana-elecciones-14f",
+"n_wiki": 3
+},
+{
+"pair": 66,
+"set": "unlinked",
+"id": "6180842",
+"date": "20210111",
+"section": "politica",
+"slug": "juez-envia-prision-tres-presuntos-yihadistas-peligrosos-detenidos-barcelona",
+"n_wiki": 0
+},
+{
+"pair": 67,
+"set": "linked",
+"id": "7811943",
+"date": "20211023",
+"section": "deportes",
+"slug": "balonmano-barcelona-debut-pablo-urdangarin-inaki-liga-asobal-tres-goles",
+"n_wiki": 3
+},
+{
+"pair": 67,
+"set": "unlinked",
+"id": "7822925",
+"date": "20211028",
+"section": "deportes",
+"slug": "7-deportistas-dieron-paso-declararon-abiertamente-homosexualidad",
+"n_wiki": 0
+},
+{
+"pair": 68,
+"set": "linked",
+"id": "7572951",
+"date": "20210702",
+"section": "natural",
+"slug": "lytton-pueblo-record-calor-canada-destruido-incendio",
+"n_wiki": 3
+},
+{
+"pair": 68,
+"set": "unlinked",
+"id": "7594035",
+"date": "20210712",
+"section": "natural",
+"slug": "polilla-gitana-cambia-nombre-evitar-connotaciones-racistas",
+"n_wiki": 0
+},
+{
+"pair": 69,
+"set": "linked",
+"id": "7994046",
+"date": "20220118",
+"section": "television",
+"slug": "queria-atleta-conocido-exito-gracias-musica-asi-rigoberta-bandini-mmn",
+"n_wiki": 3
+},
+{
+"pair": 69,
+"set": "unlinked",
+"id": "7992233",
+"date": "20220117",
+"section": "television",
+"slug": "rocio-flores-antonio-david-asimilando-situacion-marta-riesco-olga-flores",
+"n_wiki": 0
+},
+{
+"pair": 70,
+"set": "linked",
+"id": "8360090",
+"date": "20220622",
+"section": "television",
+"slug": "fallece-periodista-jose-luis-balbin-creador-programa-clave",
+"n_wiki": 3
+},
+{
+"pair": 70,
+"set": "unlinked",
+"id": "8378304",
+"date": "20220630",
+"section": "television",
+"slug": "sorprendente-confesion-kiko-hernandez-sobre-victor-sandoval-me-preocupa",
+"n_wiki": 0
+},
+{
+"pair": 71,
+"set": "linked",
+"id": "6260784",
+"date": "20210227",
+"section": "vida",
+"slug": "marruecos-principal-productor-mundial-legalizara-usos-cannabis",
+"n_wiki": 3
+},
+{
+"pair": 71,
+"set": "unlinked",
+"id": "6245356",
+"date": "20210213",
+"section": "vida",
+"slug": "gemma-pasqual-reivindica-15-destacadas-mujeres-vivir-peligrosamente",
+"n_wiki": 0
+},
+{
+"pair": 72,
+"set": "linked",
+"id": "8532489",
+"date": "20220918",
+"section": "hemeroteca",
+"slug": "juan-cierva-cruza-canal-mancha-autogiro",
+"n_wiki": 3
+},
+{
+"pair": 72,
+"set": "unlinked",
+"id": "8501498",
+"date": "20220905",
+"section": "hemeroteca",
+"slug": "teresa-de-calcuta-religion-catolicismo-santas-beatificaciones",
+"n_wiki": 0
+},
+{
+"pair": 73,
+"set": "linked",
+"id": "8041732",
+"date": "20220208",
+"section": "gente",
+"slug": "ana-torroja-convierte-marquesa-torroja",
+"n_wiki": 3
+},
+{
+"pair": 73,
+"set": "unlinked",
+"id": "8070439",
+"date": "20220220",
+"section": "gente",
+"slug": "j-balvin-muestra-preocupado-salud-madre-ingresada-uci",
+"n_wiki": 0
+},
+{
+"pair": 74,
+"set": "linked",
+"id": "6173987",
+"date": "20210108",
+"section": "natural",
+"slug": "record-frio-34o-c-sera-reconocido-agencia-meteorologia",
+"n_wiki": 3
+},
+{
+"pair": 74,
+"set": "unlinked",
+"id": "6182711",
+"date": "20210115",
+"section": "natural",
+"slug": "adn-revela-lobos-gigantes-inspiraron-huargos-juego-tronos",
+"n_wiki": 0
+},
+{
+"pair": 75,
+"set": "linked",
+"id": "7497683",
+"date": "20210602",
+"section": "gente",
+"slug": "emilio-aragon-bso-television-movistar-musica",
+"n_wiki": 3
+},
+{
+"pair": 75,
+"set": "unlinked",
+"id": "7526115",
+"date": "20210613",
+"section": "gente",
+"slug": "jessie-j-reino-unido-representante-eurovision",
+"n_wiki": 0
+},
+{
+"pair": 76,
+"set": "linked",
+"id": "7622187",
+"date": "20210724",
+"section": "cultura",
+"slug": "muere-carlos-romeu-jueves-humor",
+"n_wiki": 3
+},
+{
+"pair": 76,
+"set": "unlinked",
+"id": "7631424",
+"date": "20210729",
+"section": "cultura",
+"slug": "jazz-alfonso-vilallonga-hoy-malda-teatre",
+"n_wiki": 0
+},
+{
+"pair": 77,
+"set": "linked",
+"id": "7542053",
+"date": "20210622",
+"section": "economia",
+"slug": "ultimo-kilometro-entregas-reparto-empresas-sostenible",
+"n_wiki": 3
+},
+{
+"pair": 77,
+"set": "unlinked",
+"id": "7528419",
+"date": "20210614",
+"section": "economia",
+"slug": "ley-catalana-alquiler-gobierno-suspension-recurso-tc",
+"n_wiki": 0
+},
+{
+"pair": 78,
+"set": "linked",
+"id": "8548891",
+"date": "20220930",
+"section": "politica",
+"slug": "visita-eurocomisario-justicia-didier-reynders-evidencia-cisma-psoe-pp.amp",
+"n_wiki": 3
+},
+{
+"pair": 78,
+"set": "unlinked",
+"id": "8540144",
+"date": "20220922",
+"section": "politica",
+"slug": "sanchez-critica-rebajas-fiscales-autonomicas-benefician-madrid",
+"n_wiki": 0
+},
+{
+"pair": 79,
+"set": "linked",
+"id": "7925727",
+"date": "20211213",
+"section": "cultura",
+"slug": "veronica-forque-muere-actriz-domicilio",
+"n_wiki": 3
+},
+{
+"pair": 79,
+"set": "unlinked",
+"id": "7916398",
+"date": "20211209",
+"section": "cultura",
+"slug": "archivo-creadores-fundacion-la-caixa-la-fabrica-coixet-arzak-trueba-munoz-molina-rcr-urquiola-garcia-alix",
+"n_wiki": 0
+},
+{
+"pair": 80,
+"set": "linked",
+"id": "8133300",
+"date": "20220317",
+"section": "cultura",
+"slug": "nunca-nadie-me-mandado-aun",
+"n_wiki": 2
+},
+{
+"pair": 80,
+"set": "unlinked",
+"id": "8119154",
+"date": "20220312",
+"section": "cultura",
+"slug": "bieito-aborda-violencia-guerra-erresuma-kingdom-reino",
+"n_wiki": 0
+},
+{
+"pair": 81,
+"set": "linked",
+"id": "7780813",
+"date": "20211010",
+"section": "cultura",
+"slug": "pasajera-relectura-extraterrestre-mito-nina-curva",
+"n_wiki": 2
+},
+{
+"pair": 81,
+"set": "unlinked",
+"id": "7802094",
+"date": "20211019",
+"section": "cultura",
+"slug": "war-requiem-liceu-britten-under-35-escenarios",
+"n_wiki": 0
+},
+{
+"pair": 82,
+"set": "linked",
+"id": "6175564",
+"date": "20210109",
+"section": "gente",
+"slug": "divorcio-kim-kardashian-kanye-west-claves",
+"n_wiki": 2
+},
+{
+"pair": 82,
+"set": "unlinked",
+"id": "6181326",
+"date": "20210112",
+"section": "gente",
+"slug": "carola-baleztena-emiliano-suarez-anuncian-embarazo-bebe",
+"n_wiki": 0
+},
+{
+"pair": 83,
+"set": "linked",
+"id": "8022548",
+"date": "20220130",
+"section": "internacional",
+"slug": "antonio-costa-construye-leyenda-portugal-elecciones-partido-socialista-socialistas",
+"n_wiki": 2
+},
+{
+"pair": 83,
+"set": "unlinked",
+"id": "8002331",
+"date": "20220121",
+"section": "internacional",
+"slug": "kremlin-exige-mejor-lugar-mundo",
+"n_wiki": 0
+},
+{
+"pair": 84,
+"set": "linked",
+"id": "7814679",
+"date": "20211025",
+"section": "politica",
+"slug": "rey-nombra-nuevo-jefe-protocolo",
+"n_wiki": 2
+},
+{
+"pair": 84,
+"set": "unlinked",
+"id": "7814536",
+"date": "20211025",
+"section": "politica",
+"slug": "arrimadas-pide-carta-sanchez-casado-impulsen-grandes-pactos",
+"n_wiki": 0
+},
+{
+"pair": 85,
+"set": "linked",
+"id": "7593663",
+"date": "20210712",
+"section": "internacional",
+"slug": "cuba-regimen-protesta-comunismo-habana-diaz-canel.amp",
+"n_wiki": 2
+},
+{
+"pair": 85,
+"set": "unlinked",
+"id": "7624208",
+"date": "20210726",
+"section": "internacional",
+"slug": "heroe-radical-25-abril-revolucion-claveles-salazar-eanes-portugal-estratega-cerebro-dictadura",
+"n_wiki": 0
+},
+{
+"pair": 86,
+"set": "linked",
+"id": "6181358",
+"date": "20210112",
+"section": "videojuegos",
+"slug": "directo-thegrefg-twitch-compite-prime-time-televisivo",
+"n_wiki": 2
+},
+{
+"pair": 86,
+"set": "unlinked",
+"id": "6181011",
+"date": "20210112",
+"section": "videojuegos",
+"slug": "the-grefg-twitch-record-fortnite-skin-millones-espectadores",
+"n_wiki": 0
+},
+{
+"pair": 87,
+"set": "linked",
+"id": "6197949",
+"date": "20210125",
+"section": "videojuegos",
+"slug": "ibai-llanos-fichajes-ibailand-equipo-werlyb-cristinini-knekro-illojuan",
+"n_wiki": 2
+},
+{
+"pair": 87,
+"set": "unlinked",
+"id": "6172128",
+"date": "20210107",
+"section": "videojuegos",
+"slug": "videojuegos-free-to-play-ingresos-warzone-call-of-duty-superdata",
+"n_wiki": 0
+},
+{
+"pair": 88,
+"set": "linked",
+"id": "7032076",
+"date": "20210422",
+"section": "internacional",
+"slug": "jefe-polisario-ingresado-hospital-logrono-nombre-falso",
+"n_wiki": 2
+},
+{
+"pair": 88,
+"set": "unlinked",
+"id": "6627422",
+"date": "20210405",
+"section": "internacional",
+"slug": "rey-jordania-arresto-domiciliario-hermano",
+"n_wiki": 0
+},
+{
+"pair": 89,
+"set": "linked",
+"id": "7825161",
+"date": "20211029",
+"section": "series",
+"slug": "maradona-sueno-bendito-amazon-prime-video-roger-gual-barcelona",
+"n_wiki": 2
+},
+{
+"pair": 89,
+"set": "unlinked",
+"id": "7771581",
+"date": "20211006",
+"section": "series",
+"slug": "la-asistenta-critica-netflix-margaret-qualley",
+"n_wiki": 0
+},
+{
+"pair": 90,
+"set": "linked",
+"id": "7596514",
+"date": "20210713",
+"section": "television",
+"slug": "nueva-temporada-telecinco-septiembre-otono-2021",
+"n_wiki": 2
+},
+{
+"pair": 90,
+"set": "unlinked",
+"id": "7614223",
+"date": "20210721",
+"section": "television",
+"slug": "rocio-carrasco-ataca-olga-moreno-justo-antes-final-supervivientes-mmn",
+"n_wiki": 0
+},
+{
+"pair": 91,
+"set": "linked",
+"id": "7611841",
+"date": "20210720",
+"section": "television",
+"slug": "las-cosas-claras-jesus-cintora-despedida-tve-polemica",
+"n_wiki": 2
+},
+{
+"pair": 91,
+"set": "unlinked",
+"id": "7623219",
+"date": "20210725",
+"section": "television",
+"slug": "mujer-horario-donde-ver-nuevo-episodio-serie-turca-momento-video-seo-ext",
+"n_wiki": 0
+},
+{
+"pair": 92,
+"set": "linked",
+"id": "6177522",
+"date": "20210109",
+"section": "politica",
+"slug": "sanchez-compromete-peticion-ayudas-economicas-aragones",
+"n_wiki": 2
+},
+{
+"pair": 92,
+"set": "unlinked",
+"id": "6182209",
+"date": "20210113",
+"section": "politica",
+"slug": "cuando-seran-elecciones-cataluna-2021",
+"n_wiki": 0
+},
+{
+"pair": 93,
+"set": "linked",
+"id": "6193980",
+"date": "20210124",
+"section": "internacional",
+"slug": "rusia-protestas-navalni-libertad-detenciones",
+"n_wiki": 2
+},
+{
+"pair": 93,
+"set": "unlinked",
+"id": "6176160",
+"date": "20210109",
+"section": "internacional",
+"slug": "democratas-activan-impeachment-deshacerse-trump",
+"n_wiki": 0
+},
+{
+"pair": 94,
+"set": "linked",
+"id": "6184880",
+"date": "20210118",
+"section": "encatala",
+"slug": "relacio-gai-postapocaliptica-guanya-premi-llibres-anagrama",
+"n_wiki": 2
+},
+{
+"pair": 94,
+"set": "unlinked",
+"id": "6163087",
+"date": "20210104",
+"section": "encatala",
+"slug": "beethoven-mestre-jazz-estrella-rock-expert-sampler",
+"n_wiki": 0
+},
+{
+"pair": 95,
+"set": "linked",
+"id": "7487770",
+"date": "20210528",
+"section": "television",
+"slug": "eurovision-italia-ataque-bielorrusia-homofobo",
+"n_wiki": 2
+},
+{
+"pair": 95,
+"set": "unlinked",
+"id": "7447625",
+"date": "20210512",
+"section": "television",
+"slug": "david-valldeperas-rocio-carrasco-salvame-ficho-antonio-david-flores",
+"n_wiki": 0
+},
+{
+"pair": 96,
+"set": "linked",
+"id": "7813348",
+"date": "20211024",
+"section": "gente",
+"slug": "muere-actriz-veneno-laura-frenchkiss-66-anos.amp",
+"n_wiki": 2
+},
+{
+"pair": 96,
+"set": "unlinked",
+"id": "7819539",
+"date": "20211027",
+"section": "gente",
+"slug": "inesperada-mudanza-natalia-sanchez-marc-clotet-argentina-dos-hijos-mmn",
+"n_wiki": 0
+},
+{
+"pair": 97,
+"set": "linked",
+"id": "7751066",
+"date": "20210928",
+"section": "series",
+"slug": "vida-perfecta-leticia-dolera-movistar-iberseries-platino",
+"n_wiki": 2
+},
+{
+"pair": 97,
+"set": "unlinked",
+"id": "7742697",
+"date": "20210923",
+"section": "series",
+"slug": "exito-emmy-kate-winslet-deja-puerta-abierta-temporada-2-mare-of-easttown-pmv",
+"n_wiki": 0
+},
+{
+"pair": 98,
+"set": "linked",
+"id": "7489864",
+"date": "20210529",
+"section": "internacional",
+"slug": "alemania-namibia-genocidio-herero-nama-colonialismo-africa",
+"n_wiki": 2
+},
+{
+"pair": 98,
+"set": "unlinked",
+"id": "7426275",
+"date": "20210504",
+"section": "internacional",
+"slug": "defensa-rapero-ley-homofobia-sacude-italia",
+"n_wiki": 0
+},
+{
+"pair": 99,
+"set": "linked",
+"id": "6256150",
+"date": "20210220",
+"section": "hemeroteca",
+"slug": "estacion-orbital-mir-naves-espaciales-aeronautica-union-sovietica",
+"n_wiki": 2
+},
+{
+"pair": 99,
+"set": "unlinked",
+"id": "6242338",
+"date": "20210213",
+"section": "hemeroteca",
+"slug": "jesse-james-hermanos-james-oeste-atracos-bancos-forajidos-far-west-lejano-oeste",
+"n_wiki": 0
+}
+]
+}
