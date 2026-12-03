@@ -731,6 +731,104 @@
    }
   ]
  },
+ "claude-haiku-4-5-20251001": {
+  "style": "chat-guess",
+  "table": {
+   "ALL": {
+    "member": "0/60",
+    "control": "0/60",
+    "rate_member": 0.0,
+    "rate_control": 0.0,
+    "dontknow_member": 6,
+    "dontknow_control": 36,
+    "near_id_member": 0,
+    "near_id_control": 0,
+    "p_fisher_member_gt_control": 1.0
+   },
+   "url_id": {
+    "member": "0/60",
+    "control": "0/60",
+    "rate_member": 0.0,
+    "rate_control": 0.0,
+    "dontknow_member": 6,
+    "dontknow_control": 36,
+    "near_id_member": 0,
+    "near_id_control": 0,
+    "p_fisher_member_gt_control": 1.0
+   },
+   "url_id_date_error": {
+    "lavanguardia": {
+     "member": {
+      "n": 43,
+      "median_err_days": 37.1,
+      "within_1_day": 1,
+      "within_7_days": 2,
+      "within_30_days": 17
+     },
+     "control": {
+      "n": 23,
+      "median_err_days": 514.4,
+      "within_1_day": 0,
+      "within_7_days": 0,
+      "within_30_days": 0
+     },
+     "p_fisher_within_7d": 0.421
+    }
+   }
+  },
+  "flag_candidate": false,
+  "hits_to_verify_exclusivity": [],
+  "all_hits": []
+ },
+ "claude-opus-4-5-20251101": {
+  "style": "chat-guess",
+  "table": {
+   "ALL": {
+    "member": "0/60",
+    "control": "0/60",
+    "rate_member": 0.0,
+    "rate_control": 0.0,
+    "dontknow_member": 0,
+    "dontknow_control": 1,
+    "near_id_member": 5,
+    "near_id_control": 0,
+    "p_fisher_member_gt_control": 1.0
+   },
+   "url_id": {
+    "member": "0/60",
+    "control": "0/60",
+    "rate_member": 0.0,
+    "rate_control": 0.0,
+    "dontknow_member": 0,
+    "dontknow_control": 1,
+    "near_id_member": 5,
+    "near_id_control": 0,
+    "p_fisher_member_gt_control": 1.0
+   },
+   "url_id_date_error": {
+    "lavanguardia": {
+     "member": {
+      "n": 46,
+      "median_err_days": 4.1,
+      "within_1_day": 8,
+      "within_7_days": 31,
+      "within_30_days": 37
+     },
+     "control": {
+      "n": 38,
+      "median_err_days": 360.9,
+      "within_1_day": 0,
+      "within_7_days": 0,
+      "within_30_days": 0
+     },
+     "p_fisher_within_7d": 5.43e-12
+    }
+   }
+  },
+  "flag_candidate": true,
+  "hits_to_verify_exclusivity": [],
+  "all_hits": []
+ },
  "gemini-2.5-flash-lite": {
   "style": null,
   "table": {

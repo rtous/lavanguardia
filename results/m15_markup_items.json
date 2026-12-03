@@ -17,8 +17,12 @@
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2026-08",
 "other_outlets": {
+"20minutos.es": 1.0,
 "abc.es": 1.0,
-"elperiodico.com": 1.0
+"eldiario.es": 1.0,
+"elmundo.es": 0.4,
+"elperiodico.com": 1.0,
+"lavozdegalicia.es": 1.0
 },
 "share": {
 "CC-MAIN-2016-18": 0.96,
@@ -33,8 +37,12 @@
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2026-08",
 "other_outlets": {
+"20minutos.es": 1.0,
 "abc.es": 1.0,
-"elperiodico.com": 1.0
+"eldiario.es": 1.0,
+"elmundo.es": 1.0,
+"elperiodico.com": 1.0,
+"lavozdegalicia.es": 1.0
 },
 "share": {
 "CC-MAIN-2016-18": 1.0,
@@ -45,10 +53,12 @@
 }
 },
 "attr:as": {
-"class": "LV-only",
+"class": "shared",
 "first_common": "CC-MAIN-2022-27",
 "last_common": "CC-MAIN-2026-08",
-"other_outlets": {},
+"other_outlets": {
+"elmundo.es": 0.2
+},
 "share": {
 "CC-MAIN-2016-18": 0.0,
 "CC-MAIN-2016-50": 0.0,
@@ -62,8 +72,12 @@
 "first_common": "CC-MAIN-2022-27",
 "last_common": "CC-MAIN-2026-08",
 "other_outlets": {
+"20minutos.es": 0.5,
 "abc.es": 1.0,
-"elperiodico.com": 1.0
+"eldiario.es": 1.0,
+"elmundo.es": 1.0,
+"elperiodico.com": 1.0,
+"lavozdegalicia.es": 0.33
 },
 "share": {
 "CC-MAIN-2016-18": 0.0,
@@ -104,8 +118,12 @@
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2026-08",
 "other_outlets": {
+"20minutos.es": 1.0,
 "abc.es": 1.0,
-"elperiodico.com": 1.0
+"eldiario.es": 1.0,
+"elmundo.es": 1.0,
+"elperiodico.com": 1.0,
+"lavozdegalicia.es": 1.0
 },
 "share": {
 "CC-MAIN-2016-18": 1.0,
@@ -116,10 +134,12 @@
 }
 },
 "attr:crossorigin": {
-"class": "LV-only",
+"class": "shared",
 "first_common": "CC-MAIN-2022-27",
 "last_common": "CC-MAIN-2022-27",
-"other_outlets": {},
+"other_outlets": {
+"elmundo.es": 0.2
+},
 "share": {
 "CC-MAIN-2016-18": 0.0,
 "CC-MAIN-2016-50": 0.0,
@@ -402,10 +422,13 @@
 }
 },
 "attr:data-href": {
-"class": "LV-only",
+"class": "shared",
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2019-26",
-"other_outlets": {},
+"other_outlets": {
+"20minutos.es": 1.0,
+"eldiario.es": 1.0
+},
 "share": {
 "CC-MAIN-2016-18": 1.0,
 "CC-MAIN-2016-50": 1.0,
@@ -445,6 +468,7 @@
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2019-26",
 "other_outlets": {
+"20minutos.es": 0.5,
 "elperiodico.com": 1.0
 },
 "share": {
@@ -460,6 +484,7 @@
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2019-26",
 "other_outlets": {
+"20minutos.es": 0.5,
 "elperiodico.com": 1.0
 },
 "share": {
@@ -497,10 +522,12 @@
 }
 },
 "attr:data-name": {
-"class": "LV-only",
+"class": "shared",
 "first_common": "CC-MAIN-2016-50",
 "last_common": "CC-MAIN-2026-08",
-"other_outlets": {},
+"other_outlets": {
+"20minutos.es": 0.25
+},
 "share": {
 "CC-MAIN-2016-18": 0.0,
 "CC-MAIN-2016-50": 0.96,
@@ -514,6 +541,8 @@
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2022-27",
 "other_outlets": {
+"20minutos.es": 0.25,
+"eldiario.es": 1.0,
 "elperiodico.com": 1.0
 },
 "share": {
@@ -607,7 +636,9 @@
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2026-08",
 "other_outlets": {
+"20minutos.es": 0.25,
 "abc.es": 1.0,
+"eldiario.es": 1.0,
 "elperiodico.com": 1.0
 },
 "share": {
@@ -723,10 +754,13 @@
 }
 },
 "attr:data-target": {
-"class": "LV-only",
+"class": "shared",
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2019-26",
-"other_outlets": {},
+"other_outlets": {
+"20minutos.es": 1.0,
+"lavozdegalicia.es": 0.67
+},
 "share": {
 "CC-MAIN-2016-18": 1.0,
 "CC-MAIN-2016-50": 1.0,
@@ -749,10 +783,12 @@
 }
 },
 "attr:data-toggle": {
-"class": "LV-only",
+"class": "shared",
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2016-50",
-"other_outlets": {},
+"other_outlets": {
+"lavozdegalicia.es": 0.67
+},
 "share": {
 "CC-MAIN-2016-18": 1.0,
 "CC-MAIN-2016-50": 1.0,
@@ -779,6 +815,8 @@
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2022-27",
 "other_outlets": {
+"20minutos.es": 0.25,
+"eldiario.es": 1.0,
 "elperiodico.com": 1.0
 },
 "share": {
@@ -790,10 +828,15 @@
 }
 },
 "attr:datetime": {
-"class": "LV-only",
+"class": "shared",
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2026-08",
-"other_outlets": {},
+"other_outlets": {
+"20minutos.es": 1.0,
+"eldiario.es": 1.0,
+"elmundo.es": 0.2,
+"lavozdegalicia.es": 0.67
+},
 "share": {
 "CC-MAIN-2016-18": 1.0,
 "CC-MAIN-2016-50": 1.0,
@@ -885,7 +928,10 @@
 "first_common": "CC-MAIN-2019-26",
 "last_common": "CC-MAIN-2026-08",
 "other_outlets": {
-"abc.es": 1.0
+"20minutos.es": 0.5,
+"abc.es": 1.0,
+"eldiario.es": 1.0,
+"elmundo.es": 0.2
 },
 "share": {
 "CC-MAIN-2016-18": 0.0,
@@ -913,8 +959,12 @@
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2026-08",
 "other_outlets": {
+"20minutos.es": 1.0,
 "abc.es": 1.0,
-"elperiodico.com": 1.0
+"eldiario.es": 1.0,
+"elmundo.es": 1.0,
+"elperiodico.com": 1.0,
+"lavozdegalicia.es": 1.0
 },
 "share": {
 "CC-MAIN-2016-18": 1.0,
@@ -942,8 +992,12 @@
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2026-08",
 "other_outlets": {
+"20minutos.es": 1.0,
 "abc.es": 1.0,
-"elperiodico.com": 1.0
+"eldiario.es": 1.0,
+"elmundo.es": 1.0,
+"elperiodico.com": 1.0,
+"lavozdegalicia.es": 1.0
 },
 "share": {
 "CC-MAIN-2016-18": 1.0,
@@ -958,8 +1012,12 @@
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2026-08",
 "other_outlets": {
+"20minutos.es": 1.0,
 "abc.es": 1.0,
-"elperiodico.com": 1.0
+"eldiario.es": 1.0,
+"elmundo.es": 1.0,
+"elperiodico.com": 1.0,
+"lavozdegalicia.es": 1.0
 },
 "share": {
 "CC-MAIN-2016-18": 1.0,
@@ -974,7 +1032,9 @@
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2026-08",
 "other_outlets": {
-"abc.es": 0.67
+"abc.es": 0.67,
+"elmundo.es": 1.0,
+"lavozdegalicia.es": 1.0
 },
 "share": {
 "CC-MAIN-2016-18": 1.0,
@@ -989,7 +1049,9 @@
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2026-08",
 "other_outlets": {
-"abc.es": 0.67
+"abc.es": 0.67,
+"elmundo.es": 1.0,
+"lavozdegalicia.es": 1.0
 },
 "share": {
 "CC-MAIN-2016-18": 1.0,
@@ -1004,7 +1066,9 @@
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2026-08",
 "other_outlets": {
-"abc.es": 0.67
+"abc.es": 0.67,
+"elmundo.es": 1.0,
+"lavozdegalicia.es": 1.0
 },
 "share": {
 "CC-MAIN-2016-18": 1.0,
@@ -1020,7 +1084,10 @@
 "last_common": "CC-MAIN-2026-08",
 "other_outlets": {
 "abc.es": 1.0,
-"elperiodico.com": 1.0
+"eldiario.es": 1.0,
+"elmundo.es": 0.4,
+"elperiodico.com": 1.0,
+"lavozdegalicia.es": 0.67
 },
 "share": {
 "CC-MAIN-2016-18": 0.04,
@@ -1035,7 +1102,11 @@
 "first_common": "CC-MAIN-2019-26",
 "last_common": "CC-MAIN-2026-08",
 "other_outlets": {
-"abc.es": 1.0
+"20minutos.es": 1.0,
+"abc.es": 1.0,
+"eldiario.es": 1.0,
+"elmundo.es": 0.4,
+"lavozdegalicia.es": 0.67
 },
 "share": {
 "CC-MAIN-2016-18": 0.0,
@@ -1050,8 +1121,12 @@
 "first_common": "CC-MAIN-2022-27",
 "last_common": "CC-MAIN-2026-08",
 "other_outlets": {
+"20minutos.es": 1.0,
 "abc.es": 1.0,
-"elperiodico.com": 1.0
+"eldiario.es": 1.0,
+"elmundo.es": 0.6,
+"elperiodico.com": 1.0,
+"lavozdegalicia.es": 1.0
 },
 "share": {
 "CC-MAIN-2016-18": 0.0,
@@ -1066,8 +1141,12 @@
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2026-08",
 "other_outlets": {
+"20minutos.es": 1.0,
 "abc.es": 1.0,
-"elperiodico.com": 1.0
+"eldiario.es": 1.0,
+"elmundo.es": 1.0,
+"elperiodico.com": 1.0,
+"lavozdegalicia.es": 1.0
 },
 "share": {
 "CC-MAIN-2016-18": 1.0,
@@ -1082,6 +1161,7 @@
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2026-08",
 "other_outlets": {
+"20minutos.es": 0.5,
 "abc.es": 1.0
 },
 "share": {
@@ -1097,7 +1177,10 @@
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2026-08",
 "other_outlets": {
-"abc.es": 0.33
+"20minutos.es": 1.0,
+"abc.es": 0.33,
+"elmundo.es": 0.4,
+"lavozdegalicia.es": 0.67
 },
 "share": {
 "CC-MAIN-2016-18": 0.96,
@@ -1112,8 +1195,12 @@
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2026-08",
 "other_outlets": {
+"20minutos.es": 1.0,
 "abc.es": 1.0,
-"elperiodico.com": 1.0
+"eldiario.es": 1.0,
+"elmundo.es": 0.6,
+"elperiodico.com": 1.0,
+"lavozdegalicia.es": 0.67
 },
 "share": {
 "CC-MAIN-2016-18": 1.0,
@@ -1128,8 +1215,12 @@
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2026-08",
 "other_outlets": {
+"20minutos.es": 1.0,
 "abc.es": 1.0,
-"elperiodico.com": 1.0
+"eldiario.es": 1.0,
+"elmundo.es": 1.0,
+"elperiodico.com": 1.0,
+"lavozdegalicia.es": 1.0
 },
 "share": {
 "CC-MAIN-2016-18": 1.0,
@@ -1140,10 +1231,14 @@
 }
 },
 "attr:role": {
-"class": "LV-only",
+"class": "shared",
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2026-08",
-"other_outlets": {},
+"other_outlets": {
+"eldiario.es": 1.0,
+"elmundo.es": 0.6,
+"lavozdegalicia.es": 1.0
+},
 "share": {
 "CC-MAIN-2016-18": 1.0,
 "CC-MAIN-2016-50": 1.0,
@@ -1153,10 +1248,12 @@
 }
 },
 "attr:size": {
-"class": "LV-only",
+"class": "shared",
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2016-50",
-"other_outlets": {},
+"other_outlets": {
+"lavozdegalicia.es": 0.33
+},
 "share": {
 "CC-MAIN-2016-18": 0.96,
 "CC-MAIN-2016-50": 1.0,
@@ -1166,10 +1263,12 @@
 }
 },
 "attr:sizes": {
-"class": "LV-only",
+"class": "shared",
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2026-08",
-"other_outlets": {},
+"other_outlets": {
+"elmundo.es": 0.2
+},
 "share": {
 "CC-MAIN-2016-18": 1.0,
 "CC-MAIN-2016-50": 1.0,
@@ -1183,8 +1282,12 @@
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2026-08",
 "other_outlets": {
+"20minutos.es": 1.0,
 "abc.es": 1.0,
-"elperiodico.com": 1.0
+"eldiario.es": 1.0,
+"elmundo.es": 1.0,
+"elperiodico.com": 1.0,
+"lavozdegalicia.es": 1.0
 },
 "share": {
 "CC-MAIN-2016-18": 1.0,
@@ -1212,8 +1315,12 @@
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2026-08",
 "other_outlets": {
+"20minutos.es": 1.0,
 "abc.es": 1.0,
-"elperiodico.com": 1.0
+"eldiario.es": 1.0,
+"elmundo.es": 0.8,
+"elperiodico.com": 1.0,
+"lavozdegalicia.es": 1.0
 },
 "share": {
 "CC-MAIN-2016-18": 1.0,
@@ -1228,8 +1335,12 @@
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2026-08",
 "other_outlets": {
+"20minutos.es": 1.0,
 "abc.es": 1.0,
-"elperiodico.com": 1.0
+"eldiario.es": 1.0,
+"elmundo.es": 0.8,
+"elperiodico.com": 1.0,
+"lavozdegalicia.es": 1.0
 },
 "share": {
 "CC-MAIN-2016-18": 1.0,
@@ -1244,8 +1355,12 @@
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2026-08",
 "other_outlets": {
+"20minutos.es": 1.0,
 "abc.es": 1.0,
-"elperiodico.com": 1.0
+"eldiario.es": 1.0,
+"elmundo.es": 1.0,
+"elperiodico.com": 1.0,
+"lavozdegalicia.es": 1.0
 },
 "share": {
 "CC-MAIN-2016-18": 1.0,
@@ -1260,8 +1375,12 @@
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2026-08",
 "other_outlets": {
+"20minutos.es": 1.0,
 "abc.es": 1.0,
-"elperiodico.com": 1.0
+"eldiario.es": 1.0,
+"elmundo.es": 1.0,
+"elperiodico.com": 1.0,
+"lavozdegalicia.es": 1.0
 },
 "share": {
 "CC-MAIN-2016-18": 1.0,
@@ -1276,7 +1395,10 @@
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2016-50",
 "other_outlets": {
+"20minutos.es": 1.0,
 "abc.es": 1.0,
+"eldiario.es": 0.5,
+"elmundo.es": 0.6,
 "elperiodico.com": 1.0
 },
 "share": {
@@ -1318,8 +1440,12 @@
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2026-08",
 "other_outlets": {
+"20minutos.es": 1.0,
 "abc.es": 1.0,
-"elperiodico.com": 1.0
+"eldiario.es": 1.0,
+"elmundo.es": 1.0,
+"elperiodico.com": 1.0,
+"lavozdegalicia.es": 1.0
 },
 "share": {
 "CC-MAIN-2016-18": 1.0,
@@ -1335,6 +1461,8 @@
 "last_common": "CC-MAIN-2026-08",
 "other_outlets": {
 "abc.es": 1.0,
+"eldiario.es": 1.0,
+"elmundo.es": 0.4,
 "elperiodico.com": 1.0
 },
 "share": {
@@ -1350,6 +1478,8 @@
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2022-27",
 "other_outlets": {
+"20minutos.es": 0.25,
+"eldiario.es": 1.0,
 "elperiodico.com": 1.0
 },
 "share": {
@@ -1478,10 +1608,12 @@
 }
 },
 "class:adv": {
-"class": "LV-only",
+"class": "shared",
 "first_common": "CC-MAIN-2019-26",
 "last_common": "CC-MAIN-2019-26",
-"other_outlets": {},
+"other_outlets": {
+"20minutos.es": 0.25
+},
 "share": {
 "CC-MAIN-2016-18": 0.0,
 "CC-MAIN-2016-50": 0.0,
@@ -1491,10 +1623,12 @@
 }
 },
 "class:alert": {
-"class": "LV-only",
+"class": "shared",
 "first_common": "CC-MAIN-2016-50",
 "last_common": "CC-MAIN-2016-50",
-"other_outlets": {},
+"other_outlets": {
+"20minutos.es": 1.0
+},
 "share": {
 "CC-MAIN-2016-18": 0.24,
 "CC-MAIN-2016-50": 0.52,
@@ -1504,10 +1638,12 @@
 }
 },
 "class:article-content": {
-"class": "LV-only",
+"class": "shared",
 "first_common": "CC-MAIN-2022-27",
 "last_common": "CC-MAIN-2026-08",
-"other_outlets": {},
+"other_outlets": {
+"20minutos.es": 0.25
+},
 "share": {
 "CC-MAIN-2016-18": 0.0,
 "CC-MAIN-2016-50": 0.0,
@@ -1894,10 +2030,13 @@
 }
 },
 "class:breadcrumb": {
-"class": "LV-only",
+"class": "shared",
 "first_common": "CC-MAIN-2019-26",
 "last_common": "CC-MAIN-2026-08",
-"other_outlets": {},
+"other_outlets": {
+"20minutos.es": 0.25,
+"lavozdegalicia.es": 0.33
+},
 "share": {
 "CC-MAIN-2016-18": 0.0,
 "CC-MAIN-2016-50": 0.0,
@@ -1907,10 +2046,13 @@
 }
 },
 "class:btn": {
-"class": "LV-only",
+"class": "shared",
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2026-08",
-"other_outlets": {},
+"other_outlets": {
+"elmundo.es": 0.2,
+"lavozdegalicia.es": 0.67
+},
 "share": {
 "CC-MAIN-2016-18": 0.96,
 "CC-MAIN-2016-50": 1.0,
@@ -2076,10 +2218,12 @@
 }
 },
 "class:btn-xs": {
-"class": "LV-only",
+"class": "shared",
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2016-50",
-"other_outlets": {},
+"other_outlets": {
+"lavozdegalicia.es": 0.67
+},
 "share": {
 "CC-MAIN-2016-18": 0.96,
 "CC-MAIN-2016-50": 1.0,
@@ -2119,7 +2263,10 @@
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2019-26",
 "other_outlets": {
-"abc.es": 1.0
+"20minutos.es": 1.0,
+"abc.es": 1.0,
+"elmundo.es": 0.2,
+"lavozdegalicia.es": 0.67
 },
 "share": {
 "CC-MAIN-2016-18": 1.0,
@@ -2130,10 +2277,12 @@
 }
 },
 "class:col-12": {
-"class": "LV-only",
+"class": "shared",
 "first_common": "CC-MAIN-2022-27",
 "last_common": "CC-MAIN-2026-08",
-"other_outlets": {},
+"other_outlets": {
+"elmundo.es": 0.2
+},
 "share": {
 "CC-MAIN-2016-18": 0.0,
 "CC-MAIN-2016-50": 0.0,
@@ -2143,10 +2292,12 @@
 }
 },
 "class:col-8": {
-"class": "LV-only",
+"class": "shared",
 "first_common": "CC-MAIN-2026-08",
 "last_common": "CC-MAIN-2026-08",
-"other_outlets": {},
+"other_outlets": {
+"elmundo.es": 0.6
+},
 "share": {
 "CC-MAIN-2016-18": 0.0,
 "CC-MAIN-2016-50": 0.0,
@@ -2390,10 +2541,12 @@
 }
 },
 "class:col-xs-12": {
-"class": "LV-only",
+"class": "shared",
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2019-26",
-"other_outlets": {},
+"other_outlets": {
+"lavozdegalicia.es": 0.67
+},
 "share": {
 "CC-MAIN-2016-18": 1.0,
 "CC-MAIN-2016-50": 1.0,
@@ -2403,10 +2556,12 @@
 }
 },
 "class:col-xs-6": {
-"class": "LV-only",
+"class": "shared",
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2016-50",
-"other_outlets": {},
+"other_outlets": {
+"lavozdegalicia.es": 0.33
+},
 "share": {
 "CC-MAIN-2016-18": 0.84,
 "CC-MAIN-2016-50": 0.96,
@@ -2416,10 +2571,12 @@
 }
 },
 "class:collapse": {
-"class": "LV-only",
+"class": "shared",
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2016-50",
-"other_outlets": {},
+"other_outlets": {
+"lavozdegalicia.es": 0.67
+},
 "share": {
 "CC-MAIN-2016-18": 1.0,
 "CC-MAIN-2016-50": 1.0,
@@ -2442,10 +2599,13 @@
 }
 },
 "class:comments": {
-"class": "LV-only",
+"class": "shared",
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2019-26",
-"other_outlets": {},
+"other_outlets": {
+"20minutos.es": 1.0,
+"lavozdegalicia.es": 0.67
+},
 "share": {
 "CC-MAIN-2016-18": 1.0,
 "CC-MAIN-2016-50": 1.0,
@@ -2511,7 +2671,10 @@
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2026-08",
 "other_outlets": {
-"abc.es": 0.33
+"20minutos.es": 0.25,
+"abc.es": 0.33,
+"elmundo.es": 0.2,
+"lavozdegalicia.es": 0.67
 },
 "share": {
 "CC-MAIN-2016-18": 1.0,
@@ -2548,10 +2711,12 @@
 }
 },
 "class:container-header": {
-"class": "LV-only",
+"class": "shared",
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2016-50",
-"other_outlets": {},
+"other_outlets": {
+"elmundo.es": 0.4
+},
 "share": {
 "CC-MAIN-2016-18": 0.96,
 "CC-MAIN-2016-50": 1.0,
@@ -2769,10 +2934,12 @@
 }
 },
 "class:fa": {
-"class": "LV-only",
+"class": "shared",
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2026-08",
-"other_outlets": {},
+"other_outlets": {
+"lavozdegalicia.es": 0.67
+},
 "share": {
 "CC-MAIN-2016-18": 1.0,
 "CC-MAIN-2016-50": 1.0,
@@ -2782,10 +2949,12 @@
 }
 },
 "class:fa-angle-left": {
-"class": "LV-only",
+"class": "shared",
 "first_common": "CC-MAIN-2022-27",
 "last_common": "CC-MAIN-2022-27",
-"other_outlets": {},
+"other_outlets": {
+"lavozdegalicia.es": 0.67
+},
 "share": {
 "CC-MAIN-2016-18": 0.0,
 "CC-MAIN-2016-50": 0.0,
@@ -2795,10 +2964,12 @@
 }
 },
 "class:fa-angle-right": {
-"class": "LV-only",
+"class": "shared",
 "first_common": "CC-MAIN-2022-27",
 "last_common": "CC-MAIN-2022-27",
-"other_outlets": {},
+"other_outlets": {
+"lavozdegalicia.es": 0.67
+},
 "share": {
 "CC-MAIN-2016-18": 0.0,
 "CC-MAIN-2016-50": 0.0,
@@ -2821,10 +2992,12 @@
 }
 },
 "class:fa-close": {
-"class": "LV-only",
+"class": "shared",
 "first_common": "CC-MAIN-2019-26",
 "last_common": "CC-MAIN-2019-26",
-"other_outlets": {},
+"other_outlets": {
+"lavozdegalicia.es": 0.67
+},
 "share": {
 "CC-MAIN-2016-18": 0.0,
 "CC-MAIN-2016-50": 0.0,
@@ -2834,10 +3007,12 @@
 }
 },
 "class:fa-comment": {
-"class": "LV-only",
+"class": "shared",
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2026-08",
-"other_outlets": {},
+"other_outlets": {
+"lavozdegalicia.es": 0.33
+},
 "share": {
 "CC-MAIN-2016-18": 1.0,
 "CC-MAIN-2016-50": 1.0,
@@ -2860,10 +3035,12 @@
 }
 },
 "class:fa-facebook": {
-"class": "LV-only",
+"class": "shared",
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2019-26",
-"other_outlets": {},
+"other_outlets": {
+"lavozdegalicia.es": 0.67
+},
 "share": {
 "CC-MAIN-2016-18": 1.0,
 "CC-MAIN-2016-50": 1.0,
@@ -2886,10 +3063,12 @@
 }
 },
 "class:fa-google-plus": {
-"class": "LV-only",
+"class": "shared",
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2016-50",
-"other_outlets": {},
+"other_outlets": {
+"lavozdegalicia.es": 0.67
+},
 "share": {
 "CC-MAIN-2016-18": 1.0,
 "CC-MAIN-2016-50": 1.0,
@@ -2912,10 +3091,12 @@
 }
 },
 "class:fa-search": {
-"class": "LV-only",
+"class": "shared",
 "first_common": "CC-MAIN-2022-27",
 "last_common": "CC-MAIN-2026-08",
-"other_outlets": {},
+"other_outlets": {
+"lavozdegalicia.es": 0.67
+},
 "share": {
 "CC-MAIN-2016-18": 0.0,
 "CC-MAIN-2016-50": 0.0,
@@ -2964,10 +3145,12 @@
 }
 },
 "class:fa-twitter": {
-"class": "LV-only",
+"class": "shared",
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2022-27",
-"other_outlets": {},
+"other_outlets": {
+"lavozdegalicia.es": 0.67
+},
 "share": {
 "CC-MAIN-2016-18": 1.0,
 "CC-MAIN-2016-50": 1.0,
@@ -3263,10 +3446,12 @@
 }
 },
 "class:footer-wrapper": {
-"class": "LV-only",
+"class": "shared",
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2019-26",
-"other_outlets": {},
+"other_outlets": {
+"20minutos.es": 1.0
+},
 "share": {
 "CC-MAIN-2016-18": 1.0,
 "CC-MAIN-2016-50": 1.0,
@@ -3315,10 +3500,12 @@
 }
 },
 "class:glyphicon": {
-"class": "LV-only",
+"class": "shared",
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2016-50",
-"other_outlets": {},
+"other_outlets": {
+"lavozdegalicia.es": 0.33
+},
 "share": {
 "CC-MAIN-2016-18": 0.96,
 "CC-MAIN-2016-50": 1.0,
@@ -3449,6 +3636,7 @@
 "first_common": "CC-MAIN-2019-26",
 "last_common": "CC-MAIN-2026-08",
 "other_outlets": {
+"20minutos.es": 0.25,
 "abc.es": 0.33,
 "elperiodico.com": 1.0
 },
@@ -3968,10 +4156,12 @@
 }
 },
 "class:header-search": {
-"class": "LV-only",
+"class": "shared",
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2016-50",
-"other_outlets": {},
+"other_outlets": {
+"elmundo.es": 0.4
+},
 "share": {
 "CC-MAIN-2016-18": 0.96,
 "CC-MAIN-2016-50": 1.0,
@@ -4228,10 +4418,12 @@
 }
 },
 "class:hidden": {
-"class": "LV-only",
+"class": "shared",
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2016-50",
-"other_outlets": {},
+"other_outlets": {
+"lavozdegalicia.es": 0.67
+},
 "share": {
 "CC-MAIN-2016-18": 1.0,
 "CC-MAIN-2016-50": 1.0,
@@ -4670,10 +4862,12 @@
 }
 },
 "class:live": {
-"class": "LV-only",
+"class": "shared",
 "first_common": "CC-MAIN-2022-27",
 "last_common": "CC-MAIN-2022-27",
-"other_outlets": {},
+"other_outlets": {
+"lavozdegalicia.es": 0.33
+},
 "share": {
 "CC-MAIN-2016-18": 0.0,
 "CC-MAIN-2016-50": 0.0,
@@ -4713,6 +4907,7 @@
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2019-26",
 "other_outlets": {
+"20minutos.es": 0.5,
 "elperiodico.com": 1.0
 },
 "share": {
@@ -4728,7 +4923,11 @@
 "first_common": "CC-MAIN-2022-27",
 "last_common": "CC-MAIN-2026-08",
 "other_outlets": {
-"abc.es": 1.0
+"20minutos.es": 1.0,
+"abc.es": 1.0,
+"eldiario.es": 1.0,
+"elmundo.es": 1.0,
+"lavozdegalicia.es": 0.33
 },
 "share": {
 "CC-MAIN-2016-18": 0.0,
@@ -5079,10 +5278,12 @@
 }
 },
 "class:module-title": {
-"class": "LV-only",
+"class": "shared",
 "first_common": "CC-MAIN-2026-08",
 "last_common": "CC-MAIN-2026-08",
-"other_outlets": {},
+"other_outlets": {
+"20minutos.es": 0.5
+},
 "share": {
 "CC-MAIN-2016-18": 0.0,
 "CC-MAIN-2016-50": 0.0,
@@ -5109,7 +5310,10 @@
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2016-50",
 "other_outlets": {
-"elperiodico.com": 1.0
+"eldiario.es": 0.5,
+"elmundo.es": 0.2,
+"elperiodico.com": 1.0,
+"lavozdegalicia.es": 0.67
 },
 "share": {
 "CC-MAIN-2016-18": 0.92,
@@ -5146,10 +5350,12 @@
 }
 },
 "class:navbar": {
-"class": "LV-only",
+"class": "shared",
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2016-50",
-"other_outlets": {},
+"other_outlets": {
+"lavozdegalicia.es": 0.67
+},
 "share": {
 "CC-MAIN-2016-18": 0.92,
 "CC-MAIN-2016-50": 0.96,
@@ -5159,10 +5365,12 @@
 }
 },
 "class:navbar-collapse": {
-"class": "LV-only",
+"class": "shared",
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2016-50",
-"other_outlets": {},
+"other_outlets": {
+"lavozdegalicia.es": 0.67
+},
 "share": {
 "CC-MAIN-2016-18": 0.92,
 "CC-MAIN-2016-50": 0.96,
@@ -5172,10 +5380,12 @@
 }
 },
 "class:navbar-nav": {
-"class": "LV-only",
+"class": "shared",
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2016-50",
-"other_outlets": {},
+"other_outlets": {
+"lavozdegalicia.es": 0.67
+},
 "share": {
 "CC-MAIN-2016-18": 0.92,
 "CC-MAIN-2016-50": 0.96,
@@ -5250,10 +5460,12 @@
 }
 },
 "class:nolazy": {
-"class": "LV-only",
+"class": "shared",
 "first_common": "CC-MAIN-2022-27",
 "last_common": "CC-MAIN-2026-08",
-"other_outlets": {},
+"other_outlets": {
+"20minutos.es": 0.25
+},
 "share": {
 "CC-MAIN-2016-18": 0.0,
 "CC-MAIN-2016-50": 0.0,
@@ -5445,10 +5657,12 @@
 }
 },
 "class:row": {
-"class": "LV-only",
+"class": "shared",
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2026-08",
-"other_outlets": {},
+"other_outlets": {
+"lavozdegalicia.es": 0.67
+},
 "share": {
 "CC-MAIN-2016-18": 1.0,
 "CC-MAIN-2016-50": 1.0,
@@ -5458,10 +5672,12 @@
 }
 },
 "class:search-btn": {
-"class": "LV-only",
+"class": "shared",
 "first_common": "CC-MAIN-2022-27",
 "last_common": "CC-MAIN-2026-08",
-"other_outlets": {},
+"other_outlets": {
+"elmundo.es": 0.4
+},
 "share": {
 "CC-MAIN-2016-18": 0.0,
 "CC-MAIN-2016-50": 0.0,
@@ -6004,10 +6220,12 @@
 }
 },
 "class:social-buttons": {
-"class": "LV-only",
+"class": "shared",
 "first_common": "CC-MAIN-2022-27",
 "last_common": "CC-MAIN-2026-08",
-"other_outlets": {},
+"other_outlets": {
+"20minutos.es": 1.0
+},
 "share": {
 "CC-MAIN-2016-18": 0.0,
 "CC-MAIN-2016-50": 0.0,
@@ -6771,10 +6989,12 @@
 }
 },
 "class:subtitle": {
-"class": "LV-only",
+"class": "shared",
 "first_common": "CC-MAIN-2026-08",
 "last_common": "CC-MAIN-2026-08",
-"other_outlets": {},
+"other_outlets": {
+"eldiario.es": 0.5
+},
 "share": {
 "CC-MAIN-2016-18": 0.0,
 "CC-MAIN-2016-50": 0.0,
@@ -7031,10 +7251,13 @@
 }
 },
 "class:title": {
-"class": "LV-only",
+"class": "shared",
 "first_common": "CC-MAIN-2022-27",
 "last_common": "CC-MAIN-2026-08",
-"other_outlets": {},
+"other_outlets": {
+"20minutos.es": 1.0,
+"eldiario.es": 0.67
+},
 "share": {
 "CC-MAIN-2016-18": 0.0,
 "CC-MAIN-2016-50": 0.0,
@@ -7161,10 +7384,12 @@
 }
 },
 "class:up": {
-"class": "LV-only",
+"class": "shared",
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2016-50",
-"other_outlets": {},
+"other_outlets": {
+"20minutos.es": 0.25
+},
 "share": {
 "CC-MAIN-2016-18": 1.0,
 "CC-MAIN-2016-50": 1.0,
@@ -8305,10 +8530,12 @@
 }
 },
 "data:data-toggle=collapse": {
-"class": "LV-only",
+"class": "shared",
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2016-50",
-"other_outlets": {},
+"other_outlets": {
+"lavozdegalicia.es": 0.33
+},
 "share": {
 "CC-MAIN-2016-18": 1.0,
 "CC-MAIN-2016-50": 1.0,
@@ -8322,6 +8549,7 @@
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2016-50",
 "other_outlets": {
+"eldiario.es": 1.0,
 "elperiodico.com": 1.0
 },
 "share": {
@@ -8517,10 +8745,12 @@
 }
 },
 "file:/loader.js": {
-"class": "LV-only",
+"class": "shared",
 "first_common": "CC-MAIN-2019-26",
 "last_common": "CC-MAIN-2019-26",
-"other_outlets": {},
+"other_outlets": {
+"elmundo.es": 1.0
+},
 "share": {
 "CC-MAIN-2016-18": 0.0,
 "CC-MAIN-2016-50": 0.0,
@@ -8822,6 +9052,7 @@
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2019-26",
 "other_outlets": {
+"20minutos.es": 1.0,
 "elperiodico.com": 1.0
 },
 "share": {
@@ -8833,10 +9064,13 @@
 }
 },
 "id:sidebar": {
-"class": "LV-only",
+"class": "shared",
 "first_common": "CC-MAIN-2019-26",
 "last_common": "CC-MAIN-2019-26",
-"other_outlets": {},
+"other_outlets": {
+"20minutos.es": 0.75,
+"lavozdegalicia.es": 0.33
+},
 "share": {
 "CC-MAIN-2016-18": 0.0,
 "CC-MAIN-2016-50": 0.0,
@@ -9080,10 +9314,13 @@
 }
 },
 "ld:@context": {
-"class": "LV-only",
+"class": "shared",
 "first_common": "CC-MAIN-2022-27",
 "last_common": "CC-MAIN-2026-08",
-"other_outlets": {},
+"other_outlets": {
+"eldiario.es": 1.0,
+"elmundo.es": 0.2
+},
 "share": {
 "CC-MAIN-2016-18": 0.0,
 "CC-MAIN-2016-50": 0.0,
@@ -9093,10 +9330,12 @@
 }
 },
 "ld:@id": {
-"class": "LV-only",
+"class": "shared",
 "first_common": "CC-MAIN-2022-27",
 "last_common": "CC-MAIN-2026-08",
-"other_outlets": {},
+"other_outlets": {
+"elmundo.es": 0.2
+},
 "share": {
 "CC-MAIN-2016-18": 0.0,
 "CC-MAIN-2016-50": 0.0,
@@ -9106,10 +9345,13 @@
 }
 },
 "ld:@type": {
-"class": "LV-only",
+"class": "shared",
 "first_common": "CC-MAIN-2022-27",
 "last_common": "CC-MAIN-2026-08",
-"other_outlets": {},
+"other_outlets": {
+"eldiario.es": 1.0,
+"elmundo.es": 0.2
+},
 "share": {
 "CC-MAIN-2016-18": 0.0,
 "CC-MAIN-2016-50": 0.0,
@@ -9119,10 +9361,12 @@
 }
 },
 "ld:alternativeHeadline": {
-"class": "LV-only",
+"class": "shared",
 "first_common": "CC-MAIN-2022-27",
 "last_common": "CC-MAIN-2026-08",
-"other_outlets": {},
+"other_outlets": {
+"eldiario.es": 1.0
+},
 "share": {
 "CC-MAIN-2016-18": 0.0,
 "CC-MAIN-2016-50": 0.0,
@@ -9145,10 +9389,12 @@
 }
 },
 "ld:articleSection": {
-"class": "LV-only",
+"class": "shared",
 "first_common": "CC-MAIN-2022-27",
 "last_common": "CC-MAIN-2026-08",
-"other_outlets": {},
+"other_outlets": {
+"eldiario.es": 1.0
+},
 "share": {
 "CC-MAIN-2016-18": 0.0,
 "CC-MAIN-2016-50": 0.0,
@@ -9171,10 +9417,13 @@
 }
 },
 "ld:author": {
-"class": "LV-only",
+"class": "shared",
 "first_common": "CC-MAIN-2022-27",
 "last_common": "CC-MAIN-2026-08",
-"other_outlets": {},
+"other_outlets": {
+"eldiario.es": 1.0,
+"elmundo.es": 0.2
+},
 "share": {
 "CC-MAIN-2016-18": 0.0,
 "CC-MAIN-2016-50": 0.0,
@@ -9223,10 +9472,13 @@
 }
 },
 "ld:dateModified": {
-"class": "LV-only",
+"class": "shared",
 "first_common": "CC-MAIN-2022-27",
 "last_common": "CC-MAIN-2026-08",
-"other_outlets": {},
+"other_outlets": {
+"eldiario.es": 1.0,
+"elmundo.es": 0.2
+},
 "share": {
 "CC-MAIN-2016-18": 0.0,
 "CC-MAIN-2016-50": 0.0,
@@ -9236,10 +9488,13 @@
 }
 },
 "ld:datePublished": {
-"class": "LV-only",
+"class": "shared",
 "first_common": "CC-MAIN-2022-27",
 "last_common": "CC-MAIN-2026-08",
-"other_outlets": {},
+"other_outlets": {
+"eldiario.es": 1.0,
+"elmundo.es": 0.2
+},
 "share": {
 "CC-MAIN-2016-18": 0.0,
 "CC-MAIN-2016-50": 0.0,
@@ -9249,10 +9504,12 @@
 }
 },
 "ld:description": {
-"class": "LV-only",
+"class": "shared",
 "first_common": "CC-MAIN-2022-27",
 "last_common": "CC-MAIN-2026-08",
-"other_outlets": {},
+"other_outlets": {
+"elmundo.es": 0.2
+},
 "share": {
 "CC-MAIN-2016-18": 0.0,
 "CC-MAIN-2016-50": 0.0,
@@ -9301,10 +9558,13 @@
 }
 },
 "ld:headline": {
-"class": "LV-only",
+"class": "shared",
 "first_common": "CC-MAIN-2022-27",
 "last_common": "CC-MAIN-2026-08",
-"other_outlets": {},
+"other_outlets": {
+"eldiario.es": 1.0,
+"elmundo.es": 0.2
+},
 "share": {
 "CC-MAIN-2016-18": 0.0,
 "CC-MAIN-2016-50": 0.0,
@@ -9314,10 +9574,13 @@
 }
 },
 "ld:height": {
-"class": "LV-only",
+"class": "shared",
 "first_common": "CC-MAIN-2022-27",
 "last_common": "CC-MAIN-2026-08",
-"other_outlets": {},
+"other_outlets": {
+"eldiario.es": 1.0,
+"elmundo.es": 0.2
+},
 "share": {
 "CC-MAIN-2016-18": 0.0,
 "CC-MAIN-2016-50": 0.0,
@@ -9340,10 +9603,13 @@
 }
 },
 "ld:image": {
-"class": "LV-only",
+"class": "shared",
 "first_common": "CC-MAIN-2022-27",
 "last_common": "CC-MAIN-2026-08",
-"other_outlets": {},
+"other_outlets": {
+"eldiario.es": 1.0,
+"elmundo.es": 0.2
+},
 "share": {
 "CC-MAIN-2016-18": 0.0,
 "CC-MAIN-2016-50": 0.0,
@@ -9392,10 +9658,12 @@
 }
 },
 "ld:keywords": {
-"class": "LV-only",
+"class": "shared",
 "first_common": "CC-MAIN-2022-27",
 "last_common": "CC-MAIN-2026-08",
-"other_outlets": {},
+"other_outlets": {
+"eldiario.es": 1.0
+},
 "share": {
 "CC-MAIN-2016-18": 0.0,
 "CC-MAIN-2016-50": 0.0,
@@ -9405,10 +9673,13 @@
 }
 },
 "ld:logo": {
-"class": "LV-only",
+"class": "shared",
 "first_common": "CC-MAIN-2022-27",
 "last_common": "CC-MAIN-2026-08",
-"other_outlets": {},
+"other_outlets": {
+"eldiario.es": 1.0,
+"elmundo.es": 0.2
+},
 "share": {
 "CC-MAIN-2016-18": 0.0,
 "CC-MAIN-2016-50": 0.0,
@@ -9418,10 +9689,13 @@
 }
 },
 "ld:mainEntityOfPage": {
-"class": "LV-only",
+"class": "shared",
 "first_common": "CC-MAIN-2022-27",
 "last_common": "CC-MAIN-2026-08",
-"other_outlets": {},
+"other_outlets": {
+"eldiario.es": 1.0,
+"elmundo.es": 0.2
+},
 "share": {
 "CC-MAIN-2016-18": 0.0,
 "CC-MAIN-2016-50": 0.0,
@@ -9431,10 +9705,13 @@
 }
 },
 "ld:name": {
-"class": "LV-only",
+"class": "shared",
 "first_common": "CC-MAIN-2022-27",
 "last_common": "CC-MAIN-2026-08",
-"other_outlets": {},
+"other_outlets": {
+"eldiario.es": 1.0,
+"elmundo.es": 0.2
+},
 "share": {
 "CC-MAIN-2016-18": 0.0,
 "CC-MAIN-2016-50": 0.0,
@@ -9457,10 +9734,13 @@
 }
 },
 "ld:publisher": {
-"class": "LV-only",
+"class": "shared",
 "first_common": "CC-MAIN-2022-27",
 "last_common": "CC-MAIN-2026-08",
-"other_outlets": {},
+"other_outlets": {
+"eldiario.es": 1.0,
+"elmundo.es": 0.2
+},
 "share": {
 "CC-MAIN-2016-18": 0.0,
 "CC-MAIN-2016-50": 0.0,
@@ -9509,10 +9789,13 @@
 }
 },
 "ld:url": {
-"class": "LV-only",
+"class": "shared",
 "first_common": "CC-MAIN-2022-27",
 "last_common": "CC-MAIN-2026-08",
-"other_outlets": {},
+"other_outlets": {
+"eldiario.es": 1.0,
+"elmundo.es": 0.2
+},
 "share": {
 "CC-MAIN-2016-18": 0.0,
 "CC-MAIN-2016-50": 0.0,
@@ -9535,10 +9818,13 @@
 }
 },
 "ld:width": {
-"class": "LV-only",
+"class": "shared",
 "first_common": "CC-MAIN-2022-27",
 "last_common": "CC-MAIN-2026-08",
-"other_outlets": {},
+"other_outlets": {
+"eldiario.es": 1.0,
+"elmundo.es": 0.2
+},
 "share": {
 "CC-MAIN-2016-18": 0.0,
 "CC-MAIN-2016-50": 0.0,
@@ -9552,7 +9838,8 @@
 "first_common": "CC-MAIN-2019-26",
 "last_common": "CC-MAIN-2026-08",
 "other_outlets": {
-"abc.es": 0.67
+"abc.es": 0.67,
+"elmundo.es": 0.6
 },
 "share": {
 "CC-MAIN-2016-18": 0.0,
@@ -9606,7 +9893,9 @@
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2026-08",
 "other_outlets": {
-"elperiodico.com": 1.0
+"elmundo.es": 0.6,
+"elperiodico.com": 1.0,
+"lavozdegalicia.es": 0.33
 },
 "share": {
 "CC-MAIN-2016-18": 0.84,
@@ -9630,10 +9919,13 @@
 }
 },
 "meta:article:section": {
-"class": "LV-only",
+"class": "shared",
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2026-08",
-"other_outlets": {},
+"other_outlets": {
+"elmundo.es": 0.6,
+"lavozdegalicia.es": 0.33
+},
 "share": {
 "CC-MAIN-2016-18": 0.84,
 "CC-MAIN-2016-50": 1.0,
@@ -9643,10 +9935,12 @@
 }
 },
 "meta:article:tag": {
-"class": "LV-only",
+"class": "shared",
 "first_common": "CC-MAIN-2022-27",
 "last_common": "CC-MAIN-2026-08",
-"other_outlets": {},
+"other_outlets": {
+"lavozdegalicia.es": 0.33
+},
 "share": {
 "CC-MAIN-2016-18": 0.0,
 "CC-MAIN-2016-50": 0.0,
@@ -9738,6 +10032,7 @@
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2026-08",
 "other_outlets": {
+"elmundo.es": 0.6,
 "elperiodico.com": 1.0
 },
 "share": {
@@ -9753,8 +10048,12 @@
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2026-08",
 "other_outlets": {
+"20minutos.es": 1.0,
 "abc.es": 1.0,
-"elperiodico.com": 1.0
+"eldiario.es": 1.0,
+"elmundo.es": 1.0,
+"elperiodico.com": 1.0,
+"lavozdegalicia.es": 1.0
 },
 "share": {
 "CC-MAIN-2016-18": 1.0,
@@ -9834,7 +10133,10 @@
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2026-08",
 "other_outlets": {
-"elperiodico.com": 1.0
+"20minutos.es": 1.0,
+"elmundo.es": 0.6,
+"elperiodico.com": 1.0,
+"lavozdegalicia.es": 0.67
 },
 "share": {
 "CC-MAIN-2016-18": 1.0,
@@ -9845,10 +10147,13 @@
 }
 },
 "meta:fb:pages": {
-"class": "LV-only",
+"class": "shared",
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2026-08",
-"other_outlets": {},
+"other_outlets": {
+"20minutos.es": 1.0,
+"lavozdegalicia.es": 0.33
+},
 "share": {
 "CC-MAIN-2016-18": 1.0,
 "CC-MAIN-2016-50": 1.0,
@@ -9897,10 +10202,13 @@
 }
 },
 "meta:news_keywords": {
-"class": "LV-only",
+"class": "shared",
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2026-08",
-"other_outlets": {},
+"other_outlets": {
+"20minutos.es": 0.25,
+"elmundo.es": 0.2
+},
 "share": {
 "CC-MAIN-2016-18": 0.52,
 "CC-MAIN-2016-50": 1.0,
@@ -9927,8 +10235,12 @@
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2026-08",
 "other_outlets": {
+"20minutos.es": 1.0,
 "abc.es": 1.0,
-"elperiodico.com": 1.0
+"eldiario.es": 1.0,
+"elmundo.es": 0.6,
+"elperiodico.com": 1.0,
+"lavozdegalicia.es": 0.33
 },
 "share": {
 "CC-MAIN-2016-18": 1.0,
@@ -9943,8 +10255,12 @@
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2026-08",
 "other_outlets": {
+"20minutos.es": 0.25,
 "abc.es": 1.0,
-"elperiodico.com": 1.0
+"eldiario.es": 1.0,
+"elmundo.es": 0.4,
+"elperiodico.com": 1.0,
+"lavozdegalicia.es": 0.67
 },
 "share": {
 "CC-MAIN-2016-18": 0.88,
@@ -9985,8 +10301,12 @@
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2026-08",
 "other_outlets": {
+"20minutos.es": 1.0,
 "abc.es": 1.0,
-"elperiodico.com": 1.0
+"eldiario.es": 1.0,
+"elmundo.es": 0.6,
+"elperiodico.com": 1.0,
+"lavozdegalicia.es": 0.33
 },
 "share": {
 "CC-MAIN-2016-18": 1.0,
@@ -10001,8 +10321,12 @@
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2026-08",
 "other_outlets": {
+"20minutos.es": 1.0,
 "abc.es": 1.0,
-"elperiodico.com": 1.0
+"eldiario.es": 1.0,
+"elmundo.es": 0.6,
+"elperiodico.com": 1.0,
+"lavozdegalicia.es": 0.33
 },
 "share": {
 "CC-MAIN-2016-18": 1.0,
@@ -10017,8 +10341,12 @@
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2026-08",
 "other_outlets": {
+"20minutos.es": 0.25,
 "abc.es": 1.0,
-"elperiodico.com": 1.0
+"eldiario.es": 1.0,
+"elmundo.es": 0.6,
+"elperiodico.com": 1.0,
+"lavozdegalicia.es": 0.33
 },
 "share": {
 "CC-MAIN-2016-18": 1.0,
@@ -10033,8 +10361,12 @@
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2026-08",
 "other_outlets": {
+"20minutos.es": 0.25,
 "abc.es": 1.0,
-"elperiodico.com": 1.0
+"eldiario.es": 1.0,
+"elmundo.es": 0.6,
+"elperiodico.com": 1.0,
+"lavozdegalicia.es": 0.33
 },
 "share": {
 "CC-MAIN-2016-18": 1.0,
@@ -10049,7 +10381,10 @@
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2026-08",
 "other_outlets": {
-"elperiodico.com": 1.0
+"20minutos.es": 1.0,
+"elmundo.es": 1.0,
+"elperiodico.com": 1.0,
+"lavozdegalicia.es": 0.33
 },
 "share": {
 "CC-MAIN-2016-18": 1.0,
@@ -10077,8 +10412,11 @@
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2026-08",
 "other_outlets": {
+"20minutos.es": 1.0,
 "abc.es": 1.0,
-"elperiodico.com": 1.0
+"elmundo.es": 1.0,
+"elperiodico.com": 1.0,
+"lavozdegalicia.es": 1.0
 },
 "share": {
 "CC-MAIN-2016-18": 1.0,
@@ -10094,7 +10432,8 @@
 "last_common": "CC-MAIN-2026-08",
 "other_outlets": {
 "abc.es": 1.0,
-"elperiodico.com": 1.0
+"elperiodico.com": 1.0,
+"lavozdegalicia.es": 0.67
 },
 "share": {
 "CC-MAIN-2016-18": 0.84,
@@ -10122,8 +10461,12 @@
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2026-08",
 "other_outlets": {
+"20minutos.es": 0.25,
 "abc.es": 0.67,
-"elperiodico.com": 1.0
+"eldiario.es": 1.0,
+"elmundo.es": 0.6,
+"elperiodico.com": 1.0,
+"lavozdegalicia.es": 0.33
 },
 "share": {
 "CC-MAIN-2016-18": 1.0,
@@ -10138,8 +10481,12 @@
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2026-08",
 "other_outlets": {
+"20minutos.es": 0.25,
 "abc.es": 0.67,
-"elperiodico.com": 1.0
+"eldiario.es": 1.0,
+"elmundo.es": 0.6,
+"elperiodico.com": 1.0,
+"lavozdegalicia.es": 0.33
 },
 "share": {
 "CC-MAIN-2016-18": 0.84,
@@ -10154,8 +10501,12 @@
 "first_common": "CC-MAIN-2019-26",
 "last_common": "CC-MAIN-2026-08",
 "other_outlets": {
+"20minutos.es": 0.25,
 "abc.es": 0.67,
-"elperiodico.com": 1.0
+"eldiario.es": 1.0,
+"elmundo.es": 0.4,
+"elperiodico.com": 1.0,
+"lavozdegalicia.es": 0.33
 },
 "share": {
 "CC-MAIN-2016-18": 0.0,
@@ -10170,8 +10521,12 @@
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2026-08",
 "other_outlets": {
+"20minutos.es": 0.25,
 "abc.es": 0.67,
-"elperiodico.com": 1.0
+"eldiario.es": 1.0,
+"elmundo.es": 0.6,
+"elperiodico.com": 1.0,
+"lavozdegalicia.es": 0.33
 },
 "share": {
 "CC-MAIN-2016-18": 1.0,
@@ -10186,8 +10541,12 @@
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2026-08",
 "other_outlets": {
+"20minutos.es": 0.25,
 "abc.es": 0.67,
-"elperiodico.com": 1.0
+"eldiario.es": 1.0,
+"elmundo.es": 0.6,
+"elperiodico.com": 1.0,
+"lavozdegalicia.es": 0.33
 },
 "share": {
 "CC-MAIN-2016-18": 1.0,
@@ -10224,10 +10583,13 @@
 }
 },
 "meta:viewport": {
-"class": "LV-only",
+"class": "shared",
 "first_common": "CC-MAIN-2016-18",
 "last_common": "CC-MAIN-2026-08",
-"other_outlets": {},
+"other_outlets": {
+"elmundo.es": 0.2,
+"lavozdegalicia.es": 0.67
+},
 "share": {
 "CC-MAIN-2016-18": 1.0,
 "CC-MAIN-2016-50": 1.0,

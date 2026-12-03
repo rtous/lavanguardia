@@ -1,0 +1,2370 @@
+{
+"items": {
+"class:ads-wall-container": {
+"eras": [
+"2022"
+],
+"string": "ads-wall-container"
+},
+"class:ads-wall-container-left": {
+"eras": [
+"2022"
+],
+"string": "ads-wall-container-left"
+},
+"class:ads-wall-container-right": {
+"eras": [
+"2022"
+],
+"string": "ads-wall-container-right"
+},
+"class:ads-wall-left": {
+"eras": [
+"2022"
+],
+"string": "ads-wall-left"
+},
+"class:ads-wall-right": {
+"eras": [
+"2022"
+],
+"string": "ads-wall-right"
+},
+"class:ads-wall-uinvert-container": {
+"eras": [
+"2022"
+],
+"string": "ads-wall-uinvert-container"
+},
+"class:article-default": {
+"eras": [
+"2022"
+],
+"string": "article-default"
+},
+"class:article-info": {
+"eras": [
+"2022"
+],
+"string": "article-info"
+},
+"class:article-media-main": {
+"eras": [
+"2022"
+],
+"string": "article-media-main"
+},
+"class:article-modules": {
+"eras": [
+"2022"
+],
+"string": "article-modules"
+},
+"class:article-page": {
+"eras": [
+"2022"
+],
+"string": "article-page"
+},
+"class:article-sidebar": {
+"eras": [
+"2022"
+],
+"string": "article-sidebar"
+},
+"class:article-top": {
+"eras": [
+"2022"
+],
+"string": "article-top"
+},
+"class:article-top-header": {
+"eras": [
+"2022"
+],
+"string": "article-top-header"
+},
+"class:article-top-titles": {
+"eras": [
+"2022"
+],
+"string": "article-top-titles"
+},
+"class:author-date-content": {
+"eras": [
+"2022"
+],
+"string": "author-date-content"
+},
+"class:author-date-time": {
+"eras": [
+"2022"
+],
+"string": "author-date-time"
+},
+"class:author-name": {
+"eras": [
+"2022"
+],
+"string": "author-name"
+},
+"class:authors-signature-container": {
+"eras": [
+"post2026"
+],
+"string": "authors-signature-container"
+},
+"class:billboard-adv": {
+"eras": [
+"2016"
+],
+"string": "billboard-adv"
+},
+"class:billboard-container": {
+"eras": [
+"2022"
+],
+"string": "billboard-container"
+},
+"class:block-element": {
+"eras": [
+"2019"
+],
+"string": "block-element"
+},
+"class:board-article-outbrain": {
+"eras": [
+"2022"
+],
+"string": "board-article-outbrain"
+},
+"class:board-article-sidebar": {
+"eras": [
+"2022"
+],
+"string": "board-article-sidebar"
+},
+"class:board-title": {
+"eras": [
+"2022"
+],
+"string": "board-title"
+},
+"class:board-title-container": {
+"eras": [
+"2022"
+],
+"string": "board-title-container"
+},
+"class:board-title-left": {
+"eras": [
+"2022"
+],
+"string": "board-title-left"
+},
+"class:bottom-ad-module": {
+"eras": [
+"2022"
+],
+"string": "bottom-ad-module"
+},
+"class:btn-advanced-search": {
+"eras": [
+"2022"
+],
+"string": "btn-advanced-search"
+},
+"class:btn-envelope": {
+"eras": [
+"2016"
+],
+"string": "btn-envelope"
+},
+"class:btn-facebook": {
+"eras": [
+"2016",
+"2019"
+],
+"string": "btn-facebook"
+},
+"class:btn-secondary": {
+"eras": [
+"2022"
+],
+"string": "btn-secondary"
+},
+"class:btn-sections": {
+"eras": [
+"2016"
+],
+"string": "btn-sections"
+},
+"class:btn-social": {
+"eras": [
+"2019"
+],
+"string": "btn-social"
+},
+"class:btn-subscription": {
+"eras": [
+"2022"
+],
+"string": "btn-subscription"
+},
+"class:btn-twitter": {
+"eras": [
+"2016",
+"2019"
+],
+"string": "btn-twitter"
+},
+"class:btn-whatsapp": {
+"eras": [
+"2016",
+"2019"
+],
+"string": "btn-whatsapp"
+},
+"class:caption-author": {
+"eras": [
+"2022"
+],
+"string": "caption-author"
+},
+"class:caption-title": {
+"eras": [
+"2022"
+],
+"string": "caption-title"
+},
+"class:comments-inner-modal": {
+"eras": [
+"2022"
+],
+"string": "comments-inner-modal"
+},
+"class:comments-modal": {
+"eras": [
+"2022"
+],
+"string": "comments-modal"
+},
+"class:common-story": {
+"eras": [
+"2016"
+],
+"string": "common-story"
+},
+"class:composite-image": {
+"eras": [
+"2022"
+],
+"string": "composite-image"
+},
+"class:container-adv": {
+"eras": [
+"2019"
+],
+"string": "container-adv"
+},
+"class:container-center": {
+"eras": [
+"2019"
+],
+"string": "container-center"
+},
+"class:container-live": {
+"eras": [
+"2022"
+],
+"string": "container-live"
+},
+"class:container-newtiquer": {
+"eras": [
+"2019"
+],
+"string": "container-newtiquer"
+},
+"class:container-sub-header-text-link": {
+"eras": [
+"2022"
+],
+"string": "container-sub-header-text-link"
+},
+"class:content-ad": {
+"eras": [
+"2022"
+],
+"string": "content-ad"
+},
+"class:content-ad-module": {
+"eras": [
+"2022"
+],
+"string": "content-ad-module"
+},
+"class:content-html": {
+"eras": [
+"2022"
+],
+"string": "content-html"
+},
+"class:content-module": {
+"eras": [
+"2022"
+],
+"string": "content-module"
+},
+"class:content-structure": {
+"eras": [
+"2019"
+],
+"string": "content-structure"
+},
+"class:contentNews-listing": {
+"eras": [
+"2022"
+],
+"string": "contentNews-listing"
+},
+"class:epigraph-container": {
+"eras": [
+"2022"
+],
+"string": "epigraph-container"
+},
+"class:figure-caption": {
+"eras": [
+"2022"
+],
+"string": "figure-caption"
+},
+"class:footer-container": {
+"eras": [
+"2016"
+],
+"string": "footer-container"
+},
+"class:footer-copyright": {
+"eras": [
+"2016",
+"2019",
+"2022"
+],
+"string": "footer-copyright"
+},
+"class:footer-copyright-module": {
+"eras": [
+"2022"
+],
+"string": "footer-copyright-module"
+},
+"class:footer-copyright-text": {
+"eras": [
+"2022"
+],
+"string": "footer-copyright-text"
+},
+"class:footer-item": {
+"eras": [
+"2016",
+"2019"
+],
+"string": "footer-item"
+},
+"class:footer-item-link": {
+"eras": [
+"2016",
+"2019"
+],
+"string": "footer-item-link"
+},
+"class:footer-list": {
+"eras": [
+"2016",
+"2019"
+],
+"string": "footer-list"
+},
+"class:footer-logo": {
+"eras": [
+"2016",
+"2019"
+],
+"string": "footer-logo"
+},
+"class:footer-logo-container": {
+"eras": [
+"2022"
+],
+"string": "footer-logo-container"
+},
+"class:footer-logo-figure": {
+"eras": [
+"2019"
+],
+"string": "footer-logo-figure"
+},
+"class:footer-logo-image": {
+"eras": [
+"2016",
+"2019"
+],
+"string": "footer-logo-image"
+},
+"class:footer-logo-img": {
+"eras": [
+"2016"
+],
+"string": "footer-logo-img"
+},
+"class:footer-logo-link": {
+"eras": [
+"2016",
+"2019"
+],
+"string": "footer-logo-link"
+},
+"class:footer-main-menu": {
+"eras": [
+"2022"
+],
+"string": "footer-main-menu"
+},
+"class:footer-menu": {
+"eras": [
+"2022"
+],
+"string": "footer-menu"
+},
+"class:footer-structure": {
+"eras": [
+"2019"
+],
+"string": "footer-structure"
+},
+"class:form-container": {
+"eras": [
+"2022"
+],
+"string": "form-container"
+},
+"class:gigya-totalShares": {
+"eras": [
+"2016"
+],
+"string": "gigya-totalShares"
+},
+"class:glyphicon-search": {
+"eras": [
+"2016"
+],
+"string": "glyphicon-search"
+},
+"class:glyphicon-tag": {
+"eras": [
+"2016"
+],
+"string": "glyphicon-tag"
+},
+"class:glyphicon-user": {
+"eras": [
+"2016"
+],
+"string": "glyphicon-user"
+},
+"class:hamburger-content": {
+"eras": [
+"2022"
+],
+"string": "hamburger-content"
+},
+"class:hamburger-menu": {
+"eras": [
+"2022"
+],
+"string": "hamburger-menu"
+},
+"class:hamburger-menu-container": {
+"eras": [
+"2022"
+],
+"string": "hamburger-menu-container"
+},
+"class:head-comments": {
+"eras": [
+"2016",
+"2019"
+],
+"string": "head-comments"
+},
+"class:header-breadcrumb": {
+"eras": [
+"2016"
+],
+"string": "header-breadcrumb"
+},
+"class:header-breadcrumb-item": {
+"eras": [
+"2016"
+],
+"string": "header-breadcrumb-item"
+},
+"class:header-breadcrumb-link": {
+"eras": [
+"2016"
+],
+"string": "header-breadcrumb-link"
+},
+"class:header-breadcrumb-list": {
+"eras": [
+"2016"
+],
+"string": "header-breadcrumb-list"
+},
+"class:header-btn-login": {
+"eras": [
+"2016",
+"2019"
+],
+"string": "header-btn-login"
+},
+"class:header-btn-subscribe": {
+"eras": [
+"2016"
+],
+"string": "header-btn-subscribe"
+},
+"class:header-buttons": {
+"eras": [
+"2022"
+],
+"string": "header-buttons"
+},
+"class:header-channel": {
+"eras": [
+"2019"
+],
+"string": "header-channel"
+},
+"class:header-especial": {
+"eras": [
+"2019"
+],
+"string": "header-especial"
+},
+"class:header-fixed-buttons": {
+"eras": [
+"2016"
+],
+"string": "header-fixed-buttons"
+},
+"class:header-fixed-cart-icon": {
+"eras": [
+"2016"
+],
+"string": "header-fixed-cart-icon"
+},
+"class:header-fixed-search-icon": {
+"eras": [
+"2016"
+],
+"string": "header-fixed-search-icon"
+},
+"class:header-fixed-tools": {
+"eras": [
+"2016"
+],
+"string": "header-fixed-tools"
+},
+"class:header-fixed-user-icon": {
+"eras": [
+"2016"
+],
+"string": "header-fixed-user-icon"
+},
+"class:header-login": {
+"eras": [
+"2019"
+],
+"string": "header-login"
+},
+"class:header-login-txt": {
+"eras": [
+"2019"
+],
+"string": "header-login-txt"
+},
+"class:header-logo": {
+"eras": [
+"2016",
+"2019"
+],
+"string": "header-logo"
+},
+"class:header-logo-channel": {
+"eras": [
+"2019"
+],
+"string": "header-logo-channel"
+},
+"class:header-logo-image": {
+"eras": [
+"2016",
+"2019"
+],
+"string": "header-logo-image"
+},
+"class:header-logo-link": {
+"eras": [
+"2016",
+"2019"
+],
+"string": "header-logo-link"
+},
+"class:header-logo-link-channel": {
+"eras": [
+"2019"
+],
+"string": "header-logo-link-channel"
+},
+"class:header-logo-name": {
+"eras": [
+"2016",
+"2019"
+],
+"string": "header-logo-name"
+},
+"class:header-logo-sponsor": {
+"eras": [
+"2019"
+],
+"string": "header-logo-sponsor"
+},
+"class:header-logo-url-text": {
+"eras": [
+"2019"
+],
+"string": "header-logo-url-text"
+},
+"class:header-logo-wrapper": {
+"eras": [
+"2016"
+],
+"string": "header-logo-wrapper"
+},
+"class:header-menu": {
+"eras": [
+"2016",
+"2022"
+],
+"string": "header-menu"
+},
+"class:header-menu-canales": {
+"eras": [
+"2016"
+],
+"string": "header-menu-canales"
+},
+"class:header-menu-collapse-link": {
+"eras": [
+"2016"
+],
+"string": "header-menu-collapse-link"
+},
+"class:header-menu-collapse-list": {
+"eras": [
+"2016"
+],
+"string": "header-menu-collapse-list"
+},
+"class:header-menu-collapse-title": {
+"eras": [
+"2016"
+],
+"string": "header-menu-collapse-title"
+},
+"class:header-menu-container": {
+"eras": [
+"2022"
+],
+"string": "header-menu-container"
+},
+"class:header-menu-ediciones": {
+"eras": [
+"2016"
+],
+"string": "header-menu-ediciones"
+},
+"class:header-menu-item": {
+"eras": [
+"2016"
+],
+"string": "header-menu-item"
+},
+"class:header-menu-link": {
+"eras": [
+"2016"
+],
+"string": "header-menu-link"
+},
+"class:header-menu-list": {
+"eras": [
+"2016",
+"2019"
+],
+"string": "header-menu-list"
+},
+"class:header-menu-servicios": {
+"eras": [
+"2016"
+],
+"string": "header-menu-servicios"
+},
+"class:header-menu-suplementos": {
+"eras": [
+"2016"
+],
+"string": "header-menu-suplementos"
+},
+"class:header-pre-nav": {
+"eras": [
+"2016",
+"2019"
+],
+"string": "header-pre-nav"
+},
+"class:header-pre-nav-wrapper": {
+"eras": [
+"2016"
+],
+"string": "header-pre-nav-wrapper"
+},
+"class:header-search-bar": {
+"eras": [
+"2022"
+],
+"string": "header-search-bar"
+},
+"class:header-search-form": {
+"eras": [
+"2022"
+],
+"string": "header-search-form"
+},
+"class:header-search-icon": {
+"eras": [
+"2016"
+],
+"string": "header-search-icon"
+},
+"class:header-search-input": {
+"eras": [
+"2016"
+],
+"string": "header-search-input"
+},
+"class:header-search-input-bg": {
+"eras": [
+"2016"
+],
+"string": "header-search-input-bg"
+},
+"class:header-section-item": {
+"eras": [
+"2016"
+],
+"string": "header-section-item"
+},
+"class:header-section-link": {
+"eras": [
+"2016"
+],
+"string": "header-section-link"
+},
+"class:header-section-title-wrapper": {
+"eras": [
+"2016"
+],
+"string": "header-section-title-wrapper"
+},
+"class:header-shopping": {
+"eras": [
+"2016"
+],
+"string": "header-shopping"
+},
+"class:header-shopping-icon": {
+"eras": [
+"2016"
+],
+"string": "header-shopping-icon"
+},
+"class:header-shopping-link": {
+"eras": [
+"2016"
+],
+"string": "header-shopping-link"
+},
+"class:header-structure": {
+"eras": [
+"2019"
+],
+"string": "header-structure"
+},
+"class:header-tags": {
+"eras": [
+"2016",
+"2019"
+],
+"string": "header-tags"
+},
+"class:header-tags-icon": {
+"eras": [
+"2016"
+],
+"string": "header-tags-icon"
+},
+"class:header-tags-item": {
+"eras": [
+"2016",
+"2019"
+],
+"string": "header-tags-item"
+},
+"class:header-tags-link": {
+"eras": [
+"2016",
+"2019"
+],
+"string": "header-tags-link"
+},
+"class:header-tags-list": {
+"eras": [
+"2016",
+"2019"
+],
+"string": "header-tags-list"
+},
+"class:header-user": {
+"eras": [
+"2016"
+],
+"string": "header-user"
+},
+"class:header-user-icon": {
+"eras": [
+"2016",
+"2019"
+],
+"string": "header-user-icon"
+},
+"class:hidden-text": {
+"eras": [
+"2022"
+],
+"string": "hidden-text"
+},
+"class:home-header-search-bar": {
+"eras": [
+"2022"
+],
+"string": "home-header-search-bar"
+},
+"class:icon-home-label": {
+"eras": [
+"2016"
+],
+"string": "icon-home-label"
+},
+"class:icon-home-link": {
+"eras": [
+"2016",
+"2019"
+],
+"string": "icon-home-link"
+},
+"class:icon-home-menu": {
+"eras": [
+"2019",
+"2022"
+],
+"string": "icon-home-menu"
+},
+"class:image-container": {
+"eras": [
+"2022"
+],
+"string": "image-container"
+},
+"class:img-responsive": {
+"eras": [
+"2016",
+"2019"
+],
+"string": "img-responsive"
+},
+"class:infinite-loading": {
+"eras": [
+"2022"
+],
+"string": "infinite-loading"
+},
+"class:infinite-scroll-load-new": {
+"eras": [
+"2022"
+],
+"string": "infinite-scroll-load-new"
+},
+"class:infinite-scroll-preload": {
+"eras": [
+"2022"
+],
+"string": "infinite-scroll-preload"
+},
+"class:irr-container": {
+"eras": [
+"2022"
+],
+"string": "irr-container"
+},
+"class:latest-listing": {
+"eras": [
+"2022"
+],
+"string": "latest-listing"
+},
+"class:latest-news": {
+"eras": [
+"2019"
+],
+"string": "latest-news"
+},
+"class:latest-news__article": {
+"eras": [
+"2019"
+],
+"string": "latest-news__article"
+},
+"class:latest-news__title": {
+"eras": [
+"2019"
+],
+"string": "latest-news__title"
+},
+"class:line-separator": {
+"eras": [
+"2019"
+],
+"string": "line-separator"
+},
+"class:link-rules": {
+"eras": [
+"2016",
+"2019"
+],
+"string": "link-rules"
+},
+"class:listing-article-sidebar": {
+"eras": [
+"2022"
+],
+"string": "listing-article-sidebar"
+},
+"class:live-boards-container": {
+"eras": [
+"2022"
+],
+"string": "live-boards-container"
+},
+"class:live-swiper-container": {
+"eras": [
+"2022"
+],
+"string": "live-swiper-container"
+},
+"class:main-article-container": {
+"eras": [
+"2022"
+],
+"string": "main-article-container"
+},
+"class:main-container": {
+"eras": [
+"2022"
+],
+"string": "main-container"
+},
+"class:main-header": {
+"eras": [
+"2022"
+],
+"string": "main-header"
+},
+"class:main-header-content": {
+"eras": [
+"2022"
+],
+"string": "main-header-content"
+},
+"class:main__structure": {
+"eras": [
+"2019"
+],
+"string": "main__structure"
+},
+"class:margin-b19": {
+"eras": [
+"2016",
+"2019"
+],
+"string": "margin-b19"
+},
+"class:margin-b20": {
+"eras": [
+"2019"
+],
+"string": "margin-b20"
+},
+"class:md-comments": {
+"eras": [
+"2022"
+],
+"string": "md-comments"
+},
+"class:mega-container": {
+"eras": [
+"2022"
+],
+"string": "mega-container"
+},
+"class:megabanner-top-adv": {
+"eras": [
+"2016",
+"2019"
+],
+"string": "megabanner-top-adv"
+},
+"class:megasticky-container-bottom": {
+"eras": [
+"2019"
+],
+"string": "megasticky-container-bottom"
+},
+"class:menu-item-link": {
+"eras": [
+"2022"
+],
+"string": "menu-item-link"
+},
+"class:menu-item-title": {
+"eras": [
+"2022"
+],
+"string": "menu-item-title"
+},
+"class:menu-item-title-wrapper": {
+"eras": [
+"2022"
+],
+"string": "menu-item-title-wrapper"
+},
+"class:module-box-ads": {
+"eras": [
+"2022"
+],
+"string": "module-box-ads"
+},
+"class:module-hamburger-col": {
+"eras": [
+"2022"
+],
+"string": "module-hamburger-col"
+},
+"class:myaccount-username": {
+"eras": [
+"2016",
+"2019"
+],
+"string": "myaccount-username"
+},
+"class:newtiquer-blue": {
+"eras": [
+"2019"
+],
+"string": "newtiquer-blue"
+},
+"class:newtiquer__label": {
+"eras": [
+"2019"
+],
+"string": "newtiquer__label"
+},
+"class:newtiquer__title": {
+"eras": [
+"2019"
+],
+"string": "newtiquer__title"
+},
+"class:no-transition": {
+"eras": [
+"2016"
+],
+"string": "no-transition"
+},
+"class:nopadding-xs": {
+"eras": [
+"2019"
+],
+"string": "nopadding-xs"
+},
+"class:noscript-control": {
+"eras": [
+"post2026"
+],
+"string": "noscript-control"
+},
+"class:noscript-control__card": {
+"eras": [
+"post2026"
+],
+"string": "noscript-control__card"
+},
+"class:noscript-control__element": {
+"eras": [
+"post2026"
+],
+"string": "noscript-control__element"
+},
+"class:noscript-control__wrapper": {
+"eras": [
+"post2026"
+],
+"string": "noscript-control__wrapper"
+},
+"class:publi-box__close-btn": {
+"eras": [
+"2019",
+"2022"
+],
+"string": "publi-box__close-btn"
+},
+"class:publi-structure": {
+"eras": [
+"2019"
+],
+"string": "publi-structure"
+},
+"class:result-news": {
+"eras": [
+"2022"
+],
+"string": "result-news"
+},
+"class:roba-container": {
+"eras": [
+"2022"
+],
+"string": "roba-container"
+},
+"class:search-input": {
+"eras": [
+"2022"
+],
+"string": "search-input"
+},
+"class:section-block-header-lite": {
+"eras": [
+"2016"
+],
+"string": "section-block-header-lite"
+},
+"class:section-block-header-lite-title": {
+"eras": [
+"2016"
+],
+"string": "section-block-header-lite-title"
+},
+"class:section-list": {
+"eras": [
+"2022"
+],
+"string": "section-list"
+},
+"class:section-md": {
+"eras": [
+"2016",
+"2019"
+],
+"string": "section-md"
+},
+"class:section-md-content": {
+"eras": [
+"2016",
+"2019"
+],
+"string": "section-md-content"
+},
+"class:section-md-head": {
+"eras": [
+"2016",
+"2019"
+],
+"string": "section-md-head"
+},
+"class:section-md-head-link": {
+"eras": [
+"2016",
+"2019"
+],
+"string": "section-md-head-link"
+},
+"class:section-md-header": {
+"eras": [
+"2016",
+"2019"
+],
+"string": "section-md-header"
+},
+"class:section-md-header-title": {
+"eras": [
+"2016"
+],
+"string": "section-md-header-title"
+},
+"class:section-md-header-title-link": {
+"eras": [
+"2016",
+"2019"
+],
+"string": "section-md-header-title-link"
+},
+"class:section-md-story": {
+"eras": [
+"2016",
+"2019"
+],
+"string": "section-md-story"
+},
+"class:share-icon": {
+"eras": [
+"2022"
+],
+"string": "share-icon"
+},
+"class:share-icon-whatsapp": {
+"eras": [
+"2022"
+],
+"string": "share-icon-whatsapp"
+},
+"class:sidebar-background": {
+"eras": [
+"2019",
+"2022"
+],
+"string": "sidebar-background"
+},
+"class:sidebar-channel-section": {
+"eras": [
+"2019"
+],
+"string": "sidebar-channel-section"
+},
+"class:sidebar-close": {
+"eras": [
+"2019"
+],
+"string": "sidebar-close"
+},
+"class:sidebar-container": {
+"eras": [
+"2019"
+],
+"string": "sidebar-container"
+},
+"class:sidebar-dynamic": {
+"eras": [
+"2022"
+],
+"string": "sidebar-dynamic"
+},
+"class:sky1-container": {
+"eras": [
+"2022"
+],
+"string": "sky1-container"
+},
+"class:sky2-container": {
+"eras": [
+"2022"
+],
+"string": "sky2-container"
+},
+"class:skyl-inpage": {
+"eras": [
+"2016",
+"2019",
+"2022"
+],
+"string": "skyl-inpage"
+},
+"class:skyl-inpage-container": {
+"eras": [
+"2022"
+],
+"string": "skyl-inpage-container"
+},
+"class:skyr-inpage": {
+"eras": [
+"2016",
+"2019",
+"2022"
+],
+"string": "skyr-inpage"
+},
+"class:skyr-inpage-container": {
+"eras": [
+"2022"
+],
+"string": "skyr-inpage-container"
+},
+"class:skyscraper-inpage-md": {
+"eras": [
+"2019"
+],
+"string": "skyscraper-inpage-md"
+},
+"class:social-bottom": {
+"eras": [
+"2016"
+],
+"string": "social-bottom"
+},
+"class:social-btns-more": {
+"eras": [
+"2016"
+],
+"string": "social-btns-more"
+},
+"class:social-btns-more-collapse": {
+"eras": [
+"2016"
+],
+"string": "social-btns-more-collapse"
+},
+"class:social-btns-more-collapse-footer": {
+"eras": [
+"2016"
+],
+"string": "social-btns-more-collapse-footer"
+},
+"class:social-btns-more-envelope": {
+"eras": [
+"2016"
+],
+"string": "social-btns-more-envelope"
+},
+"class:social-btns-more-footer": {
+"eras": [
+"2016"
+],
+"string": "social-btns-more-footer"
+},
+"class:social-btns-more-googleplus": {
+"eras": [
+"2016"
+],
+"string": "social-btns-more-googleplus"
+},
+"class:social-btns-more-item": {
+"eras": [
+"2016"
+],
+"string": "social-btns-more-item"
+},
+"class:social-btns-more-linkedin": {
+"eras": [
+"2016"
+],
+"string": "social-btns-more-linkedin"
+},
+"class:social-btns-more-list": {
+"eras": [
+"2016"
+],
+"string": "social-btns-more-list"
+},
+"class:social-btns-more-wrapper": {
+"eras": [
+"2016"
+],
+"string": "social-btns-more-wrapper"
+},
+"class:social-left": {
+"eras": [
+"2022"
+],
+"string": "social-left"
+},
+"class:social-right": {
+"eras": [
+"2022"
+],
+"string": "social-right"
+},
+"class:social-share": {
+"eras": [
+"2022"
+],
+"string": "social-share"
+},
+"class:social-top": {
+"eras": [
+"2016"
+],
+"string": "social-top"
+},
+"class:spotim-info": {
+"eras": [
+"2022"
+],
+"string": "spotim-info"
+},
+"class:spotim-open": {
+"eras": [
+"2022"
+],
+"string": "spotim-open"
+},
+"class:sticky-box": {
+"eras": [
+"2022"
+],
+"string": "sticky-box"
+},
+"class:sticky-container": {
+"eras": [
+"2016",
+"2019"
+],
+"string": "sticky-container"
+},
+"class:sticky-latest-news": {
+"eras": [
+"2019"
+],
+"string": "sticky-latest-news"
+},
+"class:sticky-no-jump": {
+"eras": [
+"2022"
+],
+"string": "sticky-no-jump"
+},
+"class:story-bottom": {
+"eras": [
+"2016",
+"2019"
+],
+"string": "story-bottom"
+},
+"class:story-figure": {
+"eras": [
+"2016",
+"2019"
+],
+"string": "story-figure"
+},
+"class:story-figure-hola": {
+"eras": [
+"2019"
+],
+"string": "story-figure-hola"
+},
+"class:story-header": {
+"eras": [
+"2016",
+"2019"
+],
+"string": "story-header"
+},
+"class:story-header-title": {
+"eras": [
+"2016",
+"2019"
+],
+"string": "story-header-title"
+},
+"class:story-header-title-link": {
+"eras": [
+"2016",
+"2019"
+],
+"string": "story-header-title-link"
+},
+"class:story-hola": {
+"eras": [
+"2019"
+],
+"string": "story-hola"
+},
+"class:story-image": {
+"eras": [
+"2016",
+"2019"
+],
+"string": "story-image"
+},
+"class:story-leaf": {
+"eras": [
+"2016",
+"2019"
+],
+"string": "story-leaf"
+},
+"class:story-leaf-aside-social": {
+"eras": [
+"2016"
+],
+"string": "story-leaf-aside-social"
+},
+"class:story-leaf-author": {
+"eras": [
+"2016",
+"2019"
+],
+"string": "story-leaf-author"
+},
+"class:story-leaf-author-link": {
+"eras": [
+"2016",
+"2019"
+],
+"string": "story-leaf-author-link"
+},
+"class:story-leaf-block-comments": {
+"eras": [
+"2016",
+"2019"
+],
+"string": "story-leaf-block-comments"
+},
+"class:story-leaf-body": {
+"eras": [
+"2016"
+],
+"string": "story-leaf-body"
+},
+"class:story-leaf-comment-count": {
+"eras": [
+"2016",
+"2019"
+],
+"string": "story-leaf-comment-count"
+},
+"class:story-leaf-comments-content": {
+"eras": [
+"2016",
+"2019"
+],
+"string": "story-leaf-comments-content"
+},
+"class:story-leaf-datetime": {
+"eras": [
+"2016",
+"2019"
+],
+"string": "story-leaf-datetime"
+},
+"class:story-leaf-datetime_block": {
+"eras": [
+"2019"
+],
+"string": "story-leaf-datetime_block"
+},
+"class:story-leaf-datetimepub": {
+"eras": [
+"2019"
+],
+"string": "story-leaf-datetimepub"
+},
+"class:story-leaf-epigraph": {
+"eras": [
+"2019"
+],
+"string": "story-leaf-epigraph"
+},
+"class:story-leaf-figcaption": {
+"eras": [
+"2019"
+],
+"string": "story-leaf-figcaption"
+},
+"class:story-leaf-figure": {
+"eras": [
+"2019"
+],
+"string": "story-leaf-figure"
+},
+"class:story-leaf-header": {
+"eras": [
+"2016",
+"2019"
+],
+"string": "story-leaf-header"
+},
+"class:story-leaf-infobox": {
+"eras": [
+"2019"
+],
+"string": "story-leaf-infobox"
+},
+"class:story-leaf-one-subtitle": {
+"eras": [
+"2016"
+],
+"string": "story-leaf-one-subtitle"
+},
+"class:story-leaf-recommended": {
+"eras": [
+"2016"
+],
+"string": "story-leaf-recommended"
+},
+"class:story-leaf-recommended-stories": {
+"eras": [
+"2016",
+"2019"
+],
+"string": "story-leaf-recommended-stories"
+},
+"class:story-leaf-share-count": {
+"eras": [
+"2016"
+],
+"string": "story-leaf-share-count"
+},
+"class:story-leaf-social-btns": {
+"eras": [
+"2016",
+"2019"
+],
+"string": "story-leaf-social-btns"
+},
+"class:story-leaf-social-comments": {
+"eras": [
+"2016",
+"2019"
+],
+"string": "story-leaf-social-comments"
+},
+"class:story-leaf-subtitle-item": {
+"eras": [
+"2019"
+],
+"string": "story-leaf-subtitle-item"
+},
+"class:story-leaf-subtitles": {
+"eras": [
+"2016"
+],
+"string": "story-leaf-subtitles"
+},
+"class:story-leaf-title": {
+"eras": [
+"2016",
+"2019"
+],
+"string": "story-leaf-title"
+},
+"class:story-leaf-topsection": {
+"eras": [
+"2016"
+],
+"string": "story-leaf-topsection"
+},
+"class:story-leaf-txt-p": {
+"eras": [
+"2016",
+"2019"
+],
+"string": "story-leaf-txt-p"
+},
+"class:story-logo-hola": {
+"eras": [
+"2019"
+],
+"string": "story-logo-hola"
+},
+"class:story-md-primary": {
+"eras": [
+"2016"
+],
+"string": "story-md-primary"
+},
+"class:story-md-secondary": {
+"eras": [
+"2016"
+],
+"string": "story-md-secondary"
+},
+"class:story-row-xs": {
+"eras": [
+"2016"
+],
+"string": "story-row-xs"
+},
+"class:sub-header": {
+"eras": [
+"2022"
+],
+"string": "sub-header"
+},
+"class:sub-header-article": {
+"eras": [
+"2022"
+],
+"string": "sub-header-article"
+},
+"class:sub-header-container": {
+"eras": [
+"2022"
+],
+"string": "sub-header-container"
+},
+"class:sub-header-text": {
+"eras": [
+"2022"
+],
+"string": "sub-header-text"
+},
+"class:sub-header-text-link": {
+"eras": [
+"2022"
+],
+"string": "sub-header-text-link"
+},
+"class:super-header-full-container": {
+"eras": [
+"2022"
+],
+"string": "super-header-full-container"
+},
+"class:supra-title-container": {
+"eras": [
+"2022"
+],
+"string": "supra-title-container"
+},
+"class:swiper-button": {
+"eras": [
+"2022"
+],
+"string": "swiper-button"
+},
+"class:swiper-button-next": {
+"eras": [
+"2022"
+],
+"string": "swiper-button-next"
+},
+"class:swiper-button-prev": {
+"eras": [
+"2022"
+],
+"string": "swiper-button-prev"
+},
+"class:swiper-container": {
+"eras": [
+"2022"
+],
+"string": "swiper-container"
+},
+"class:swiper-slide": {
+"eras": [
+"2022"
+],
+"string": "swiper-slide"
+},
+"class:swiper-wrapper": {
+"eras": [
+"2022"
+],
+"string": "swiper-wrapper"
+},
+"class:text-center": {
+"eras": [
+"2016",
+"2019"
+],
+"string": "text-center"
+},
+"class:text-nowrap": {
+"eras": [
+"2019"
+],
+"string": "text-nowrap"
+},
+"class:text-uppercase": {
+"eras": [
+"2019"
+],
+"string": "text-uppercase"
+},
+"class:tiquer-column": {
+"eras": [
+"2019"
+],
+"string": "tiquer-column"
+},
+"class:tiquer-content": {
+"eras": [
+"2016"
+],
+"string": "tiquer-content"
+},
+"class:tiquer-label": {
+"eras": [
+"2016"
+],
+"string": "tiquer-label"
+},
+"class:tiquer-title": {
+"eras": [
+"2016"
+],
+"string": "tiquer-title"
+},
+"class:tiquer-title-container": {
+"eras": [
+"2016"
+],
+"string": "tiquer-title-container"
+},
+"class:title-container": {
+"eras": [
+"2022"
+],
+"string": "title-container"
+},
+"class:today-topics": {
+"eras": [
+"2022"
+],
+"string": "today-topics"
+},
+"class:top-ad-board-container": {
+"eras": [
+"2022"
+],
+"string": "top-ad-board-container"
+},
+"class:top-ad-module": {
+"eras": [
+"2022"
+],
+"string": "top-ad-module"
+},
+"class:top-ad-sky-board-container": {
+"eras": [
+"2022"
+],
+"string": "top-ad-sky-board-container"
+},
+"class:topic-link": {
+"eras": [
+"2022"
+],
+"string": "topic-link"
+},
+"class:topic-module": {
+"eras": [
+"2022"
+],
+"string": "topic-module"
+},
+"class:topic-module-content": {
+"eras": [
+"2022"
+],
+"string": "topic-module-content"
+},
+"class:tpl-topsection": {
+"eras": [
+"2016"
+],
+"string": "tpl-topsection"
+},
+"class:visible-lg": {
+"eras": [
+"2016",
+"2019"
+],
+"string": "visible-lg"
+},
+"class:visible-md": {
+"eras": [
+"2016",
+"2019",
+"2022"
+],
+"string": "visible-md"
+},
+"class:visible-sm": {
+"eras": [
+"2016",
+"2019"
+],
+"string": "visible-sm"
+},
+"class:visible-xs": {
+"eras": [
+"2016",
+"2019",
+"2022"
+],
+"string": "visible-xs"
+},
+"class:visible-xs-inline": {
+"eras": [
+"2016"
+],
+"string": "visible-xs-inline"
+},
+"class:wall-container": {
+"eras": [
+"2022"
+],
+"string": "wall-container"
+},
+"class:wallpaper-inverted-ad": {
+"eras": [
+"2022"
+],
+"string": "wallpaper-inverted-ad"
+},
+"class:widget-mostviewed": {
+"eras": [
+"2019"
+],
+"string": "widget-mostviewed"
+},
+"class:widgets-structure": {
+"eras": [
+"2019"
+],
+"string": "widgets-structure"
+},
+"class:widgets-structure-inside": {
+"eras": [
+"2019"
+],
+"string": "widgets-structure-inside"
+},
+"data:data-ad-type=patrocinio-especial": {
+"eras": [
+"2019"
+],
+"string": "patrocinio-especial"
+},
+"data:data-ad-type=skyl-inpage": {
+"eras": [
+"2019",
+"2022"
+],
+"string": "skyl-inpage"
+},
+"data:data-ad-type=skyr-inpage": {
+"eras": [
+"2019",
+"2022"
+],
+"string": "skyr-inpage"
+},
+"data:data-component=nav-header-menu-burguer": {
+"eras": [
+"2016"
+],
+"string": "nav-header-menu-burguer"
+},
+"data:data-event-scroll=data-event-scroll": {
+"eras": [
+"2016"
+],
+"string": "data-event-scroll"
+},
+"data:data-event-scroll=data-event-scroll-md": {
+"eras": [
+"2016"
+],
+"string": "data-event-scroll-md"
+},
+"data:data-event-scroll=data-event-scroll-xs": {
+"eras": [
+"2016"
+],
+"string": "data-event-scroll-xs"
+},
+"data:data-gtm-element-container=button-gallery": {
+"eras": [
+"2022"
+],
+"string": "button-gallery"
+},
+"data:data-gtm-element-container=modulo-hola": {
+"eras": [
+"2019"
+],
+"string": "modulo-hola"
+},
+"data:data-gtm-element-container=modulo-lo-mas-visto": {
+"eras": [
+"2016"
+],
+"string": "modulo-lo-mas-visto"
+},
+"data:data-gtm-element-container=modulo-outbrain-md": {
+"eras": [
+"2016",
+"2019"
+],
+"string": "modulo-outbrain-md"
+},
+"data:data-gtm-element-container=modulo-outbrain-paid": {
+"eras": [
+"2016",
+"2019",
+"2022"
+],
+"string": "modulo-outbrain-paid"
+},
+"data:data-gtm-element-container=modulo-texto-link": {
+"eras": [
+"2016",
+"2019",
+"2022"
+],
+"string": "modulo-texto-link"
+},
+"data:data-gtm-element=container-child": {
+"eras": [
+"2016",
+"2019"
+],
+"string": "container-child"
+},
+"data:data-gtm-element=container-child-link": {
+"eras": [
+"2016",
+"2019"
+],
+"string": "container-child-link"
+},
+"data:data-gtm-element=leaf-social-share-bottom": {
+"eras": [
+"2016"
+],
+"string": "leaf-social-share-bottom"
+},
+"data:data-gtm-element=leaf-social-share-fixed": {
+"eras": [
+"2016"
+],
+"string": "leaf-social-share-fixed"
+},
+"data:data-gtm-element=leaf-social-share-top": {
+"eras": [
+"2016",
+"2019",
+"2022"
+],
+"string": "leaf-social-share-top"
+},
+"data:data-href-id=header-logo-url": {
+"eras": [
+"2016",
+"2019"
+],
+"string": "header-logo-url"
+},
+"data:data-name=modulo-outbrain": {
+"eras": [
+"2016"
+],
+"string": "modulo-outbrain"
+},
+"data:data-target=#header-menu-collapse": {
+"eras": [
+"2016"
+],
+"string": "#header-menu-collapse"
+},
+"data:data-target=#header-search-input-wrapper": {
+"eras": [
+"2016"
+],
+"string": "#header-search-input-wrapper"
+},
+"data:data-target=.header-menu-canales": {
+"eras": [
+"2016"
+],
+"string": ".header-menu-canales"
+},
+"data:data-target=.header-menu-ediciones": {
+"eras": [
+"2016"
+],
+"string": ".header-menu-ediciones"
+},
+"data:data-target=.header-menu-servicios": {
+"eras": [
+"2016"
+],
+"string": ".header-menu-servicios"
+},
+"data:data-target=.header-menu-suplementos": {
+"eras": [
+"2016"
+],
+"string": ".header-menu-suplementos"
+},
+"data:data-target=.social-btns-more-collapse": {
+"eras": [
+"2016"
+],
+"string": ".social-btns-more-collapse"
+},
+"data:data-target=.social-btns-more-collapse-footer": {
+"eras": [
+"2016"
+],
+"string": ".social-btns-more-collapse-footer"
+},
+"file:/css/article-deferred-responsive.css": {
+"eras": [
+"2022"
+],
+"string": "/css/article-deferred-responsive.css"
+},
+"file:/css/article-deferred.css": {
+"eras": [
+"2022"
+],
+"string": "/css/article-deferred.css"
+},
+"file:/css/fonts.css": {
+"eras": [
+"post2026"
+],
+"string": "/css/fonts.css"
+},
+"file:/especial/js/captacion.js": {
+"eras": [
+"post2026"
+],
+"string": "/especial/js/captacion.js"
+},
+"file:/firebasejs/8.6.2/firebase-messaging.js": {
+"eras": [
+"2022"
+],
+"string": "/firebasejs/8.6.2/firebase-messaging.js"
+},
+"file:/firebasejs/8.6.7/firebase-app.js": {
+"eras": [
+"2022"
+],
+"string": "/firebasejs/8.6.7/firebase-app.js"
+},
+"file:/rsc/css/generable/commons.css": {
+"eras": [
+"2016"
+],
+"string": "/rsc/css/generable/commons.css"
+},
+"file:/rsc/css/generable/new-story.css": {
+"eras": [
+"2019"
+],
+"string": "/rsc/css/generable/new-story.css"
+},
+"file:/rsc/css/generable/print.css": {
+"eras": [
+"2019"
+],
+"string": "/rsc/css/generable/print.css"
+},
+"file:/rsc/css/generable/section.css": {
+"eras": [
+"2016"
+],
+"string": "/rsc/css/generable/section.css"
+},
+"file:/scripts/gtm-cookie-sync-v2.js": {
+"eras": [
+"2016"
+],
+"string": "/scripts/gtm-cookie-sync-v2.js"
+},
+"id:check-menusidebar": {
+"eras": [
+"2019",
+"2022"
+],
+"string": "check-menusidebar"
+},
+"id:cookies-container": {
+"eras": [
+"2016"
+],
+"string": "cookies-container"
+},
+"id:footer-logo-url": {
+"eras": [
+"2016",
+"2019"
+],
+"string": "footer-logo-url"
+},
+"id:header-form-search-icon": {
+"eras": [
+"2016"
+],
+"string": "header-form-search-icon"
+},
+"id:header-logo-url": {
+"eras": [
+"2016",
+"2019"
+],
+"string": "header-logo-url"
+},
+"id:header-menu-collapse": {
+"eras": [
+"2016"
+],
+"string": "header-menu-collapse"
+},
+"id:header-search-icon": {
+"eras": [
+"2016"
+],
+"string": "header-search-icon"
+},
+"id:header-search-icon-fixed": {
+"eras": [
+"2016"
+],
+"string": "header-search-icon-fixed"
+},
+"id:header-search-input-wrapper": {
+"eras": [
+"2016"
+],
+"string": "header-search-input-wrapper"
+},
+"id:infinite-loading": {
+"eras": [
+"2022"
+],
+"string": "infinite-loading"
+},
+"id:livefyre-comments-md": {
+"eras": [
+"2016",
+"2019"
+],
+"string": "livefyre-comments-md"
+},
+"id:livefyre-comments-sm": {
+"eras": [
+"2016",
+"2019"
+],
+"string": "livefyre-comments-sm"
+},
+"id:main-container": {
+"eras": [
+"2022"
+],
+"string": "main-container"
+},
+"id:spotim-comments": {
+"eras": [
+"2022"
+],
+"string": "spotim-comments"
+},
+"id:taboola-below-article-thumbnails": {
+"eras": [
+"post2026"
+],
+"string": "taboola-below-article-thumbnails"
+},
+"meta:cms_creationDate": {
+"eras": [
+"post2026"
+],
+"string": "cms_creationDate"
+},
+"meta:cms_creator": {
+"eras": [
+"2022"
+],
+"string": "cms_creator"
+},
+"meta:cms_source": {
+"eras": [
+"2022"
+],
+"string": "cms_source"
+},
+"meta:eomportal-id": {
+"eras": [
+"2016"
+],
+"string": "eomportal-id"
+},
+"meta:eomportal-instanceid": {
+"eras": [
+"2016"
+],
+"string": "eomportal-instanceid"
+},
+"meta:eomportal-lastUpdate": {
+"eras": [
+"2016"
+],
+"string": "eomportal-lastUpdate"
+},
+"meta:eomportal-loid": {
+"eras": [
+"2016"
+],
+"string": "eomportal-loid"
+},
+"meta:eomportal-uuid": {
+"eras": [
+"2016"
+],
+"string": "eomportal-uuid"
+},
+"meta:first_historical_creator": {
+"eras": [
+"post2026"
+],
+"string": "first_historical_creator"
+},
+"meta:msapplication-config": {
+"eras": [
+"2016",
+"2019",
+"2022"
+],
+"string": "msapplication-config"
+}
+},
+"sha256": "1b39e6dc08c9a16a1b5b521459ac5e4367bb3728795b4ae2d8e34d7125e3d623"
+}

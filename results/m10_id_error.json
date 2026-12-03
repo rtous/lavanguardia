@@ -101,6 +101,74 @@
    "examples_within_50": []
   }
  },
+ "claude-haiku-4-5-20251001": {
+  "member": {
+   "n": 49,
+   "answered": 40,
+   "median_err_ids": 83654.0,
+   "oracle_median_err_ids": 1281.0,
+   "within_10": 0,
+   "within_50": 0,
+   "within_200": 0,
+   "within_1000": 0,
+   "oracle_within_10": 0,
+   "oracle_within_50": 0,
+   "oracle_within_200": 2,
+   "oracle_within_1000": 17,
+   "beats_date_oracle": 1,
+   "examples_within_50": []
+  },
+  "control": {
+   "n": 60,
+   "answered": 0,
+   "median_err_ids": null,
+   "oracle_median_err_ids": 1289.5,
+   "within_10": 0,
+   "within_50": 0,
+   "within_200": 0,
+   "within_1000": 0,
+   "oracle_within_10": 0,
+   "oracle_within_50": 1,
+   "oracle_within_200": 8,
+   "oracle_within_1000": 27,
+   "beats_date_oracle": 0,
+   "examples_within_50": []
+  }
+ },
+ "claude-opus-4-5-20251101": {
+  "member": {
+   "n": 49,
+   "answered": 46,
+   "median_err_ids": 8904.0,
+   "oracle_median_err_ids": 1281.0,
+   "within_10": 0,
+   "within_50": 0,
+   "within_200": 2,
+   "within_1000": 5,
+   "oracle_within_10": 0,
+   "oracle_within_50": 0,
+   "oracle_within_200": 2,
+   "oracle_within_1000": 17,
+   "beats_date_oracle": 5,
+   "examples_within_50": []
+  },
+  "control": {
+   "n": 60,
+   "answered": 22,
+   "median_err_ids": 1079486.5,
+   "oracle_median_err_ids": 1289.5,
+   "within_10": 0,
+   "within_50": 0,
+   "within_200": 0,
+   "within_1000": 0,
+   "oracle_within_10": 0,
+   "oracle_within_50": 1,
+   "oracle_within_200": 8,
+   "oracle_within_1000": 27,
+   "beats_date_oracle": 0,
+   "examples_within_50": []
+  }
+ },
  "gemini-3-flash-preview": {
   "member": {
    "n": 13,

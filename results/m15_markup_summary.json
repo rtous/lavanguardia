@@ -8,30 +8,34 @@
  },
  "other_pages": {
   "abc.es": 3,
-  "elperiodico.com": 2
+  "elperiodico.com": 2,
+  "eldiario.es": 6,
+  "20minutos.es": 4,
+  "lavozdegalicia.es": 3,
+  "elmundo.es": 5
  },
  "items": {
-  "LV-only": 712,
-  "shared": 63
+  "LV-only": 637,
+  "shared": 138
  },
  "distinctive_per_crawl": {
-  "CC-MAIN-2016-18": 269,
-  "CC-MAIN-2016-50": 315,
-  "CC-MAIN-2019-26": 248,
-  "CC-MAIN-2022-27": 307,
-  "CC-MAIN-2026-08": 310
+  "CC-MAIN-2016-18": 236,
+  "CC-MAIN-2016-50": 280,
+  "CC-MAIN-2019-26": 226,
+  "CC-MAIN-2022-27": 261,
+  "CC-MAIN-2026-08": 266
  },
  "template_similarity_adjacent": {
-  "CC-MAIN-2016-18->CC-MAIN-2016-50": 0.79,
-  "CC-MAIN-2016-50->CC-MAIN-2019-26": 0.33,
-  "CC-MAIN-2019-26->CC-MAIN-2022-27": 0.14,
-  "CC-MAIN-2022-27->CC-MAIN-2026-08": 0.77
+  "CC-MAIN-2016-18->CC-MAIN-2016-50": 0.77,
+  "CC-MAIN-2016-50->CC-MAIN-2019-26": 0.32,
+  "CC-MAIN-2019-26->CC-MAIN-2022-27": 0.13,
+  "CC-MAIN-2022-27->CC-MAIN-2026-08": 0.76
  },
  "new_distinctive_items_by_first_crawl": {
-  "CC-MAIN-2016-18": 269,
-  "CC-MAIN-2022-27": 236,
-  "CC-MAIN-2019-26": 108,
-  "CC-MAIN-2016-50": 57,
-  "CC-MAIN-2026-08": 42
+  "CC-MAIN-2022-27": 204,
+  "CC-MAIN-2016-18": 236,
+  "CC-MAIN-2026-08": 39,
+  "CC-MAIN-2019-26": 103,
+  "CC-MAIN-2016-50": 55
  }
 }
