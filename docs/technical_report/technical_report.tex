@@ -139,7 +139,10 @@ set, not a test). Pilot articles are excluded from any main run. \emph{Main run 
 Uncalibrated AUC 0.494 ($p=0.64$); lowest-6-words score 0.497 ($p=0.57$); coverage 76.6\% vs 75.8\%; top-1 34.7\%
 vs 34.7\%. Placebos null (controls Sep--Nov vs Dec--Mar: AUC 0.48, $p=0.48$; members 2020 vs 2022: 0.48, $p=0.58$);
 section-matched Stouffer $z=-0.42$ ($p=0.66$). Repeats (1,800 pairs): median $|\Delta|$ 0.083, 12.9\% identical.
-\textbf{Null.} The absence of even the time effect that every open model shows before calibration suggests low
+\textbf{Null.} \emph{Main run on GPT-4.1} (amendment 1, commit e2a68ea; 300 + 300 articles, 18 words, 10,800 calls, 0 errors, US\$5.28): calibrated AUC 0.5185 ($p=0.22$),
+uncalibrated 0.523 ($p=0.16$), lowest-3-words 0.489 ($p=0.68$), coverage 83.4\% vs 81.3\%, top-1 40.7\% vs 38.6\%, section-matched $z=0.80$ ($p=0.21$; sport AUC 0.70, $p=0.010$,
+1 of 7 sections). Placebos: controls Sep--Nov vs Dec--Mar AUC 0.43, $p=0.034$ (\emph{not clean}); members 2020 vs 2022 AUC 0.45, $p=0.20$. \textbf{Not significant.}
+For GPT-4o-mini, the absence of even the time effect that every open model shows before calibration suggests low
 sensitivity of the one-token, top-20, chat-format measure; it bounds this test on this model only. Compared with full probabilities of a base model, the measure (i) samples 30 words per article, (ii) scores
 only each word's first token and censors the quarter of words outside the top 20 (the low-probability words that
 Min-K\%-type methods use), (iii) passes through the chat format of a heavily tuned model (instruction tuning, human
@@ -1016,8 +1019,10 @@ Estimated cost US\$0.45.
 amendment). No refusals. Claude Opus 4.5: 1.67 vs 1.67 items, $p=0.44$, core 0 vs 0; GPT-4.1: 0.67 vs 0.67, $p=0.36$, core 0 vs 0.
 \paragraph{Next-element test (M15b, \texttt{docs/prereg/m15b\_continuation.md}).} 120 pre-2026 items (40 per capture: 2016-50, 2019-26, 2022-27) + 4 new in 2026-08,
 each with a renamed twin; exact class string. Claude Opus 4.5: 18 vs 16, discordant 3 vs 1, $p=0.31$; GPT-4.1: 10 vs 9, 2 vs 1, $p=0.50$ ($\alpha=0.025$).
-2026 items: 0/4 in both. Claude's real-only hits: \texttt{story-leaf-title}, \texttt{-figcaption}, \texttt{-figure}. Few discordant pairs: the test has little power for
-a small effect; it excludes strong template recall.
+2026 items: 0/4 in both. Claude's real-only hits: \texttt{story-leaf-title}, \texttt{-figcaption}, \texttt{-figure}.
+\paragraph{Positive control (\texttt{docs/prereg/m15b\_positive\_control.md}): failed.} 84 pairs on templates the models surely saw (40 Wikipedia, 24 Python docs, 20 WordPress):
+Claude Opus 4.5 35 vs 31 (discordant 6 vs 2, $p=0.14$), GPT-4.1 19 vs 15 (6 vs 2, $p=0.14$). Not detected at $\alpha=0.025$: the M15b null on LV is therefore
+uninformative (an earlier draft said it excluded strong template recall; withdrawn).
 
 \subsection{Recognition tests (M2, M2b, family C)}
 Figure~\ref{fig:rec} and Table~\ref{tab:rec} summarize M2 and M2b. Read naively, the results look like strong

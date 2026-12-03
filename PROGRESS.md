@@ -881,3 +881,7 @@ calibration; exclude pilot articles; refusals/coverage per set), then run.
   GPT-4.1 0.67 vs 0.67). Its "history of web design" framing is not the real purpose (disclosed in the prereg); don't use such framings again.
   M15b (6c21ff8; next element, real vs renamed twin, 120 pairs): Opus 18 vs 16 p=0.31, GPT-4.1 10 vs 9 p=0.50. Null. Layout line closed unless
   new data. Paper (*In short* too), report, status updated. Collector restarted with the late captures first (log order).
+- **M15b positive control (e2a68ea) FAILED** (84 pairs on Wikipedia/Python docs/WordPress: Opus 35 vs 31, GPT-4.1 19 vs 15, p=0.14 each): the LV null is
+  uninformative; "excludes strong recall" withdrawn from paper and report. US$0.52. Lesson: run a positive control BEFORE the main test.
+- **M14 on GPT-4.1** (300+300 × 18 words, 10,800 calls, 0 errors, US$5.28): calibrated AUC 0.5185 p=0.22, min 0.489, section-matched p=0.21; control placebo
+  p=0.034 (not clean), so residual drift is as large as the effect sought. Env for reanalysis: `M14_N=300 M14_K=18 M14_REPEAT=0`. Paper/report/status updated.

@@ -1,0 +1,158 @@
+{
+ "pc_claude-opus-4-5-20251101": {
+  "pre2026": {
+   "n": 84,
+   "hit_real": 35,
+   "hit_fake": 31,
+   "only_real": 6,
+   "only_fake": 2,
+   "p_mcnemar_one_sided": 0.14453125,
+   "part_real": 56,
+   "part_fake": 51,
+   "invalid": [
+    4,
+    2
+   ],
+   "only_real_targets": [
+    "wbc-editpage",
+    "mw-portlet mw-portlet-interaction vector-menu-portal portal vector-menu",
+    "admonition-title",
+    "widget-column footer-widget-2",
+    "social-links-menu",
+    "site-content"
+   ]
+  },
+  "wikipedia": {
+   "n": 40,
+   "hit_real": 19,
+   "hit_fake": 18,
+   "only_real": 2,
+   "only_fake": 1,
+   "p_mcnemar_one_sided": 0.5,
+   "part_real": 28,
+   "part_fake": 26,
+   "invalid": [
+    1,
+    1
+   ],
+   "only_real_targets": [
+    "wbc-editpage",
+    "mw-portlet mw-portlet-interaction vector-menu-portal portal vector-menu"
+   ]
+  },
+  "pydocs": {
+   "n": 24,
+   "hit_real": 6,
+   "hit_fake": 6,
+   "only_real": 1,
+   "only_fake": 1,
+   "p_mcnemar_one_sided": 0.75,
+   "part_real": 13,
+   "part_fake": 13,
+   "invalid": [
+    2,
+    0
+   ],
+   "only_real_targets": [
+    "admonition-title"
+   ]
+  },
+  "wordpress": {
+   "n": 20,
+   "hit_real": 10,
+   "hit_fake": 7,
+   "only_real": 3,
+   "only_fake": 0,
+   "p_mcnemar_one_sided": 0.125,
+   "part_real": 15,
+   "part_fake": 12,
+   "invalid": [
+    1,
+    1
+   ],
+   "only_real_targets": [
+    "widget-column footer-widget-2",
+    "social-links-menu",
+    "site-content"
+   ]
+  }
+ },
+ "pc_gpt-4.1-2025-04-14": {
+  "pre2026": {
+   "n": 84,
+   "hit_real": 19,
+   "hit_fake": 15,
+   "only_real": 6,
+   "only_fake": 2,
+   "p_mcnemar_one_sided": 0.14453125,
+   "part_real": 39,
+   "part_fake": 36,
+   "invalid": [
+    8,
+    3
+   ],
+   "only_real_targets": [
+    "toclevel-1 tocsection-2",
+    "admonition-title",
+    "icon icon-instagram",
+    "social-links-menu",
+    "site-main",
+    "widget-title"
+   ]
+  },
+  "wikipedia": {
+   "n": 40,
+   "hit_real": 10,
+   "hit_fake": 10,
+   "only_real": 1,
+   "only_fake": 1,
+   "p_mcnemar_one_sided": 0.75,
+   "part_real": 23,
+   "part_fake": 21,
+   "invalid": [
+    0,
+    0
+   ],
+   "only_real_targets": [
+    "toclevel-1 tocsection-2"
+   ]
+  },
+  "pydocs": {
+   "n": 24,
+   "hit_real": 2,
+   "hit_fake": 1,
+   "only_real": 1,
+   "only_fake": 0,
+   "p_mcnemar_one_sided": 0.5,
+   "part_real": 8,
+   "part_fake": 8,
+   "invalid": [
+    4,
+    0
+   ],
+   "only_real_targets": [
+    "admonition-title"
+   ]
+  },
+  "wordpress": {
+   "n": 20,
+   "hit_real": 7,
+   "hit_fake": 4,
+   "only_real": 4,
+   "only_fake": 1,
+   "p_mcnemar_one_sided": 0.1875,
+   "part_real": 8,
+   "part_fake": 7,
+   "invalid": [
+    4,
+    3
+   ],
+   "only_real_targets": [
+    "icon icon-instagram",
+    "social-links-menu",
+    "site-main",
+    "widget-title"
+   ]
+  }
+ }
+}
