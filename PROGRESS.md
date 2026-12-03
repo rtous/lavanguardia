@@ -862,3 +862,8 @@ calibration; exclude pilot articles; refusals/coverage per set), then run.
   for a few minutes and wrote duplicate rows (18 dropped; HTML hashes all verified).
 - Third-party check: grep.app is behind a bot check (not bypassed); needs another route.
 **Next:** let the collection finish (rerun `python src/m15_collect_html.py`), run the miner, filter, report; pre-register before any query.
+- M15 status 09:15 UTC: 9/83 jobs; LV crawls 2016-18, 2016-50, 2019-26, 2022-27, 2026-08 (111 pages); other outlets only 2016 so far.
+  2022-27 → 2026-08: 268/307 candidate items persist (no redesign); ~42 new, many generic (schema.org, SVG). Pre-2022: 359/434 gone by 2022.
+- **GitHub code search (user approved using the token)**: `src/m15_code_search.py` → `results/m15_code_search.jsonl`. Pilot: 7 items, 3–16 files each
+  (positive check `clearfix` 12.9M), visible hits mostly saved LV pages (copies = LV content), but `jordiferr/Bypass-didomi-diaris` (LV clean-up
+  vimscript) lists selectors (independent source). `fecthpriority` is on a saved LV article dated 2025-04-04 (save date unknown).

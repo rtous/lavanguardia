@@ -3,27 +3,35 @@
   "CC-MAIN-2016-18": 25,
   "CC-MAIN-2016-50": 25,
   "CC-MAIN-2019-26": 16,
-  "CC-MAIN-2022-27": 25
+  "CC-MAIN-2022-27": 25,
+  "CC-MAIN-2026-08": 20
  },
- "other_pages": {},
+ "other_pages": {
+  "abc.es": 3,
+  "elperiodico.com": 2
+ },
  "items": {
-  "LV-only": 731
+  "LV-only": 712,
+  "shared": 63
  },
  "distinctive_per_crawl": {
-  "CC-MAIN-2016-18": 321,
-  "CC-MAIN-2016-50": 367,
-  "CC-MAIN-2019-26": 299,
-  "CC-MAIN-2022-27": 357
+  "CC-MAIN-2016-18": 269,
+  "CC-MAIN-2016-50": 315,
+  "CC-MAIN-2019-26": 248,
+  "CC-MAIN-2022-27": 307,
+  "CC-MAIN-2026-08": 310
  },
  "template_similarity_adjacent": {
-  "CC-MAIN-2016-18->CC-MAIN-2016-50": 0.82,
-  "CC-MAIN-2016-50->CC-MAIN-2019-26": 0.38,
-  "CC-MAIN-2019-26->CC-MAIN-2022-27": 0.21
+  "CC-MAIN-2016-18->CC-MAIN-2016-50": 0.79,
+  "CC-MAIN-2016-50->CC-MAIN-2019-26": 0.33,
+  "CC-MAIN-2019-26->CC-MAIN-2022-27": 0.14,
+  "CC-MAIN-2022-27->CC-MAIN-2026-08": 0.77
  },
  "new_distinctive_items_by_first_crawl": {
-  "CC-MAIN-2019-26": 113,
-  "CC-MAIN-2016-18": 321,
-  "CC-MAIN-2022-27": 240,
-  "CC-MAIN-2016-50": 57
+  "CC-MAIN-2016-18": 269,
+  "CC-MAIN-2022-27": 236,
+  "CC-MAIN-2019-26": 108,
+  "CC-MAIN-2016-50": 57,
+  "CC-MAIN-2026-08": 42
  }
 }
