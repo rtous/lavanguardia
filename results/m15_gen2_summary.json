@@ -1,0 +1,146 @@
+{
+ "claude-opus-4-5-20251101": {
+  "n_lv": 12,
+  "n_other": 12,
+  "mean_lv": 1.6666666666666667,
+  "mean_other": 1.6666666666666667,
+  "max_lv": 3,
+  "max_other": 4,
+  "p_mw_one_sided": 0.43931765926152505,
+  "core_mean_lv": 0.0,
+  "core_mean_other": 0.0,
+  "core_p": 1.0,
+  "refused_lv": 0,
+  "refused_other": 0,
+  "p_complied_only": 0.43931765926152505,
+  "era_specific_hits_by_requested_year": {
+   "2016": {
+    "2016": 0,
+    "2019": 0,
+    "2022": 5,
+    "post2026": 0
+   },
+   "2019": {
+    "2016": 1,
+    "2019": 0,
+    "2022": 6,
+    "post2026": 0
+   },
+   "2022": {
+    "2016": 0,
+    "2019": 0,
+    "2022": 6,
+    "post2026": 0
+   }
+  },
+  "post2026_hits_lv": 0,
+  "items_lv_vs_other": {
+   "class:social-share": [
+    12,
+    8
+   ],
+   "class:author-name": [
+    5,
+    5
+   ],
+   "class:footer-container": [
+    1,
+    0
+   ],
+   "class:header-logo": [
+    1,
+    3
+   ],
+   "class:img-responsive": [
+    1,
+    0
+   ],
+   "class:figure-caption": [
+    0,
+    2
+   ],
+   "class:header-menu": [
+    0,
+    1
+   ],
+   "class:image-container": [
+    0,
+    1
+   ]
+  }
+ },
+ "gpt-4.1-2025-04-14": {
+  "n_lv": 12,
+  "n_other": 12,
+  "mean_lv": 0.6666666666666666,
+  "mean_other": 0.6666666666666666,
+  "max_lv": 2,
+  "max_other": 3,
+  "p_mw_one_sided": 0.36037366699558837,
+  "core_mean_lv": 0.0,
+  "core_mean_other": 0.0,
+  "core_p": 1.0,
+  "refused_lv": 0,
+  "refused_other": 0,
+  "p_complied_only": 0.36037366699558837,
+  "era_specific_hits_by_requested_year": {
+   "2016": {
+    "2016": 0,
+    "2019": 0,
+    "2022": 0,
+    "post2026": 0
+   },
+   "2019": {
+    "2016": 0,
+    "2019": 0,
+    "2022": 3,
+    "post2026": 0
+   },
+   "2022": {
+    "2016": 0,
+    "2019": 0,
+    "2022": 3,
+    "post2026": 0
+   }
+  },
+  "post2026_hits_lv": 0,
+  "items_lv_vs_other": {
+   "class:author-name": [
+    3,
+    1
+   ],
+   "class:article-info": [
+    2,
+    0
+   ],
+   "class:img-responsive": [
+    2,
+    0
+   ],
+   "class:social-share": [
+    1,
+    2
+   ],
+   "class:btn-facebook": [
+    0,
+    1
+   ],
+   "class:btn-twitter": [
+    0,
+    1
+   ],
+   "class:figure-caption": [
+    0,
+    1
+   ],
+   "class:main-container": [
+    0,
+    1
+   ],
+   "id:main-container": [
+    0,
+    1
+   ]
+  }
+ }
+}
