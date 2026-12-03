@@ -2,7 +2,7 @@
  "evidence_dirs": [
   "evidence"
  ],
- "evidence_records": 1490,
+ "evidence_records": 43810,
  "files": {
   "results/m10_exclusive_salamandra-7b.jsonl": {
    "rows": 878,
@@ -12,8 +12,11 @@
    "unbacked_keys": []
   },
   "results/m11_nyt_style_Llama-3.1-8B-Instruct.jsonl": {
-   "rows": 0,
-   "note": "no evidence hash field"
+   "rows": 72,
+   "backed": 72,
+   "unbacked": 0,
+   "unbacked_row_indexes": [],
+   "unbacked_keys": []
   },
   "results/m11_nyt_style_Qwen2.5-7B-Instruct.jsonl": {
    "rows": 48,
@@ -2567,9 +2570,44 @@
    "unbacked_row_indexes": [],
    "unbacked_keys": []
   },
+  "results/m13_most_copied_Llama-3.1-8B-Instruct.jsonl": {
+   "rows": 64,
+   "backed": 64,
+   "unbacked": 0,
+   "unbacked_row_indexes": [],
+   "unbacked_keys": []
+  },
+  "results/m13_most_copied_Qwen2.5-7B-Instruct.jsonl": {
+   "rows": 64,
+   "backed": 64,
+   "unbacked": 0,
+   "unbacked_row_indexes": [],
+   "unbacked_keys": []
+  },
+  "results/m13_most_copied_claude-opus-4-5-20251101.jsonl": {
+   "rows": 104,
+   "backed": 104,
+   "unbacked": 0,
+   "unbacked_row_indexes": [],
+   "unbacked_keys": []
+  },
   "results/m13_most_copied_gemini-3.1-flash-lite.jsonl": {
-   "rows": 47,
-   "backed": 47,
+   "rows": 104,
+   "backed": 104,
+   "unbacked": 0,
+   "unbacked_row_indexes": [],
+   "unbacked_keys": []
+  },
+  "results/m13_most_copied_gpt-4.1-2025-04-14.jsonl": {
+   "rows": 104,
+   "backed": 104,
+   "unbacked": 0,
+   "unbacked_row_indexes": [],
+   "unbacked_keys": []
+  },
+  "results/m13_most_copied_gpt-5.4-2026-03-05.jsonl": {
+   "rows": 104,
+   "backed": 104,
    "unbacked": 0,
    "unbacked_row_indexes": [],
    "unbacked_keys": []

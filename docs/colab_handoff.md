@@ -2,7 +2,11 @@
 
 Read `CLAUDE.md`, `PROGRESS.md` and `docs/experiment_status.md` first. Everything below is resumable.
 
-## State at 2026-11-27 ~23:00 UTC (end of session 11, user asleep) — what to resume
+## State at 2026-12-03 (end of session 15): nothing running
+Read `docs/unfinished.md` for what is incomplete and the commands. Resume: "Quick resume" below, but the `hits_*.gz` backups no longer exist:
+copy `results/dataset_presence_hits_*_Latn.jsonl` from the Drive mirror's `results/` instead. `.env` is not mirrored to Drive any more.
+
+## (Superseded) State at 2026-11-27 ~23:00 UTC (end of session 11, user asleep) — what to resume
 Jobs (all resumable: rerun the same command; each skips finished work):
 | Job | Command | State at 23:00 UTC | Needs |
 |---|---|---|---|

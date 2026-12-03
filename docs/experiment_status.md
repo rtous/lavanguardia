@@ -1,4 +1,6 @@
-# Experiment status (updated 2026-11-29, session 13: OpenAI M13/M13b done)
+# Experiment status (updated 2026-12-03, session 15)
+
+**Unfinished experiments and their consequences: see `docs/unfinished.md`** (it supersedes any "running" or "resuming" wording below).
 
 Exploratory phase: the aim is to find viable avenues, not to finish every experiment. For each experiment: what was
 done, why it is incomplete (if it is), what that implies, and whether finishing it is worth it.

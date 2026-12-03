@@ -890,3 +890,6 @@ calibration; exclude pilot articles; refusals/coverage per set), then run.
   either group; origin of the counter unresolved. **GPT-4.1 not run: OpenAI credit exhausted (429 insufficient_quota); M14 GPT-4.1 had finished with 0 errors.**
 - M15 Common Crawl collector stopped (layout line closed). Wikimedia API needs slow pace + Retry-After.
 **Next:** answer-time retrieval protocol with counsel; never-online archive; M11 Llama/Qwen (free GPU); top up OpenAI only if M16 GPT-4.1 is wanted. Rotate keys.
+### State at end of session 15 (2026-12-03) — nothing running
+- Unfinished experiments and consequences: `docs/unfinished.md` (also in the paper, end of *In short*). Stale "running" wording fixed in paper/report.
+- `results/evidence_audit.json` refreshed. Next: retrieval protocol with counsel; M11 Llama/Qwen (free GPU); M16 GPT-4.1 if OpenAI credit; rotate keys.

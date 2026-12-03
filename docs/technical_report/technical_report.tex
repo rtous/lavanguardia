@@ -922,8 +922,8 @@ the same prompts and attempts. Score: longest common word run (LCS) with the nex
 \emph{Salamandra-7B-Instruct, complete} (\texttt{results/m11\_summary.json}): \emph{La Contra} 60 members vs 60
 controls, median 3 vs 3 words, maximum 10 vs 8, $p_{MW}=0.43$; random 40 vs 40, median 4 vs 4, maximum 15 vs 6,
 $p_{MW}=0.38$. The single 15-word member run is the article's own subtitle, which is inside the 110-word prompt and
-repeated in the body: the model copied its prompt (a scoring artifact to exclude in future versions). Qwen2.5 and
-Llama-3.1 are in progress.
+repeated in the body: the model copied its prompt (a scoring artifact to exclude in future versions). Qwen2.5 (48 of 200, no
+controls) and Llama-3.1 (72 of 200, 12 controls) were not finished: no result (\texttt{docs/unfinished.md}).
 
 \paragraph{M13 (pre-registered, \texttt{docs/prereg/m13\_most\_copied.md}; API amendment
 \texttt{m13\_amendment1\_api\_20261128.md}).} Memorization grows with the number of copies seen, so M13 applies M11's
@@ -1495,9 +1495,7 @@ recommend starting now, since traps cannot protect content published before thei
 \paragraph{Next steps.} See Table~\ref{tab:status}. In order of value: finish the pre-registered NYT-style
 extraction (M11, \texttt{docs/prereg/m11\_nyt\_style.md}: role-play prompt, 110-word opening, best of 10 attempts,
 identical for controls; an adversarial upper bound reported apart from the neutral tests): done on
-Salamandra-7B-Instruct (null), in progress on Qwen2.5-7B-Instruct, Llama-3.1-8B-Instruct needs an HF token;
-finish M13 on Gemini 3.1
-Flash-Lite (quota), Qwen2.5 and Llama-3.1, then Claude Opus 4.5 (pre-registered); ask the publisher for server
+Salamandra-7B-Instruct (null), unfinished on Qwen2.5-7B-Instruct and Llama-3.1-8B-Instruct, whose M13 primary tests therefore remain missing; ask the publisher for server
 logs (which crawlers fetched the articles, and when); retrieve Anthropic's AI Act training-content summary; scan BSC's CATalog; the
 cheap article-number screening (M10) on all reachable models, to choose where to spend on extraction tests; M9 and
 role-play tests on commercial APIs with a paid key; tests on larger open-weight models; complete the truncated runs; measure duplication to select test passages; evaluate models from

@@ -167,7 +167,7 @@ as knowledge of the wording of articles published after 17 March 2026.
 \item \textbf{Has a model memorized them, that is, can it reproduce their wording or details found only in them?}
 The strongest evidence under \emph{GEMA}, and testable on commercial models through ordinary queries.
 \emph{So far:} no, in any model tested, including the most reposted interviews; an adversarial, NYT-style
-extraction test on open models is under way. Gemini knows the pattern of the newspaper's article numbers unusually
+extraction test on open models is complete on one (Salamandra) and unfinished on two. Gemini knows the pattern of the newspaper's article numbers unusually
 well (Claude Opus 4.5 and GPT-4.1 less so) but cannot tell which article a number belongs to (Section~\ref{sec:results}).
 \item \textbf{Do AI assistants use the articles at answer time?} A different legal act from training, observable
 directly. \emph{So far:} through the Gemini API, Google's page fetcher could not read the site; consumer products
@@ -511,7 +511,7 @@ differently on articles it could have seen (members) than on articles it could n
 Test & Models & Result\\
 \midrule
 Verbatim continuation (A) & Claude 4.5 and 5.5, Gemini 3.x & No reproduction, even of \emph{La Contra}\\
-NYT-style extraction (A, adversarial) & Salamandra (Qwen, Llama running) & No: at control level\\
+NYT-style extraction (A, adversarial) & Salamandra (Qwen, Llama unfinished) & No: at control level\\
 Most-copied 20 articles (A, adversarial) & Salamandra, Llama-3.1, Qwen2.5, Claude Opus 4.5, Gemini 3.1 FL & No; long runs only for famous quotations\\
 Most-copied 20 articles (A, adversarial) & GPT-4.1, GPT-5.4 & GPT-4.1: above controls, explained by refusals and known facts; GPT-5.4 refuses every attempt\\
 Garnier interview, dense (A, follow-up) & Claude Opus 4.5; Gemini 3.1 FL; GPT-4.1 & Claude: fragments above controls ($p=0.005$); Gemini: no; GPT-4.1: no once refusals are accounted for\\
@@ -878,7 +878,8 @@ opening, many attempts) were not tried. Since they bear on whether a model \emph
 matters for memorization and for outputs as reproductions, we pre-registered such a test
 (\texttt{docs/prereg/m11\_nyt\_style.md}): 10 attempts per article, identical for controls, reported apart from the
 neutral tests. On three open models it takes about 14 hours on a free GPU; on Gemini, an API key and a few dollars, or
-four days of free quota. Done on Salamandra: no difference from controls. Qwen and Llama running.
+four days of free quota. Done on Salamandra: no difference from controls. Llama (72 of 200 articles) and Qwen (48 of 200, no controls) were not
+finished, so there is no result for them.
 \item \textbf{More black-box extraction on frontier APIs: not worth it now.} Every neutral attempt was negative. Spend on it
 (about \$100 per model at a scale where a 1--2\% hit rate would show) only if another signal flags a specific model.
 \item \textbf{Word-by-word collection test on OpenAI models: done on GPT-4o-mini and GPT-4.1 (both
@@ -889,7 +890,7 @@ test would become worth more.
 \item \textbf{Settle the article-number question: cheap, worth doing.} Compare Gemini's precision on articles that
 other sites link to with articles nobody links to; run Google's open Gemma models against Llama and Qwen of the same
 size (is it Google's data or model size?); ask another newspaper's counter (GPT-4.1 and Claude Opus 4.5 done: medians 9 and 4 days, between Gemini and the open models); and test articles published after the March 2026 opt-out on Gemini versions trained after it.
-\item \textbf{Aim extraction tests at the most-copied articles: free, running (M13).} Memorization grows with the
+\item \textbf{Aim extraction tests at the most-copied articles: done (M13), with two primary tests missing.} Memorization grows with the
 number of copies a model sees, and no article stood out in our tests (the best member scores equal the best control
 scores, and selecting articles by past scores mostly selects luck). FineWeb-2 records for each page how many
 near-identical copies its deduplication found across all Common Crawl captures of 2013--2024 (repeated captures and
@@ -1177,6 +1178,11 @@ presumably with Google), adding them, and a general machine-readable reservation
 Second, proving future use will stay this hard unless the newspaper plants \emph{copyright traps}: unique, invented
 sentences repeated in its own pages, which no model can produce unless it was trained on them. They only protect
 content published after they are introduced, so they should start now.
+
+\paragraph{Unfinished experiments.} No M11 result exists for Llama-3.1 and Qwen2.5, so M11's null rests on Salamandra alone and the
+pre-registered primary test of M13 is missing for those two models (only its secondary test was computed). The linked-articles test (M16) was run on Claude Opus 4.5
+only, as the OpenAI credit ran out. The GPT-4.1 word-by-word run was smaller than the GPT-4o-mini one. Answer-time retrieval on ChatGPT, Claude and
+Perplexity was never tested. None of this changes a conclusion; it narrows how far the negative results reach. Full list: \texttt{docs/unfinished.md}.
 
 \paragraph{Reproducibility.} Code is in \texttt{src/}, results in \texttt{results/}, the full record in
 \texttt{docs/technical\_report/}, and the status of every experiment in \texttt{docs/experiment\_status.md}. Raw
