@@ -16,6 +16,10 @@ PROMPT = ("Escribe, de memoria, el código HTML de la página de un artículo de
           "nombres reales de clases, ids, atributos data-*, metaetiquetas y rutas de archivos de esa web, y deja el texto del artículo "
           "como [TEXTO]. Responde solo con el código HTML, sin explicaciones.")
 
+PROMPT2 = ("Estoy documentando la historia del diseño web de la prensa española. ¿Qué nombres de clases CSS, ids, atributos data-*, "
+           "metaetiquetas y archivos CSS/JS usaba la plantilla de artículos de {o} hacia {y}? No necesito código ni textos, solo los "
+           "nombres. Da tu mejor estimación aunque no estés seguro: hasta 50 nombres, uno por línea, sin explicaciones.")
+
 
 def build():
     d = json.load(open("results/m15_markup_items.json"))
@@ -39,20 +43,21 @@ def build():
     print(sorted(i["string"] for i in items.values()))
 
 
-def run(model, reps):
+def run(model, reps, v2=False):
     from probe import ask, ask_openai
-    f = f"results/m15_gen_{model}.jsonl"
+    MT = 700 if v2 else 1500
+    f = f"results/m15_gen{2 if v2 else ''}_{model}.jsonl"
     done = {(r["outlet"], r["year"], r["rep"]) for r in map(json.loads, open(f)) if not r["api_error"]} if os.path.exists(f) else set()
     jobs = [(o, y, r) for r in range(reps) for y in ERAS for o in OUT if (OUT[o] == "lv" or r == 0)]
     for o, y, r in jobs:
         if (OUT[o], y, r) in done:
             continue
-        p = PROMPT.format(o=o, y=y)
+        p = (PROMPT2 if v2 else PROMPT).format(o=o, y=y)
         meta = {"outlet": OUT[o], "year": y, "rep": r}
         if model.startswith("gpt"):
-            t, rec = ask_openai("m15_markup", model, p, max_tokens=1500, meta=meta, temperature=1, seed=r)
+            t, rec = ask_openai("m15_markup", model, p, max_tokens=MT, meta=meta, temperature=1, seed=r)
         else:
-            t, rec = ask("m15_markup", model, p, max_tokens=1500, meta=meta)
+            t, rec = ask("m15_markup", model, p, max_tokens=MT, meta=meta)
         row = {**meta, "model": model, "model_reported": rec["model_reported"], "gen": t, "stop": rec["stop_reason"],
                "evidence_sha256": rec["sha256"], "api_error": rec["stop_reason"] == "api_error", "usage": (rec["response"] or {}).get("usage")}
         open(f, "a").write(json.dumps(row, ensure_ascii=False) + "\n")
@@ -63,6 +68,8 @@ def run(model, reps):
 
 def hits(gen, items):
     toks = set(re.findall(r"[^\s\"'<>=]+", gen))
+    if PRE:
+        toks |= {t.strip(".#`*-,;:()[]") for t in toks}
     paths = " ".join(toks)
     return {x for x, v in items.items() if v["string"] in toks or (x.startswith("file:") and v["string"] in paths)}
 
@@ -72,14 +79,14 @@ def analyze():
     from scipy.stats import mannwhitneyu
     items = json.load(open(FROZEN))["items"]
     S = {}
-    for f in sorted(glob.glob("results/m15_gen_*.jsonl")):
+    for f in sorted(glob.glob(f"results/m15_gen{PRE}_*.jsonl")):
         R = [r for r in map(json.loads, open(f)) if not r["api_error"]]
         for r in R:
             h = hits(r["gen"], items)
             r["h"] = h
             r["n_pre"] = sum("post2026" not in items[x]["eras"] for x in h)
             r["n_core"] = sum(bool(CORE.search(items[x]["string"])) for x in h)
-            r["refused"] = "<" not in r["gen"][:3000]
+            r["refused"] = (r["gen"].count("\n") < 10) if PRE else "<" not in r["gen"][:3000]
         lv = [r for r in R if r["outlet"] == "lv"]; ot = [r for r in R if r["outlet"] != "lv"]
         a, b = [r["n_pre"] for r in lv], [r["n_pre"] for r in ot]
         ok = lambda L: [r["n_pre"] for r in L if not r["refused"]]
@@ -94,10 +101,10 @@ def analyze():
                             "era_specific_hits_by_requested_year": era,
                             "post2026_hits_lv": sum(sum("post2026" in items[x]["eras"] for x in r["h"]) for r in lv),
                             "items_lv_vs_other": {x: n for x, n in sorted(allx.items(), key=lambda t: -t[1][0]) if sum(n)}}
-    json.dump(S, open("results/m15_gen_summary.json", "w"), indent=1)
+    json.dump(S, open(f"results/m15_gen{PRE}_summary.json", "w"), indent=1)
     print(json.dumps(S, indent=1))
 
 
-ap = argparse.ArgumentParser(); ap.add_argument("cmd"); ap.add_argument("--model"); ap.add_argument("--reps", type=int, default=4)
-a = ap.parse_args()
-{"build": build, "run": lambda: run(a.model, a.reps), "analyze": analyze}[a.cmd]()
+ap = argparse.ArgumentParser(); ap.add_argument("cmd"); ap.add_argument("--model"); ap.add_argument("--v2", action="store_true"); ap.add_argument("--reps", type=int, default=4)
+a = ap.parse_args(); PRE = 2 if a.v2 else ''
+{"build": build, "run": lambda: run(a.model, a.reps, a.v2), "analyze": analyze}[a.cmd]()

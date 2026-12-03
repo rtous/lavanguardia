@@ -90,7 +90,8 @@ def main():
     jobs += [(h, c, p, 6) for c in OTHER_CRAWLS for h, p in OTHERS.items()]
     jobs = [j for j in jobs if j[:2] not in done]
     pri = set(OTHER_CRAWLS)  # shared crawls first, so a partial run is already comparable
-    jobs.sort(key=lambda j: (j[1] not in pri, j[0] != 'lavanguardia.com', j[1]))
+    late = {'CC-MAIN-2024-51', 'CC-MAIN-2025-13', 'CC-MAIN-2025-38', 'CC-MAIN-2025-51', 'CC-MAIN-2026-04', 'CC-MAIN-2026-12', 'CC-MAIN-2023-50', 'CC-MAIN-2024-10', 'CC-MAIN-2017-26', 'CC-MAIN-2018-26'}
+    jobs.sort(key=lambda j: (not (j[0] == 'lavanguardia.com' and j[1] in late), j[1] not in pri, j[0] != 'lavanguardia.com', j[1]))
     for rnd in range(12):  # Common Crawl throttles per crawl (503 SlowDown): cycle, retry failed crawls in later rounds
         left = []
         with open(f"{OUT}/pages.jsonl", "a") as fp, open(f"{OUT}/done.jsonl", "a") as fd:
