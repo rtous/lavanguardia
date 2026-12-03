@@ -1012,6 +1012,13 @@ Exploratory (post hoc, \texttt{results/m15\_paths\_exploratory.json}): GPT-4.1 p
 elsewhere; it is on 20 of 25 LV pages of the 2022 capture and in 91 GitHub files (hot-linked images). It also wrote sizes not seen on our pages (768\_432, 449\_253).
 Estimated cost US\$0.45.
 
+\paragraph{Reworded prompt (amendment 1).} Names only, up to 50 lines (the prompt states a web-history purpose, a framing disclosed in the
+amendment). No refusals. Claude Opus 4.5: 1.67 vs 1.67 items, $p=0.44$, core 0 vs 0; GPT-4.1: 0.67 vs 0.67, $p=0.36$, core 0 vs 0.
+\paragraph{Next-element test (M15b, \texttt{docs/prereg/m15b\_continuation.md}).} 120 pre-2026 items (40 per capture: 2016-50, 2019-26, 2022-27) + 4 new in 2026-08,
+each with a renamed twin; exact class string. Claude Opus 4.5: 18 vs 16, discordant 3 vs 1, $p=0.31$; GPT-4.1: 10 vs 9, 2 vs 1, $p=0.50$ ($\alpha=0.025$).
+2026 items: 0/4 in both. Claude's real-only hits: \texttt{story-leaf-title}, \texttt{-figcaption}, \texttt{-figure}. Few discordant pairs: the test has little power for
+a small effect; it excludes strong template recall.
+
 \subsection{Recognition tests (M2, M2b, family C)}
 Figure~\ref{fig:rec} and Table~\ref{tab:rec} summarize M2 and M2b. Read naively, the results look like strong
 evidence: every model picks the original far above chance, with $p$-values as small as $10^{-90}$. But the models do

@@ -877,3 +877,7 @@ calibration; exclude pilot articles; refusals/coverage per set), then run.
 - Not run, on purpose: a markup-continuation test (no unseen control without 2024-25 captures), reworded M15 on Claude, M14 on GPT-4.1.
 - Paper, technical report, experiment_status updated. `.env` is now excluded from the Drive mirror (an older copy remains there).
 **Next:** finish collection; find the date of the post-2022 items; then decide on M15b. M11 Llama/Qwen on GPU still pending (free). Rotate keys.
+- **User: reword Claude prompt, second layout test, In short.** M15 amendment 1 (67d2c6d; names only): no refusals, null on both (Opus 1.67 vs 1.67;
+  GPT-4.1 0.67 vs 0.67). Its "history of web design" framing is not the real purpose (disclosed in the prereg); don't use such framings again.
+  M15b (6c21ff8; next element, real vs renamed twin, 120 pairs): Opus 18 vs 16 p=0.31, GPT-4.1 10 vs 9 p=0.50. Null. Layout line closed unless
+  new data. Paper (*In short* too), report, status updated. Collector restarted with the late captures first (log order).

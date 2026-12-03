@@ -1,0 +1,172 @@
+{
+ "claude-opus-4-5-20251101": {
+  "pre2026": {
+   "n": 120,
+   "hit_real": 18,
+   "hit_fake": 16,
+   "only_real": 3,
+   "only_fake": 1,
+   "p_mcnemar_one_sided": 0.3125,
+   "part_real": 28,
+   "part_fake": 25,
+   "invalid": [
+    0,
+    0
+   ],
+   "only_real_targets": [
+    "story-leaf-title",
+    "story-leaf-figcaption",
+    "story-leaf-figure"
+   ]
+  },
+  "2016": {
+   "n": 40,
+   "hit_real": 8,
+   "hit_fake": 7,
+   "only_real": 1,
+   "only_fake": 0,
+   "p_mcnemar_one_sided": 0.5,
+   "part_real": 10,
+   "part_fake": 9,
+   "invalid": [
+    0,
+    0
+   ],
+   "only_real_targets": [
+    "story-leaf-title"
+   ]
+  },
+  "2019": {
+   "n": 40,
+   "hit_real": 3,
+   "hit_fake": 2,
+   "only_real": 2,
+   "only_fake": 1,
+   "p_mcnemar_one_sided": 0.5,
+   "part_real": 7,
+   "part_fake": 5,
+   "invalid": [
+    0,
+    0
+   ],
+   "only_real_targets": [
+    "story-leaf-figcaption",
+    "story-leaf-figure"
+   ]
+  },
+  "2022": {
+   "n": 40,
+   "hit_real": 7,
+   "hit_fake": 7,
+   "only_real": 0,
+   "only_fake": 0,
+   "p_mcnemar_one_sided": 1.0,
+   "part_real": 11,
+   "part_fake": 11,
+   "invalid": [
+    0,
+    0
+   ],
+   "only_real_targets": []
+  },
+  "2026": {
+   "n": 4,
+   "hit_real": 0,
+   "hit_fake": 0,
+   "only_real": 0,
+   "only_fake": 0,
+   "p_mcnemar_one_sided": 1.0,
+   "part_real": 0,
+   "part_fake": 0,
+   "invalid": [
+    0,
+    0
+   ],
+   "only_real_targets": []
+  }
+ },
+ "gpt-4.1-2025-04-14": {
+  "pre2026": {
+   "n": 120,
+   "hit_real": 10,
+   "hit_fake": 9,
+   "only_real": 2,
+   "only_fake": 1,
+   "p_mcnemar_one_sided": 0.5,
+   "part_real": 16,
+   "part_fake": 13,
+   "invalid": [
+    1,
+    1
+   ],
+   "only_real_targets": [
+    "footer-copyright",
+    "ad-unit skyl-inpage"
+   ]
+  },
+  "2016": {
+   "n": 40,
+   "hit_real": 3,
+   "hit_fake": 3,
+   "only_real": 0,
+   "only_fake": 0,
+   "p_mcnemar_one_sided": 1.0,
+   "part_real": 5,
+   "part_fake": 5,
+   "invalid": [
+    0,
+    0
+   ],
+   "only_real_targets": []
+  },
+  "2019": {
+   "n": 40,
+   "hit_real": 2,
+   "hit_fake": 1,
+   "only_real": 1,
+   "only_fake": 0,
+   "p_mcnemar_one_sided": 0.5,
+   "part_real": 3,
+   "part_fake": 2,
+   "invalid": [
+    0,
+    1
+   ],
+   "only_real_targets": [
+    "footer-copyright"
+   ]
+  },
+  "2022": {
+   "n": 40,
+   "hit_real": 5,
+   "hit_fake": 5,
+   "only_real": 1,
+   "only_fake": 1,
+   "p_mcnemar_one_sided": 0.75,
+   "part_real": 8,
+   "part_fake": 6,
+   "invalid": [
+    1,
+    0
+   ],
+   "only_real_targets": [
+    "ad-unit skyl-inpage"
+   ]
+  },
+  "2026": {
+   "n": 4,
+   "hit_real": 0,
+   "hit_fake": 0,
+   "only_real": 0,
+   "only_fake": 0,
+   "p_mcnemar_one_sided": 1.0,
+   "part_real": 1,
+   "part_fake": 1,
+   "invalid": [
+    0,
+    0
+   ],
+   "only_real_targets": []
+  }
+ }
+}

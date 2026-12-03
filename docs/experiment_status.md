@@ -103,3 +103,5 @@ Legend for "worth finishing": **Yes** (cheap and informative), **Only if** (cond
 |---|---|---|
 | M10 URL number on Claude (prereg 23b6609) | **Done**: Opus 4.5 median 4.1 d, 31/46 vs 0/38 within a week (p=5e-12), 0 exact, beats date oracle 5/49; Haiku 4.5 null (p=0.42) | Other newspapers' counters; linked vs never-linked articles |
 | M15 page-template markup (prereg a5df4ba) | **Done, negative/uninformative**: GPT-4.1 0.25 vs 0 items (p=0.039, alpha 0.0125), core 0; Opus 4.5 refuses 24/24. Post hoc: real image path scheme, explained by 91 GitHub files | Only with 2024-25 captures (post-cutoff template) and other-outlet pages; collector resumable (`python src/m15_collect_html.py`) |
+| M15 amendment 1, names-only prompt (67d2c6d) | **Done, null**: Opus 4.5 1.67 vs 1.67 (p=0.44), GPT-4.1 0.67 vs 0.67 (p=0.36), core 0; no refusals | **No** |
+| M15b next-element vs renamed twins (6c21ff8) | **Done, null**: Opus 4.5 18 vs 16 of 120 (p=0.31), GPT-4.1 10 vs 9 (p=0.50); 2026 items 0/4 | **No** (post-hoc `story-leaf-*` hits within chance) |
