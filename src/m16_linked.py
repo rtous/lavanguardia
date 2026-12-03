@@ -96,6 +96,8 @@ def analyze():
     S = {}
     for f in sorted(glob.glob("results/m16_[cg]*.jsonl")):
         R = [r for r in map(json.loads, open(f)) if not r["api_error"]]
+        if not R:
+            S[f[12:-6]] = {"n": 0, "note": "no successful calls"}; continue
         for r in R:
             t = int(r["id"]); same = [x for x in set(pts[r["date"]]) if x != t]
             r["oracle"] = abs(float(np.median(same)) - t) if same else None

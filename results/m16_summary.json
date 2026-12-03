@@ -1,0 +1,36 @@
+{
+ "claude-opus-4-5-20251101": {
+  "linked": {
+   "n": 100,
+   "readable": 84,
+   "exact": 0,
+   "within_10": 0,
+   "within_200": 3,
+   "median_err_ids": 5018.0,
+   "oracle_median": 562.0,
+   "beats_oracle": 8
+  },
+  "unlinked": {
+   "n": 100,
+   "readable": 88,
+   "exact": 0,
+   "within_10": 0,
+   "within_200": 2,
+   "median_err_ids": 3732.5,
+   "oracle_median": 546.0,
+   "beats_oracle": 10
+  },
+  "pairs_both_readable": 76,
+  "p_linked_more_precise_wilcoxon": 0.5901005034794747,
+  "p_exact_fisher": 1.0,
+  "hits_within_10": [],
+  "top_linked_exact(n_wiki>=3)": [
+   0,
+   80
+  ]
+ },
+ "gpt-4.1-2025-04-14": {
+  "n": 0,
+  "note": "no successful calls"
+ }
+}

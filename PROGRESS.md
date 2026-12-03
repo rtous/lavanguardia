@@ -885,3 +885,8 @@ calibration; exclude pilot articles; refusals/coverage per set), then run.
   uninformative; "excludes strong recall" withdrawn from paper and report. US$0.52. Lesson: run a positive control BEFORE the main test.
 - **M14 on GPT-4.1** (300+300 × 18 words, 10,800 calls, 0 errors, US$5.28): calibrated AUC 0.5185 p=0.22, min 0.489, section-matched p=0.21; control placebo
   p=0.034 (not clean), so residual drift is as large as the effect sought. Env for reanalysis: `M14_N=300 M14_K=18 M14_REPEAT=0`. Paper/report/status updated.
+- **M16 linked vs unlinked article numbers** (0caf8b7): Wikipedia external-link lists (es ca en gl eu fr, 65,810 rows in `data/m16/`; first collection truncated by 429s,
+  discarded and redone obeying Retry-After). Opus 4.5 (200 calls, US$0.37): exact 0 vs 0, median 5,018 vs 3,733 IDs, p=0.59 → no article-level number memory in
+  either group; origin of the counter unresolved. **GPT-4.1 not run: OpenAI credit exhausted (429 insufficient_quota); M14 GPT-4.1 had finished with 0 errors.**
+- M15 Common Crawl collector stopped (layout line closed). Wikimedia API needs slow pace + Retry-After.
+**Next:** answer-time retrieval protocol with counsel; never-online archive; M11 Llama/Qwen (free GPU); top up OpenAI only if M16 GPT-4.1 is wanted. Rotate keys.

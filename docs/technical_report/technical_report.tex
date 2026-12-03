@@ -778,6 +778,10 @@ article memorization).
 On 3 December 2026 the same items were run on Claude (\texttt{docs/prereg/m10\_amendment\_claude\_20261203.md}). Opus 4.5: median 4.1 days,
 8 within one day, 31 within a week, 37 within a month of 46 readable answers; controls 0 of 38 within a week ($p=5.4\times10^{-12}$, $\alpha=0.025$);
 median error 8,904 numbers, beats the date oracle on 5 of 49. Haiku 4.5: median 37 days, 2/43 vs 0/23, $p=0.42$. No exact number. Estimated cost US\$0.26.
+\paragraph{M16: linked vs unlinked articles (\texttt{docs/prereg/m16\_linked\_ids.md}).} 65,810 La Vanguardia citations on six Wikipedias (es, ca, en, gl, eu, fr; complete
+lists; a first truncated collection was discarded). 100 pairs matched on month and section, slug as title. Claude Opus 4.5: readable 84 vs 88, exact 0 vs 0, within 10: 0 vs 0,
+within 200: 3 vs 2, median error 5,018 vs 3,733 IDs (date oracle 562 vs 546), 76 complete pairs, Wilcoxon one-sided $p=0.59$. Outcome (b) of the pre-registration: unresolved.
+GPT-4.1: not run, 115 of 115 calls failed (credit exhausted). Estimated cost US\$0.37.
 
 \begin{figure}[h]\centering
 \includegraphics[width=\linewidth]{figures/fig_m10_urlid.pdf}
