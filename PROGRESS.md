@@ -867,3 +867,13 @@ calibration; exclude pilot articles; refusals/coverage per set), then run.
 - **GitHub code search (user approved using the token)**: `src/m15_code_search.py` → `results/m15_code_search.jsonl`. Pilot: 7 items, 3–16 files each
   (positive check `clearfix` 12.9M), visible hits mostly saved LV pages (copies = LV content), but `jordiferr/Bypass-didomi-diaris` (LV clean-up
   vimscript) lists selectors (independent source). `fecthpriority` is on a saved LV article dated 2025-04-04 (save date unknown).
+- **User left (~09:15 UTC): run the most promising tests, small budget, OpenAI + Claude first.** Both API keys have credit (tiny calls OK).
+- **M10 on Claude** (`docs/prereg/m10_amendment_claude_20261203.md`, 23b6609, before any query): Opus 4.5 median 4.1 days, 31/46 vs 0/38
+  within a week (p=5.4e-12), 8,904 numbers median error, 0 exact, 5/49 beat the date oracle; Haiku 4.5 2/43 vs 0/23 (p=0.42). ~US$0.26.
+  → three developers' large models know the counter; URL exposure, not article memorization.
+- **M15 step 3** (`docs/prereg/m15_markup_generation.md`, a5df4ba): collection NOT finished (12/83 jobs, throttled), so the design was changed
+  before any query: same prompt for LV and 4 other outlets, frozen 379 items. GPT-4.1 0.25 vs 0 (p=0.039 > 0.0125), core 0 vs 0; Opus 4.5
+  refuses 24/24 (uninformative). Post hoc: GPT-4.1 writes the real `/files/image_948_465/uploads/` scheme (2/12 LV, 0/12 others), in 91 GitHub files. ~US$0.45.
+- Not run, on purpose: a markup-continuation test (no unseen control without 2024-25 captures), reworded M15 on Claude, M14 on GPT-4.1.
+- Paper, technical report, experiment_status updated. `.env` is now excluded from the Drive mirror (an older copy remains there).
+**Next:** finish collection; find the date of the post-2022 items; then decide on M15b. M11 Llama/Qwen on GPU still pending (free). Rotate keys.

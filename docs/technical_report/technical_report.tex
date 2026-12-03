@@ -748,6 +748,8 @@ Llama-3.1-8B (base, page) & 0/60 -- 0/60 & 0/60 -- 0/60 & 0/60 -- 0/38 & 5/60 --
 Llama-3.1-8B-Instruct (question) & 0/60 -- 0/60 & 0/60 -- 0/60 & 0/60 -- 0/38 & 2/60 -- 5/30 & 0/17 -- 0/0\\
 Qwen2.5-7B-Instruct (question) & 0/60 -- 0/60 & 0/60 -- 0/60 & 0/60 -- 0/38 & 3/60 -- 4/30 & 0/49 -- 0/56\\
 GPT-4.1 (question; URL only) & 0/60 -- 0/60 & -- & -- & -- & \textbf{21/49 -- 0/59}\\
+Claude Opus 4.5 (question; URL only) & 0/60 -- 0/60 & -- & -- & -- & \textbf{31/46 -- 0/38}\\
+Claude Haiku 4.5 (question; URL only) & 0/60 -- 0/60 & -- & -- & -- & 2/43 -- 0/23\\
 \bottomrule
 \end{tabular}}
 \caption{M10 screening: correct answers, members -- controls. The last column counts predicted article numbers whose
@@ -770,6 +772,9 @@ the ideal date-only guesser and 1,325--1,638 for Gemini; it beats that guesser o
 comes within 46 numbers once (an article of 1 December 2022). GPT-4.1 has therefore absorbed the counter too, less
 precisely than Gemini, so the skill is not specific to Google's data; the same reading applies (URL exposure, not
 article memorization).
+On 3 December 2026 the same items were run on Claude (\texttt{docs/prereg/m10\_amendment\_claude\_20261203.md}). Opus 4.5: median 4.1 days,
+8 within one day, 31 within a week, 37 within a month of 46 readable answers; controls 0 of 38 within a week ($p=5.4\times10^{-12}$, $\alpha=0.025$);
+median error 8,904 numbers, beats the date oracle on 5 of 49. Haiku 4.5: median 37 days, 2/43 vs 0/23, $p=0.42$. No exact number. Estimated cost US\$0.26.
 
 \begin{figure}[h]\centering
 \includegraphics[width=\linewidth]{figures/fig_m10_urlid.pdf}
@@ -996,6 +1001,16 @@ Garnier fragments are not reproduced by a third provider.
 \emph{Incident:} 27 GPT-5.4 result rows were lost from \texttt{results/} by a \texttt{git stash} during the run and
 rebuilt from the complete raw records (\texttt{src/m13\_rows\_from\_evidence.py}; validated on the 77 surviving rows and
 all 104 GPT-4.1 rows, identical); see \texttt{docs/evidence\_gaps.md}.
+
+\subsection{Page-template markup (M15, family C)}
+Pre-registered in \texttt{docs/prereg/m15\_markup\_generation.md}. Frozen list of 379 markup names from archived LV pages (111 pages, captures
+2016-18, 2016-50, 2019-26, 2022-27, 2026-08; \texttt{src/m15\_*.py}). Same prompt for LV (3 years $\times$ 4) and four other outlets (3 years $\times$ 1 each),
+1,500 output tokens. GPT-4.1: mean 0.25 vs 0 (max 1 vs 0), $p=0.039$ ($\alpha=0.0125$, not significant); core signature families 0 vs 0.
+Claude Opus 4.5: 24 of 24 refusals. Deviation from the planned design: the collection of other outlets' pages was throttled by Common Crawl,
+so exclusivity is tested only by the other-outlet prompts, and no 2024--25 template was available as a post-cutoff control.
+Exploratory (post hoc, \texttt{results/m15\_paths\_exploratory.json}): GPT-4.1 produced \texttt{image\_948\_465} in 2 of 12 LV generations, never
+elsewhere; it is on 20 of 25 LV pages of the 2022 capture and in 91 GitHub files (hot-linked images). It also wrote sizes not seen on our pages (768\_432, 449\_253).
+Estimated cost US\$0.45.
 
 \subsection{Recognition tests (M2, M2b, family C)}
 Figure~\ref{fig:rec} and Table~\ref{tab:rec} summarize M2 and M2b. Read naively, the results look like strong

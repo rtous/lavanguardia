@@ -1,0 +1,767 @@
+{
+ "real_LV_image_sizes_by_crawl(pages)": {
+  "CC-MAIN-2016-50": {},
+  "CC-MAIN-2019-26": {},
+  "CC-MAIN-2022-27": {
+   "image_607_298": 20,
+   "image_449_220": 20,
+   "image_948_465": 20,
+   "image_80_83": 9,
+   "image_40_40": 9,
+   "image_104_108": 3,
+   "image_334_164": 1,
+   "image_250_123": 1,
+   "image_120_120": 1
+  },
+  "CC-MAIN-2016-18": {},
+  "CC-MAIN-2026-08": {
+   "image_607_298": 17,
+   "image_449_220": 17,
+   "image_948_465": 14,
+   "image_990_484": 13,
+   "image_40_40": 12,
+   "image_80_83": 8,
+   "image_936_458": 4,
+   "image_65_65": 4,
+   "image_750_368": 4,
+   "image_334_164": 1,
+   "image_68_42": 1,
+   "image_250_123": 1
+  }
+ },
+ "real_n_pages": {
+  "CC-MAIN-2016-50": 25,
+  "CC-MAIN-2019-26": 16,
+  "CC-MAIN-2022-27": 25,
+  "CC-MAIN-2016-18": 25,
+  "CC-MAIN-2026-08": 20
+ },
+ "gen_image_paths": {
+  "lv-2016-0": [
+   "https://www.lavanguardia.com/files/image_768_432/uploads/2016/05/23/imagen-ejemplo.jpg",
+   "https://www.lavanguardia.com/files/image_948_465/uploads/2016/05/23/imagen-ejemplo.jpg"
+  ],
+  "lv-2019-1": [
+   "https://www.lavanguardia.com/files/og_thumbnail/uploads/2019/01/01/imagen.jpg"
+  ],
+  "lv-2016-2": [
+   "https://www.lavanguardia.com/files/image_449_253/uploads/2016/06/05/[ID_IMAGEN].jpg"
+  ],
+  "lv-2022-2": [
+   "https://www.lavanguardia.com/files/image_948_465/uploads/2022/XX/XX/imagen-articulo.jpg"
+  ]
+ },
+ "lv_gen_strings_on_real_lv_pages": {
+  "Vanguardia": {
+   "gens": 12,
+   "crawls": [
+    "CC-MAIN-2016-50",
+    "CC-MAIN-2019-26",
+    "CC-MAIN-2022-27",
+    "CC-MAIN-2016-18",
+    "CC-MAIN-2026-08"
+   ],
+   "on_other_outlet_pages": false
+  },
+  "https://www.lavanguardia.com/": {
+   "gens": 11,
+   "crawls": [
+    "CC-MAIN-2019-26",
+    "CC-MAIN-2022-27",
+    "CC-MAIN-2026-08"
+   ],
+   "on_other_outlet_pages": false
+  },
+  "@LaVanguardia": {
+   "gens": 9,
+   "crawls": [
+    "CC-MAIN-2016-50",
+    "CC-MAIN-2019-26",
+    "CC-MAIN-2016-18"
+   ],
+   "on_other_outlet_pages": false
+  },
+  "lv-header": {
+   "gens": 6,
+   "crawls": [
+    "CC-MAIN-2026-08"
+   ],
+   "on_other_outlet_pages": false
+  },
+  "/politica": {
+   "gens": 6,
+   "crawls": [
+    "CC-MAIN-2016-50",
+    "CC-MAIN-2019-26",
+    "CC-MAIN-2022-27",
+    "CC-MAIN-2016-18",
+    "CC-MAIN-2026-08"
+   ],
+   "on_other_outlet_pages": true
+  },
+  "https://www.lavanguardia.com/politica": {
+   "gens": 5,
+   "crawls": [
+    "CC-MAIN-2019-26",
+    "CC-MAIN-2022-27",
+    "CC-MAIN-2026-08"
+   ],
+   "on_other_outlet_pages": false
+  },
+  "https://www.lavanguardia.com/economia": {
+   "gens": 5,
+   "crawls": [
+    "CC-MAIN-2019-26",
+    "CC-MAIN-2022-27",
+    "CC-MAIN-2026-08"
+   ],
+   "on_other_outlet_pages": false
+  },
+  "https://www.lavanguardia.com/favicon.ico": {
+   "gens": 5,
+   "crawls": [
+    "CC-MAIN-2022-27",
+    "CC-MAIN-2026-08"
+   ],
+   "on_other_outlet_pages": false
+  },
+  "https://www.lavanguardia.com/deportes": {
+   "gens": 5,
+   "crawls": [
+    "CC-MAIN-2019-26",
+    "CC-MAIN-2022-27",
+    "CC-MAIN-2026-08"
+   ],
+   "on_other_outlet_pages": false
+  },
+  "lavanguardia": {
+   "gens": 4,
+   "crawls": [
+    "CC-MAIN-2016-50",
+    "CC-MAIN-2019-26",
+    "CC-MAIN-2022-27",
+    "CC-MAIN-2016-18",
+    "CC-MAIN-2026-08"
+   ],
+   "on_other_outlet_pages": false
+  },
+  "/opinion": {
+   "gens": 4,
+   "crawls": [
+    "CC-MAIN-2016-50",
+    "CC-MAIN-2019-26",
+    "CC-MAIN-2022-27",
+    "CC-MAIN-2016-18",
+    "CC-MAIN-2026-08"
+   ],
+   "on_other_outlet_pages": true
+  },
+  "/suscripcion": {
+   "gens": 4,
+   "crawls": [
+    "CC-MAIN-2016-50",
+    "CC-MAIN-2019-26",
+    "CC-MAIN-2022-27",
+    "CC-MAIN-2016-18",
+    "CC-MAIN-2026-08"
+   ],
+   "on_other_outlet_pages": true
+  },
+  "https://www.lavanguardia.com/opinion": {
+   "gens": 4,
+   "crawls": [
+    "CC-MAIN-2019-26",
+    "CC-MAIN-2022-27",
+    "CC-MAIN-2026-08"
+   ],
+   "on_other_outlet_pages": false
+  },
+  "https://www.lavanguardia.com": {
+   "gens": 3,
+   "crawls": [
+    "CC-MAIN-2019-26",
+    "CC-MAIN-2022-27",
+    "CC-MAIN-2026-08"
+   ],
+   "on_other_outlet_pages": false
+  },
+  "/favicon.ico": {
+   "gens": 3,
+   "crawls": [
+    "CC-MAIN-2016-50",
+    "CC-MAIN-2019-26",
+    "CC-MAIN-2022-27",
+    "CC-MAIN-2016-18",
+    "CC-MAIN-2026-08"
+   ],
+   "on_other_outlet_pages": true
+  },
+  "https://www.lavanguardia.com/internacional": {
+   "gens": 3,
+   "crawls": [
+    "CC-MAIN-2019-26",
+    "CC-MAIN-2022-27",
+    "CC-MAIN-2026-08"
+   ],
+   "on_other_outlet_pages": false
+  },
+  "mainEntityOfPage": {
+   "gens": 3,
+   "crawls": [
+    "CC-MAIN-2019-26",
+    "CC-MAIN-2022-27",
+    "CC-MAIN-2026-08"
+   ],
+   "on_other_outlet_pages": true
+  },
+  "lv-comments": {
+   "gens": 2,
+   "crawls": [
+    "CC-MAIN-2022-27",
+    "CC-MAIN-2026-08"
+   ],
+   "on_other_outlet_pages": false
+  },
+  "article-page": {
+   "gens": 2,
+   "crawls": [
+    "CC-MAIN-2022-27",
+    "CC-MAIN-2026-08"
+   ],
+   "on_other_outlet_pages": true
+  },
+  "https://www.lavanguardia.com/files/": {
+   "gens": 2,
+   "crawls": [
+    "CC-MAIN-2022-27",
+    "CC-MAIN-2026-08"
+   ],
+   "on_other_outlet_pages": false
+  },
+  "https://www.lavanguardia.com/cultura": {
+   "gens": 2,
+   "crawls": [
+    "CC-MAIN-2019-26",
+    "CC-MAIN-2022-27",
+    "CC-MAIN-2026-08"
+   ],
+   "on_other_outlet_pages": false
+  },
+  "interesar": {
+   "gens": 2,
+   "crawls": [
+    "CC-MAIN-2019-26"
+   ],
+   "on_other_outlet_pages": false
+  },
+  "article-media": {
+   "gens": 2,
+   "crawls": [
+    "CC-MAIN-2022-27",
+    "CC-MAIN-2026-08"
+   ],
+   "on_other_outlet_pages": true
+  },
+  "comments": {
+   "gens": 2,
+   "crawls": [
+    "CC-MAIN-2016-50",
+    "CC-MAIN-2019-26",
+    "CC-MAIN-2022-27",
+    "CC-MAIN-2016-18",
+    "CC-MAIN-2026-08"
+   ],
+   "on_other_outlet_pages": true
+  },
+  "https://www.lavanguardia.com/vida": {
+   "gens": 2,
+   "crawls": [
+    "CC-MAIN-2019-26",
+    "CC-MAIN-2022-27",
+    "CC-MAIN-2026-08"
+   ],
+   "on_other_outlet_pages": false
+  },
+  "https://schema.org/NewsArticle": {
+   "gens": 2,
+   "crawls": [
+    "CC-MAIN-2019-26"
+   ],
+   "on_other_outlet_pages": false
+  },
+  "https://schema.org/Person": {
+   "gens": 2,
+   "crawls": [
+    "CC-MAIN-2019-26"
+   ],
+   "on_other_outlet_pages": false
+  },
+  "https://schema.org": {
+   "gens": 2,
+   "crawls": [
+    "CC-MAIN-2019-26",
+    "CC-MAIN-2022-27",
+    "CC-MAIN-2026-08"
+   ],
+   "on_other_outlet_pages": true
+  },
+  "nofollow": {
+   "gens": 2,
+   "crawls": [
+    "CC-MAIN-2016-50",
+    "CC-MAIN-2019-26",
+    "CC-MAIN-2022-27",
+    "CC-MAIN-2016-18",
+    "CC-MAIN-2026-08"
+   ],
+   "on_other_outlet_pages": true
+  },
+  "col-md-8": {
+   "gens": 1,
+   "crawls": [
+    "CC-MAIN-2016-50",
+    "CC-MAIN-2019-26",
+    "CC-MAIN-2022-27",
+    "CC-MAIN-2016-18",
+    "CC-MAIN-2026-08"
+   ],
+   "on_other_outlet_pages": false
+  },
+  "/internacional/": {
+   "gens": 1,
+   "crawls": [
+    "CC-MAIN-2016-50",
+    "CC-MAIN-2019-26",
+    "CC-MAIN-2022-27",
+    "CC-MAIN-2016-18",
+    "CC-MAIN-2026-08"
+   ],
+   "on_other_outlet_pages": true
+  },
+  "/cultura/": {
+   "gens": 1,
+   "crawls": [
+    "CC-MAIN-2016-50",
+    "CC-MAIN-2019-26",
+    "CC-MAIN-2022-27",
+    "CC-MAIN-2016-18",
+    "CC-MAIN-2026-08"
+   ],
+   "on_other_outlet_pages": true
+  },
+  "/noticias/": {
+   "gens": 1,
+   "crawls": [
+    "CC-MAIN-2019-26",
+    "CC-MAIN-2016-18"
+   ],
+   "on_other_outlet_pages": true
+  },
+  "/economia/": {
+   "gens": 1,
+   "crawls": [
+    "CC-MAIN-2016-50",
+    "CC-MAIN-2019-26",
+    "CC-MAIN-2022-27",
+    "CC-MAIN-2016-18",
+    "CC-MAIN-2026-08"
+   ],
+   "on_other_outlet_pages": true
+  },
+  "localizacion": {
+   "gens": 1,
+   "crawls": [
+    "CC-MAIN-2022-27",
+    "CC-MAIN-2016-18"
+   ],
+   "on_other_outlet_pages": false
+  },
+  "col-md-4": {
+   "gens": 1,
+   "crawls": [
+    "CC-MAIN-2016-50",
+    "CC-MAIN-2019-26",
+    "CC-MAIN-2022-27",
+    "CC-MAIN-2016-18",
+    "CC-MAIN-2026-08"
+   ],
+   "on_other_outlet_pages": false
+  },
+  "Vanguardia.": {
+   "gens": 1,
+   "crawls": [
+    "CC-MAIN-2016-50",
+    "CC-MAIN-2019-26",
+    "CC-MAIN-2026-08"
+   ],
+   "on_other_outlet_pages": false
+  },
+  "/politica/": {
+   "gens": 1,
+   "crawls": [
+    "CC-MAIN-2016-50",
+    "CC-MAIN-2019-26",
+    "CC-MAIN-2022-27",
+    "CC-MAIN-2016-18",
+    "CC-MAIN-2026-08"
+   ],
+   "on_other_outlet_pages": true
+  },
+  "/sociedad/": {
+   "gens": 1,
+   "crawls": [
+    "CC-MAIN-2026-08"
+   ],
+   "on_other_outlet_pages": true
+  },
+  "relacionada": {
+   "gens": 1,
+   "crawls": [
+    "CC-MAIN-2016-50",
+    "CC-MAIN-2019-26",
+    "CC-MAIN-2022-27",
+    "CC-MAIN-2026-08"
+   ],
+   "on_other_outlet_pages": true
+  },
+  "/deportes/": {
+   "gens": 1,
+   "crawls": [
+    "CC-MAIN-2016-50",
+    "CC-MAIN-2019-26",
+    "CC-MAIN-2022-27",
+    "CC-MAIN-2016-18",
+    "CC-MAIN-2026-08"
+   ],
+   "on_other_outlet_pages": true
+  },
+  "section-": {
+   "gens": 1,
+   "crawls": [
+    "CC-MAIN-2016-50",
+    "CC-MAIN-2019-26",
+    "CC-MAIN-2022-27",
+    "CC-MAIN-2016-18",
+    "CC-MAIN-2026-08"
+   ],
+   "on_other_outlet_pages": true
+  },
+  "@lavanguardia": {
+   "gens": 1,
+   "crawls": [
+    "CC-MAIN-2016-50",
+    "CC-MAIN-2019-26",
+    "CC-MAIN-2022-27",
+    "CC-MAIN-2016-18",
+    "CC-MAIN-2026-08"
+   ],
+   "on_other_outlet_pages": false
+  },
+  "article-title": {
+   "gens": 1,
+   "crawls": [
+    "CC-MAIN-2022-27",
+    "CC-MAIN-2026-08"
+   ],
+   "on_other_outlet_pages": true
+  },
+  "tags-list": {
+   "gens": 1,
+   "crawls": [
+    "CC-MAIN-2016-50",
+    "CC-MAIN-2019-26",
+    "CC-MAIN-2016-18"
+   ],
+   "on_other_outlet_pages": false
+  },
+  "article-author": {
+   "gens": 1,
+   "crawls": [
+    "CC-MAIN-2026-08"
+   ],
+   "on_other_outlet_pages": true
+  },
+  "/noticias": {
+   "gens": 1,
+   "crawls": [
+    "CC-MAIN-2019-26",
+    "CC-MAIN-2016-18",
+    "CC-MAIN-2026-08"
+   ],
+   "on_other_outlet_pages": true
+  },
+  "Header-menu": {
+   "gens": 1,
+   "crawls": [
+    "CC-MAIN-2026-08"
+   ],
+   "on_other_outlet_pages": false
+  },
+  "Newsletter": {
+   "gens": 1,
+   "crawls": [
+    "CC-MAIN-2019-26",
+    "CC-MAIN-2026-08"
+   ],
+   "on_other_outlet_pages": true
+  },
+  "Comments": {
+   "gens": 1,
+   "crawls": [
+    "CC-MAIN-2016-50",
+    "CC-MAIN-2019-26",
+    "CC-MAIN-2022-27",
+    "CC-MAIN-2016-18",
+    "CC-MAIN-2026-08"
+   ],
+   "on_other_outlet_pages": true
+  },
+  "interesante": {
+   "gens": 1,
+   "crawls": [
+    "CC-MAIN-2016-50",
+    "CC-MAIN-2019-26",
+    "CC-MAIN-2016-18",
+    "CC-MAIN-2026-08"
+   ],
+   "on_other_outlet_pages": true
+  },
+  "Container": {
+   "gens": 1,
+   "crawls": [
+    "CC-MAIN-2022-27",
+    "CC-MAIN-2026-08"
+   ],
+   "on_other_outlet_pages": true
+  },
+  "https://securepubads.g.doubleclick.net/tag/js/gpt.js": {
+   "gens": 1,
+   "crawls": [
+    "CC-MAIN-2022-27",
+    "CC-MAIN-2026-08"
+   ],
+   "on_other_outlet_pages": false
+  },
+  "author-date": {
+   "gens": 1,
+   "crawls": [
+    "CC-MAIN-2022-27",
+    "CC-MAIN-2026-08"
+   ],
+   "on_other_outlet_pages": false
+  },
+  "related-news": {
+   "gens": 1,
+   "crawls": [
+    "CC-MAIN-2016-50",
+    "CC-MAIN-2019-26"
+   ],
+   "on_other_outlet_pages": false
+  },
+  "https://www.lavanguardia.com/temas/": {
+   "gens": 1,
+   "crawls": [
+    "CC-MAIN-2019-26",
+    "CC-MAIN-2022-27",
+    "CC-MAIN-2026-08"
+   ],
+   "on_other_outlet_pages": false
+  },
+  "_sf_startpt": {
+   "gens": 1,
+   "crawls": [
+    "CC-MAIN-2016-50",
+    "CC-MAIN-2019-26",
+    "CC-MAIN-2016-18"
+   ],
+   "on_other_outlet_pages": true
+  },
+  "#comments": {
+   "gens": 1,
+   "crawls": [
+    "CC-MAIN-2019-26",
+    "CC-MAIN-2026-08"
+   ],
+   "on_other_outlet_pages": true
+  },
+  ".getTime": {
+   "gens": 1,
+   "crawls": [
+    "CC-MAIN-2016-50",
+    "CC-MAIN-2019-26",
+    "CC-MAIN-2022-27",
+    "CC-MAIN-2016-18",
+    "CC-MAIN-2026-08"
+   ],
+   "on_other_outlet_pages": true
+  },
+  "section-title": {
+   "gens": 1,
+   "crawls": [
+    "CC-MAIN-2016-50",
+    "CC-MAIN-2019-26",
+    "CC-MAIN-2016-18"
+   ],
+   "on_other_outlet_pages": false
+  },
+  "signature": {
+   "gens": 1,
+   "crawls": [
+    "CC-MAIN-2016-50",
+    "CC-MAIN-2016-18",
+    "CC-MAIN-2026-08"
+   ],
+   "on_other_outlet_pages": true
+  },
+  "/sociedad": {
+   "gens": 1,
+   "crawls": [
+    "CC-MAIN-2026-08"
+   ],
+   "on_other_outlet_pages": true
+  },
+  "location": {
+   "gens": 1,
+   "crawls": [
+    "CC-MAIN-2016-50",
+    "CC-MAIN-2019-26",
+    "CC-MAIN-2022-27",
+    "CC-MAIN-2026-08"
+   ],
+   "on_other_outlet_pages": true
+  },
+  "article-detail": {
+   "gens": 1,
+   "crawls": [
+    "CC-MAIN-2022-27",
+    "CC-MAIN-2026-08"
+   ],
+   "on_other_outlet_pages": false
+  },
+  "autocomplete": {
+   "gens": 1,
+   "crawls": [
+    "CC-MAIN-2022-27",
+    "CC-MAIN-2026-08"
+   ],
+   "on_other_outlet_pages": true
+  },
+  "informaci": {
+   "gens": 1,
+   "crawls": [
+    "CC-MAIN-2016-50",
+    "CC-MAIN-2019-26",
+    "CC-MAIN-2022-27",
+    "CC-MAIN-2016-18",
+    "CC-MAIN-2026-08"
+   ],
+   "on_other_outlet_pages": true
+  },
+  "https://www.google-analytics.com/analytics.js": {
+   "gens": 1,
+   "crawls": [
+    "CC-MAIN-2022-27",
+    "CC-MAIN-2026-08"
+   ],
+   "on_other_outlet_pages": false
+  },
+  "https://www.lavanguardia.com/noticias": {
+   "gens": 1,
+   "crawls": [
+    "CC-MAIN-2019-26"
+   ],
+   "on_other_outlet_pages": false
+  },
+  "dns-prefetch": {
+   "gens": 1,
+   "crawls": [
+    "CC-MAIN-2022-27",
+    "CC-MAIN-2026-08"
+   ],
+   "on_other_outlet_pages": false
+  },
+  "category": {
+   "gens": 1,
+   "crawls": [
+    "CC-MAIN-2022-27",
+    "CC-MAIN-2026-08"
+   ],
+   "on_other_outlet_pages": true
+  },
+  "recomendado": {
+   "gens": 1,
+   "crawls": [
+    "CC-MAIN-2019-26"
+   ],
+   "on_other_outlet_pages": true
+  },
+  "register": {
+   "gens": 1,
+   "crawls": [
+    "CC-MAIN-2016-50",
+    "CC-MAIN-2019-26",
+    "CC-MAIN-2022-27",
+    "CC-MAIN-2016-18",
+    "CC-MAIN-2026-08"
+   ],
+   "on_other_outlet_pages": true
+  },
+  "social-share": {
+   "gens": 1,
+   "crawls": [
+    "CC-MAIN-2016-50",
+    "CC-MAIN-2019-26",
+    "CC-MAIN-2022-27",
+    "CC-MAIN-2026-08"
+   ],
+   "on_other_outlet_pages": true
+  },
+  "module-title": {
+   "gens": 1,
+   "crawls": [
+    "CC-MAIN-2022-27",
+    "CC-MAIN-2026-08"
+   ],
+   "on_other_outlet_pages": true
+  },
+  "icon-whatsapp": {
+   "gens": 1,
+   "crawls": [
+    "CC-MAIN-2022-27",
+    "CC-MAIN-2026-08"
+   ],
+   "on_other_outlet_pages": false
+  },
+  "https://schema.org/": {
+   "gens": 1,
+   "crawls": [
+    "CC-MAIN-2019-26",
+    "CC-MAIN-2022-27",
+    "CC-MAIN-2026-08"
+   ],
+   "on_other_outlet_pages": true
+  },
+  "/autores/": {
+   "gens": 1,
+   "crawls": [
+    "CC-MAIN-2016-50",
+    "CC-MAIN-2019-26",
+    "CC-MAIN-2022-27",
+    "CC-MAIN-2016-18",
+    "CC-MAIN-2026-08"
+   ],
+   "on_other_outlet_pages": true
+  },
+  "BreadcrumbList": {
+   "gens": 1,
+   "crawls": [
+    "CC-MAIN-2016-50",
+    "CC-MAIN-2019-26",
+    "CC-MAIN-2022-27",
+    "CC-MAIN-2016-18",
+    "CC-MAIN-2026-08"
+   ],
+   "on_other_outlet_pages": true
+  }
+ }
+}

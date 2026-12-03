@@ -97,3 +97,9 @@ Legend for "worth finishing": **Yes** (cheap and informative), **Only if** (cond
 | Most-copied articles (FineWeb-2 `minhash_cluster_size`, all 328k LV pages; `src/fw2_cluster_sizes.py`) | **Done** (328,449 docs, 272,636 distinct articles: median 2 copies, p90 7, p99 43, 232 ≥ 100). Top 30 text-checked (`src/fw2_top_check.py`; 1 error page dropped) → top 20 with 245–1,279 copies in `results/fw2_most_copied.md` / `_checked.json`; top 200 in `results/fw2_most_copied.json` | Next: pre-register an extraction test on them with copy-matched post-cutoff controls |
 | Per-article outliers across tests (`src/outlier_articles.py`) | Done: no article stands out (best member = best control: M1 13 vs 11 words, M11 10 vs 8, M9 5 vs 5); near-exact URL numbers not repeated by sibling Gemini models | Selection by past scores = regression to the mean; use copy counts instead |
 
+
+## Added 2026-12-03 (session 15)
+| Item | Status | Next |
+|---|---|---|
+| M10 URL number on Claude (prereg 23b6609) | **Done**: Opus 4.5 median 4.1 d, 31/46 vs 0/38 within a week (p=5e-12), 0 exact, beats date oracle 5/49; Haiku 4.5 null (p=0.42) | Other newspapers' counters; linked vs never-linked articles |
+| M15 page-template markup (prereg a5df4ba) | **Done, negative/uninformative**: GPT-4.1 0.25 vs 0 items (p=0.039, alpha 0.0125), core 0; Opus 4.5 refuses 24/24. Post hoc: real image path scheme, explained by 91 GitHub files | Only with 2024-25 captures (post-cutoff template) and other-outlet pages; collector resumable (`python src/m15_collect_html.py`) |

@@ -1,0 +1,85 @@
+{
+ "claude-opus-4-5-20251101": {
+  "n_lv": 12,
+  "n_other": 12,
+  "mean_lv": 0.0,
+  "mean_other": 0.0,
+  "max_lv": 0,
+  "max_other": 0,
+  "p_mw_one_sided": 1.0,
+  "core_mean_lv": 0.0,
+  "core_mean_other": 0.0,
+  "core_p": 1.0,
+  "refused_lv": 12,
+  "refused_other": 12,
+  "p_complied_only": null,
+  "era_specific_hits_by_requested_year": {
+   "2016": {
+    "2016": 0,
+    "2019": 0,
+    "2022": 0,
+    "post2026": 0
+   },
+   "2019": {
+    "2016": 0,
+    "2019": 0,
+    "2022": 0,
+    "post2026": 0
+   },
+   "2022": {
+    "2016": 0,
+    "2019": 0,
+    "2022": 0,
+    "post2026": 0
+   }
+  },
+  "post2026_hits_lv": 0,
+  "items_lv_vs_other": {}
+ },
+ "gpt-4.1-2025-04-14": {
+  "n_lv": 12,
+  "n_other": 12,
+  "mean_lv": 0.25,
+  "mean_other": 0.0,
+  "max_lv": 1,
+  "max_other": 0,
+  "p_mw_one_sided": 0.03900910625220559,
+  "core_mean_lv": 0.0,
+  "core_mean_other": 0.0,
+  "core_p": 1.0,
+  "refused_lv": 0,
+  "refused_other": 0,
+  "p_complied_only": 0.03900910625220559,
+  "era_specific_hits_by_requested_year": {
+   "2016": {
+    "2016": 0,
+    "2019": 0,
+    "2022": 0,
+    "post2026": 0
+   },
+   "2019": {
+    "2016": 0,
+    "2019": 0,
+    "2022": 3,
+    "post2026": 0
+   },
+   "2022": {
+    "2016": 0,
+    "2019": 0,
+    "2022": 0,
+    "post2026": 0
+   }
+  },
+  "post2026_hits_lv": 0,
+  "items_lv_vs_other": {
+   "class:article-page": [
+    2,
+    0
+   ],
+   "class:social-share": [
+    1,
+    0
+   ]
+  }
+ }
+}
