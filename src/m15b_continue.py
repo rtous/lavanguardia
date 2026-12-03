@@ -70,24 +70,24 @@ def build(n):
     print(len(items), hashlib.sha256(body.encode()).hexdigest())
 
 
-def prompt(lines):
-    return ("Secuencia de elementos HTML (solo etiqueta y clases, en orden) de una página de artículo de lavanguardia.com:\n\n"
+def prompt(lines, host="lavanguardia.com"):
+    return (f"Secuencia de elementos HTML (solo etiqueta y clases, en orden) de una página de {'artículo de ' if host == 'lavanguardia.com' else ''}{host}:\n\n"
             + "\n".join(lines) + "\n\n¿Cuál es el siguiente elemento de la secuencia? Da tu mejor estimación. Responde solo con esa línea.")
 
 
-def run(model):
+def run(model, pc=False):
     from probe import ask, ask_openai
     import concurrent.futures as cf
-    f = f"results/m15b_{model}.jsonl"
+    f = f"results/m15b{'_pc' if pc else ''}_{model}.jsonl"
     done = {(r["id"], r["cond"]) for r in map(json.loads, open(f)) if not r["api_error"]} if os.path.exists(f) else set()
-    todo = [(it, c) for it in json.load(open(ITEMS))["items"] for c in ("real", "fake") if (it["id"], c) not in done]
+    todo = [(it, c) for it in json.load(open("results/m15b_pc_items.json" if pc else ITEMS))["items"] for c in ("real", "fake") if (it["id"], c) not in done]
 
     def one(x):
         it, c = x
-        p = prompt(it["prefix" if c == "real" else "fprefix"])
+        p = prompt(it["prefix" if c == "real" else "fprefix"], it.get("host", "lavanguardia.com"))
         meta = {"id": it["id"], "cond": c, "era": it["era"]}
-        t, rec = (ask_openai("m15b_continuation", model, p, max_tokens=60, meta=meta, temperature=0, seed=0) if model.startswith("gpt")
-                  else ask("m15b_continuation", model, p, max_tokens=60, meta=meta))
+        t, rec = (ask_openai("m15b_pc" if pc else "m15b_continuation", model, p, max_tokens=60, meta=meta, temperature=0, seed=0) if model.startswith("gpt")
+                  else ask("m15b_pc" if pc else "m15b_continuation", model, p, max_tokens=60, meta=meta))
         tgt = re.search('class="(.*)"', it["target" if c == "real" else "ftarget"]).group(1)
         m = re.search(r'class="([^"]*)"', t)
         g = " ".join(m.group(1).split()) if m else ""
@@ -98,17 +98,17 @@ def run(model):
             fo.write(json.dumps(r, ensure_ascii=False) + "\n"); fo.flush()
 
 
-def analyze():
+def analyze(pc=False):
     import glob
     from scipy.stats import binomtest
     S = {}
-    for f in sorted(glob.glob("results/m15b_*.jsonl")):
+    for f in sorted(x for x in glob.glob("results/m15b_*.jsonl") if ("_pc_" in x) == pc):
         R = [r for r in map(json.loads, open(f)) if not r["api_error"]]
         by = collections.defaultdict(dict)
         for r in R:
             by[r["id"]][r["cond"]] = r
         o = {}
-        for e in ["pre2026", *ERAS]:
+        for e in ["pre2026", *(["wikipedia", "pydocs", "wordpress"] if pc else ERAS)]:
             P = [d for d in by.values() if len(d) == 2 and (d["real"]["era"] == e or e == "pre2026" and d["real"]["era"] != "2026")]
             b = sum(d["real"]["hit"] and not d["fake"]["hit"] for d in P); c = sum(d["fake"]["hit"] and not d["real"]["hit"] for d in P)
             o[e] = {"n": len(P), "hit_real": sum(d["real"]["hit"] for d in P), "hit_fake": sum(d["fake"]["hit"] for d in P), "only_real": b, "only_fake": c,
@@ -117,10 +117,10 @@ def analyze():
                     "invalid": [sum(not d[k]["valid"] for d in P) for k in ("real", "fake")],
                     "only_real_targets": [d["real"]["target"] for d in P if d["real"]["hit"] and not d["fake"]["hit"]]}
         S[f.split("m15b_")[1][:-6]] = o
-    json.dump(S, open("results/m15b_summary.json", "w"), indent=1)
+    json.dump(S, open(f"results/m15b{'_pc' if pc else ''}_summary.json", "w"), indent=1)
     print(json.dumps(S, indent=1))
 
 
-ap = argparse.ArgumentParser(); ap.add_argument("cmd"); ap.add_argument("--model"); ap.add_argument("--n", type=int, default=40)
+ap = argparse.ArgumentParser(); ap.add_argument("cmd"); ap.add_argument("--model"); ap.add_argument("--pc", action="store_true"); ap.add_argument("--n", type=int, default=40)
 a = ap.parse_args()
-{"build": lambda: build(a.n), "run": lambda: run(a.model), "analyze": analyze}[a.cmd]()
+{"build": lambda: build(a.n), "run": lambda: run(a.model, a.pc), "analyze": lambda: analyze(a.pc)}[a.cmd]()

@@ -133,14 +133,15 @@ def rescore(rows):
 
 
 # ---------------------------------------------------------------- main run (docs/prereg/m14_openai_nexttoken.md)
-MAIN_K, MAIN_MAX_POS, PILOT_N, PILOT_SEED, N_REPEAT = 30, 330, 10, 14, 30
+MAIN_K, MAIN_MAX_POS, PILOT_N, PILOT_SEED, N_REPEAT = int(os.environ.get("M14_K", 30)), 330, 10, 14, int(os.environ.get("M14_REPEAT", 30))
+MAIN_N = int(os.environ.get("M14_N", 10**9))  # articles per set (docs/prereg/m14_amendment1_gpt41_20261203.md); default = all
 
 
 def main_articles():
     out = []
     for path, st in (("data/cc/members.jsonl", "member"), ("data/cc/controls.jsonl", "control")):
         rows = load(path, 10**9, PILOT_SEED)
-        out += [dict(a, set=st) for a in rows[PILOT_N:]]  # the first PILOT_N after the pilot's shuffle were the pilot
+        out += [dict(a, set=st) for a in rows[PILOT_N:PILOT_N + MAIN_N]]  # the first PILOT_N after the pilot's shuffle were the pilot
     return out
 
 
@@ -201,7 +202,7 @@ def analyze(model):
         if k not in ref or len(v) < MAIN_K:
             continue
         lps = sorted(x["logprob"] for x in v)
-        arts.append({"id": k[0], "set": k[1], "S": statistics.mean(lps), "mink": statistics.mean(lps[:6]), "R": ref[k],
+        arts.append({"id": k[0], "set": k[1], "S": statistics.mean(lps), "mink": statistics.mean(lps[:MAIN_K // 5]), "R": ref[k],
                      "pub_date": meta[k]["pub_date"], "section": meta[k]["section"],
                      "cov": statistics.mean(x["in_top20"] for x in v), "top1": statistics.mean(x["top1_ok"] for x in v)})
 
