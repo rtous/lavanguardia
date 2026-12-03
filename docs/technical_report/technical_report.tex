@@ -1019,8 +1019,8 @@ Exploratory (post hoc, \texttt{results/m15\_paths\_exploratory.json}): GPT-4.1 p
 elsewhere; it is on 20 of 25 LV pages of the 2022 capture and in 91 GitHub files (hot-linked images). It also wrote sizes not seen on our pages (768\_432, 449\_253).
 Estimated cost US\$0.45.
 
-\paragraph{Reworded prompt (amendment 1).} Names only, up to 50 lines (the prompt states a web-history purpose, a framing disclosed in the
-amendment). No refusals. Claude Opus 4.5: 1.67 vs 1.67 items, $p=0.44$, core 0 vs 0; GPT-4.1: 0.67 vs 0.67, $p=0.36$, core 0 vs 0.
+\paragraph{Reworded prompt (amendment 1).} Names only, up to 50 lines (the prompt stated that the user was documenting the history of press web design, which was not the study's purpose; disclosed in the
+amendment and in the paper. M15b's invented twins were also presented as pages of the newspaper). No refusals. Claude Opus 4.5: 1.67 vs 1.67 items, $p=0.44$, core 0 vs 0; GPT-4.1: 0.67 vs 0.67, $p=0.36$, core 0 vs 0.
 \paragraph{Next-element test (M15b, \texttt{docs/prereg/m15b\_continuation.md}).} 120 pre-2026 items (40 per capture: 2016-50, 2019-26, 2022-27) + 4 new in 2026-08,
 each with a renamed twin; exact class string. Claude Opus 4.5: 18 vs 16, discordant 3 vs 1, $p=0.31$; GPT-4.1: 10 vs 9, 2 vs 1, $p=0.50$ ($\alpha=0.025$).
 2026 items: 0/4 in both. Claude's real-only hits: \texttt{story-leaf-title}, \texttt{-figcaption}, \texttt{-figure}.
@@ -1431,7 +1431,7 @@ on openly available text is allowed unless the owner opted out in a machine-read
 March 2026.
 \item \textbf{The strongest legal argument is memorization or reproduction.} A German court (\emph{GEMA}) held that a
 model that has memorized a work contains an infringing copy. That needs a model that reproduces the articles.
-\item \textbf{We found no reproduction.} Seven commercial models (Claude 4.5 and 5.5, Gemini 3.x) do not reproduce
+\item \textbf{We found no substantial reproduction} (exception: short fragments, up to 13 words, of one article in Claude Opus 4.5, M13b). Seven commercial models (Claude 4.5 and 5.5, Gemini 3.x) do not reproduce
 \emph{La Vanguardia} articles word for word, not even the widely shared \emph{La Contra} interviews. They know the
 facts, but not the wording.
 \item \textbf{Some popular tests give false positives.} Models identify the original text among AI-written rewordings

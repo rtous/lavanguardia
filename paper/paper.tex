@@ -33,8 +33,8 @@ such as its article numbers; they also point to training and work on commercial 
 exclusive. \emph{Recitation tests} ask a model to reproduce an article's wording; a positive shows
 \emph{memorization}, which courts treat more severely (\emph{GEMA v.\ OpenAI}), but models memorize only text seen many
 times, and commercial products filter recitations, so a negative bounds what the product says, not what the model
-learned. Over about a dozen exploratory experiments on Claude, Gemini, OpenAI's GPT and five open-weight models (Llama, Qwen, Mistral, Gemma, Salamandra), using
-articles from before the models' training and articles from after it as controls, we find \emph{no reproduction} of
+learned. Over some twenty exploratory experiments on Claude, Gemini, OpenAI's GPT and open-weight models (mainly Llama, Qwen, Mistral, Gemma and Salamandra, with Apertus as a positive control), using
+articles from before the models' training and articles from after it as controls, we find \emph{no substantial reproduction} of
 the newspaper's text, even with the prompting tricks of the NYT case on its most-copied articles, and no general
 knowledge of its wording. We find several weak signals: short fragments of the wording of its most-copied article in
 Claude Opus 4.5 (one article; not repeated on the next three, nor by Gemini or GPT-4.1), collection-level traces in
@@ -166,7 +166,7 @@ versus Llama-3 gives a consistent hint, not confirmed. Training after the opt-ou
 as knowledge of the wording of articles published after 17 March 2026.
 \item \textbf{Has a model memorized them, that is, can it reproduce their wording or details found only in them?}
 The strongest evidence under \emph{GEMA}, and testable on commercial models through ordinary queries.
-\emph{So far:} no, in any model tested, including the most reposted interviews; an adversarial, NYT-style
+\emph{So far:} not beyond short fragments (up to 13 words) of one interview in Claude Opus 4.5; nothing more in any model tested, including the most reposted interviews; an adversarial, NYT-style
 extraction test on open models is complete on one (Salamandra) and unfinished on two. Gemini knows the pattern of the newspaper's article numbers unusually
 well (Claude Opus 4.5 and GPT-4.1 less so) but cannot tell which article a number belongs to (Section~\ref{sec:results}).
 \item \textbf{Do AI assistants use the articles at answer time?} A different legal act from training, observable
@@ -676,7 +676,9 @@ usually strip markup. After the fact, we saw that GPT-4.1 wrote the newspaper's 
 (\texttt{/files/image\_948\_465/uploads/}\ldots, in 2 of 12 generations; a real 2022 size), never for other outlets; but that string is in 91 public GitHub
 files, so links to its images can explain it. The list was drawn from few pages and, because Common Crawl was
 throttling, almost no other-outlet pages, so it is not claimed to be exclusive.
-Reworded after Claude's refusals to ask only for names (pre-registered amendment; a second attempt), both models answered everything and showed nothing:
+\emph{Disclosure:} after Claude's refusals the prompt was reworded to ask only for names (pre-registered amendment, a second attempt), and it stated that the
+user was documenting the history of web design in the Spanish press. That was not the purpose of the study; the amendment records it, and we would not use such a
+framing again. In the M15b test below, the invented twins were likewise presented to the models as pages of \emph{La Vanguardia}. With the reworded prompt both models answered everything and showed nothing:
 Claude 1.67 vs 1.67 names per answer ($p=0.44$), GPT-4.1 0.67 vs 0.67 ($p=0.36$), no signature family. A second, sharper test (M15b,
 pre-registered) gave 25 consecutive elements of the real template and asked for the next one, against a twin of the same sequence with the
 distinctive names replaced by invented ones that never existed (120 pairs): Claude 18 vs 16 right ($p=0.31$), GPT-4.1 10 vs 9 ($p=0.50$).
@@ -900,8 +902,9 @@ more, 1\% have 43 or more and 232 have 100 or more. The 20 most-copied articles,
 one error page, have 245 to 1,279 copies (Table~\ref{tab:mostcopied}). They are the best targets; controls should be articles published after
 the training cutoffs with a comparable number of copies (FineWeb-2 stops in 2024, so their copies must be counted in
 later Common Crawl captures). Pre-registered as M13 (\texttt{docs/prereg/m13\_most\_copied.md}), with ordinary post-cutoff
-controls: done on seven models (Salamandra, Llama-3.1, Qwen2.5, Claude Opus 4.5, Gemini 3.1 Flash-Lite, GPT-4.1,
-GPT-5.4), all at control level once GPT-4.1's refusals are accounted for (GPT-5.4 refuses every attempt); the long runs are famous quotations, and the one article where Claude reproduced fragments (Garnier) did not
+controls. The primary test is complete on five models. Salamandra, Claude Opus 4.5 and Gemini 3.1 Flash-Lite are at control level. GPT-4.1 is nominally positive
+($p=0.0009$); an exploratory, after-the-fact analysis attributes that to its refusing controls more often and to famous facts and quotations. GPT-5.4
+refuses every attempt, which is uninformative. Llama-3.1 and Qwen2.5 lack their primary test (only the secondary one exists, not significant). Elsewhere, the long runs are famous quotations, and the one article where Claude reproduced fragments (Garnier) did not
 generalize to the next three most-copied interviews (Section~\ref{sec:results}). The current Claude models (Opus, Sonnet and Haiku 5.5) cannot be tested with our controls: their training
 data runs to June 2026, past every control article we have.
 \item \textbf{More triage on paid API tiers: not needed now.} A free ``collection fingerprint'' test (does a model reproduce \emph{La
@@ -1065,7 +1068,7 @@ the output logs ordered disclosed in the NYT case. Black-box tests (extraction, 
 while a model version is online.
 
 \emph{Deadline:} providers retire model versions on a schedule, after which they can no longer be queried publicly.
-Claude Sonnet 4.5 is retired from Anthropic's API on 30 November 2026 (later on some cloud platforms); Gemini 2.5
+Claude Sonnet 4.5 was due to retire from Anthropic's API on 30 November 2026 and was no longer listed for our key on 3 December; Gemini 2.5
 models were already closed to new users during this study; Anthropic commits to at least 60 days' notice. A model
 version that matters for a claim should be tested before its retirement, and counsel may consider asking the
 provider to \textbf{preserve} it (a litigation hold) so that court-ordered testing remains possible later.
@@ -1092,11 +1095,11 @@ Meta AI (Meta) & Not tested & Undisclosed & Llama-3/3.1 behind it in 2024--25 (h
 Muse Spark (Meta) & Not tested & Undisclosed; collection up to June 2026, crawler never opted out & --- & Open question\\
 Gemma-2 (Google) & Strongest trace (0.59), explained by events; no wording knowledge & Undisclosed & --- & Weak
 suspicion\\
-Gemini 3.x (Google) & No reproduction; knows the article-number pattern far better than any open model (2 near-exact
-numbers, not repeated); cannot map a number to its article & Undisclosed (AI Act summary names no dataset; no
-\texttt{Google-Extended} opt-out, possibly by agreement) & Gemma (moderate) & \textbf{Main suspicion}, unproven\\
+Gemini 3.x (Google) & No reproduction; strongest article-number trace (median 2--4 days; 2 near-exact
+numbers, not repeated), shared less precisely by Claude Opus 4.5 and GPT-4.1; cannot map a number to its article & Undisclosed (AI Act summary names no dataset; no
+\texttt{Google-Extended} opt-out, possibly by agreement) & Gemma (moderate) & Suspicion (one lead, the strongest of its kind), unproven\\
 GPT / ChatGPT (OpenAI) & GPT-5.4 refuses recitation; GPT-4.1 no wording beyond facts and famous quotations, Garnier not repeated; knows the article-number pattern roughly (9 days); layout test uninformative & \textbf{Declared}: Common Crawl text (GPT-5.2 to Aug 2025, 5.5 to Dec 2025, 6 Astra to
-May 2026; not the tested 4.1/5.4); GPTBot allowed on news until March 2026 & gpt-oss untested & Likely in training data; nothing found\\
+May 2026; not the tested 4.1/5.4); GPTBot allowed on news until March 2026 & gpt-oss untested & Likely in training data; weak suspicion (one lead), unproven\\
 Claude (Anthropic) & No reproduction, even of \emph{La Contra} (4.5 and 5.5 models), beyond short Garnier fragments (Opus 4.5); Opus 4.5 knows the article-number pattern (4 days); layout test uninformative & Undisclosed (summaries not
 retrievable); ClaudeBot allowed on news until March 2026 & --- & Weak suspicion (two leads), unproven\\
 Mistral Large 3 / Le Chat & Not tested (Mistral-7B: faint trace only) & \textbf{Declared}: Common Crawl (to July 2025)
@@ -1117,14 +1120,13 @@ including Apertus, which is known to have been trained on the articles.}\label{t
 \begin{itemize}
 \item \textbf{The articles were available for AI training} for years, without a machine-readable opt-out until March
 2026.
-\item \textbf{We found no reproduction and no knowledge of the wording} in any model, including the newspaper's most
-reposted interviews. A \emph{GEMA}-style demonstration with defensible prompts is unlikely with ordinary articles.
+\item \textbf{We found no substantial reproduction and no general knowledge of the wording} in any model. The exception is Claude Opus 4.5, which gives short
+fragments (up to 13 words) of one article, the most copied; this did not generalize to the next three, nor to Gemini or GPT-4.1. A \emph{GEMA}-style demonstration with defensible prompts is unlikely with ordinary articles.
 This counts against memorization, not against training: a model known to have been trained on the articles
 (Apertus) behaves the same way.
-\item \textbf{The weak traces we found} (Llama-3.1, Gemma-2, Gemini's article numbers) can be explained by knowledge
-of events or by third-party links. They point to where to look, not to proof. Gemini's precision with the article
-numbers remains suspicious: it far exceeds every open model trained on the same public data, although Gemini cannot
-tell which article a number belongs to. The collection-level traces are, however,
+\item \textbf{The weak traces we found} (Llama-3.1, Gemma-2, and the article numbers of Gemini, Claude Opus 4.5 and GPT-4.1) can be explained by knowledge
+of events or by third-party links. They point to where to look, not to proof. The article numbers remain suspicious: three developers' large models far exceed the small open models trained on the same public data (Gemini most), although
+Gemini cannot tell which article a number belongs to, Claude gives no exact number even for articles that Wikipedia cites, and model size may explain part of the gap. The collection-level traces are, however,
 as large as those of a model known to have been trained on the articles.
 \item \textbf{Several popular tests give false positives}; every claim must survive controls, matching and a
 wording-specific check.
@@ -1159,7 +1161,7 @@ specific websites.
 
 To look for evidence that models were trained on these articles, we ran three kinds of tests. The first, \emph{collection-level tests}, take the full set of articles and study how a model responds to them statistically (for example, perplexity: a measure of how poorly the model predicts each actual next word). This needs the probabilities the model assigns to each word of a text we supply. Open models give them directly. Claude and Gemini give none, so for them the test needs a court order. OpenAI's API gives probabilities only for the words its models generate (GPT-4o, GPT-4.1, GPT-5.2, GPT-5.5; not GPT-5.4), but that is enough to score an article word by word: we send the article up to a word and read the probability of the true next word, one query per word. We ran it on GPT-4o-mini (about 1,100 articles, US\$1.30): older articles looked no more familiar than recent ones. GPT-4.1 (600 articles, US\$5.28) showed no significant difference either (AUC 0.52, $p=0.22$). This bounds what the test can see rather than showing that the articles were not used, for two reasons. The word-by-word method is much coarser than full probabilities (30 or 18 words per article, only when the true word is among the model's 20 likeliest, with some run-to-run variation). And chat products are heavily tuned to act as assistants, which blurs the traces of specific training texts; the untuned base models, the clean test, are not released. Applying the test to open relatives of commercial models (for example, Gemma, Llama or gpt-oss) can increase suspicion about the corresponding commercial model and help with triage. We did so and found only faint traces, in Gemma-2 and Llama-3.1, and even these could be explained by the models' knowledge of the period's events (settling the question would require same-period articles that were never online). In any case, most of this training, if it took place, happened before the opt-out of 17 March 2026, when the EU text-and-data-mining exception most likely permitted it, so it was probably lawful.
 
-Second, \emph{exclusive-knowledge tests} check whether a model knows particulars found only on the newspaper's own pages, such as an article's web-address number, its byline or a detail no other outlet reported. We found a trace in Gemini, which knows the pattern of \emph{La Vanguardia}'s article numbering well, far better than any other model. Given a headline and a date, Gemini guesses that number to within a few days' worth of articles. Claude Opus 4.5 and OpenAI's GPT-4.1 do so too, less precisely (about four and nine days). However, this could be explained by the models having seen many external references to the articles rather than the articles themselves (Claude is no better on articles Wikipedia cites than on ones it does not, and gives no exact number for either). The new evidence (December 2026) is thus that Claude
+Second, \emph{exclusive-knowledge tests} check whether a model knows particulars found only on the newspaper's own pages, such as an article's web-address number, its byline or a detail no other outlet reported. We found a trace in Gemini, which knows the pattern of \emph{La Vanguardia}'s article numbering, more precisely than any other model we tested. Given a headline and a date, Gemini guesses that number to within a few days' worth of articles. Claude Opus 4.5 and OpenAI's GPT-4.1 do so too, less precisely (about four and nine days). However, this could be explained by the models having seen many external references to the articles rather than the articles themselves (Claude is no better on articles Wikipedia cites than on ones it does not, and gives no exact number for either). The new evidence (December 2026) is thus that Claude
 Opus 4.5, whose developer discloses no datasets, shares the trace: 31 of its 46 readable answers fell within a week, against none of 38 for articles published after its
 training. With the interview fragments below, Claude now has two independent weak leads, neither proof. We also tested whether models know
 the newspaper's page layout (its HTML markup, which Common Crawl keeps and which repeats on very many pages): no sign of it in Claude or GPT-4.1,
@@ -1168,7 +1170,7 @@ noticed afterwards and explainable by image links on other sites.
 
 Finally, \emph{recitation tests} check whether any model can repeat fragments of \emph{La Vanguardia} articles word for word. This would demonstrate \emph{memorization}, which has different legal implications from training alone (see the German \emph{GEMA} case). Such tests rarely succeed: models memorize only text they have seen many times (popular songs, well-known books, etc.), and modern models have filters to prevent this behavior. After many attempts, we found suspicious behavior in Claude, which can reproduce short fragments of the most-copied \emph{La Vanguardia} article (the 2010 interview with 1,279 copies). Gemini and OpenAI's GPT-4.1 did not show this behavior, and the current GPT-5.4 refused every request to continue an article.
 
-We did not test every model: Mistral Large, DeepSeek and Grok remain untested, and GPT only with recitation tests and the article-number test. The questions that remain open are training after the opt-out on older copies, copies obtained unlawfully, memorized content, and AI assistants that fetch and reuse articles when answering.
+We did not test every model: Mistral Large, DeepSeek and Grok remain untested, and GPT only with recitation, article-number, word-by-word and page-layout tests. The questions that remain open are training after the opt-out on older copies, copies obtained unlawfully, memorized content, and AI assistants that fetch and reuse articles when answering.
 \textbf{Two warnings.} First, the opt-out is incomplete. The site's \texttt{robots.txt} blocks the training crawlers
 of OpenAI, Anthropic, Common Crawl and ByteDance, but not those of xAI or Meta, nor Google's AI-training token
 (\texttt{Google-Extended}), nor the agents that fetch pages for AI assistants at answer time; and there is no other

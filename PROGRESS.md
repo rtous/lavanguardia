@@ -893,3 +893,6 @@ calibration; exclude pilot articles; refusals/coverage per set), then run.
 ### State at end of session 15 (2026-12-03) — nothing running
 - Unfinished experiments and consequences: `docs/unfinished.md` (also in the paper, end of *In short*). Stale "running" wording fixed in paper/report.
 - `results/evidence_audit.json` refreshed. Next: retrieval protocol with counsel; M11 Llama/Qwen (free GPU); M16 GPT-4.1 if OpenAI credit; rotate keys.
+- Paper inconsistencies fixed (user request): "no reproduction" → "no substantial reproduction" + Garnier exception (abstract, questions, Conclusions, report); M13 status
+  (primary complete on 5 models; GPT-4.1 nominally positive, GPT-5.4 uninformative, Llama/Qwen missing); GPT/Gemini verdicts; article-number claims now name Claude and
+  GPT-4.1; Sonnet 4.5 date; counts in the abstract. M15 prompt framing and M15b twin presentation disclosed. Google agreement wording left as "may" (user unsure).
