@@ -18,7 +18,7 @@
 set -u
 SRC=/content/lavanguardia
 DST=${COLAB_STATE:-/content/drive/MyDrive/lavanguardia_work/colab_state/lavanguardia}
-OPTS=(-rlt --exclude __pycache__/ --exclude .ipynb_checkpoints/)
+OPTS=(-rlt --exclude __pycache__/ --exclude .ipynb_checkpoints/ --exclude /.env)
 
 push() { mkdir -p "$DST" && rsync "${OPTS[@]}" "$SRC/" "$DST/" && date -u +%FT%TZ > "$DST/.last_sync_utc"; }
 
