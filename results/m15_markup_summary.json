@@ -1,0 +1,29 @@
+{
+ "lv_pages": {
+  "CC-MAIN-2016-18": 25,
+  "CC-MAIN-2016-50": 25,
+  "CC-MAIN-2019-26": 16,
+  "CC-MAIN-2022-27": 25
+ },
+ "other_pages": {},
+ "items": {
+  "LV-only": 731
+ },
+ "distinctive_per_crawl": {
+  "CC-MAIN-2016-18": 321,
+  "CC-MAIN-2016-50": 367,
+  "CC-MAIN-2019-26": 299,
+  "CC-MAIN-2022-27": 357
+ },
+ "template_similarity_adjacent": {
+  "CC-MAIN-2016-18->CC-MAIN-2016-50": 0.82,
+  "CC-MAIN-2016-50->CC-MAIN-2019-26": 0.38,
+  "CC-MAIN-2019-26->CC-MAIN-2022-27": 0.21
+ },
+ "new_distinctive_items_by_first_crawl": {
+  "CC-MAIN-2019-26": 113,
+  "CC-MAIN-2016-18": 321,
+  "CC-MAIN-2022-27": 240,
+  "CC-MAIN-2016-50": 57
+ }
+}

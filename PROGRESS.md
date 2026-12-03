@@ -848,3 +848,17 @@ calibration; exclude pilot articles; refusals/coverage per set), then run.
   the bias changes the generated token (4o-mini "ma", gap 6.1 to top "t": b=5 no flip, b=10 flip) → bisection on the
   smallest flipping bias recovers the logprob gap (~10–15 calls/word, only for the ~24% floor words: cost ×3–4,
   ≈ US$5 for the 4o-mini design, ≈ US$60 for GPT-4.1). Paper paragraph updated (was "not tested").
+
+## 2026-12-03 — Session 15: M15 page-template markup (steps 1-2, user idea; no model query)
+- State check: GitHub, clone and Drive mirror identical at d4295a8; `restore` OK. M11 Llama 72/200, Qwen 48/200 not resumed.
+- **Idea:** Common Crawl WARC keeps raw HTML; a template repeats on many pages, unlike article text (median 2 copies). A null
+  would mean little (pipelines strip markup; FineWeb-2 is text only). Steps 1-2 = collect + find distinctive, datable items.
+- `src/cc_static_index.py` (binary search of the static index; the CDX API times out), `src/m15_collect_html.py`
+  (LV 28 crawls 2014-2026 + 11 other outlets x 5 crawls; resumable, `logs/m15_collect.log`, `data/m15/` gitignored),
+  `src/m15_mine_markup.py` (→ `results/m15_markup_*.json`). Common Crawl answers 503 SlowDown per crawl: one worker, paced, rounds.
+- First look (4 LV crawls, **no other outlets yet, so "LV-only" is meaningless so far**): template similarity 2016-18→2016-50
+  0.82, →2019-26 0.38, →2022-27 0.21.
+- Incidents: a kill pattern matched my own shell; `pkill` by `python` missed a `python3` process, so two collectors ran
+  for a few minutes and wrote duplicate rows (18 dropped; HTML hashes all verified).
+- Third-party check: grep.app is behind a bot check (not bypassed); needs another route.
+**Next:** let the collection finish (rerun `python src/m15_collect_html.py`), run the miner, filter, report; pre-register before any query.
